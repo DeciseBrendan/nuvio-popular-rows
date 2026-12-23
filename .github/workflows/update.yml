@@ -1,0 +1,25 @@
+name: update rows
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: rows
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python build.py
+        env:
+          AIO_MANIFEST: ${{ secrets.AIO_MANIFEST }}
+      - run: |
+          git config user.name "rows-bot"
+          git config user.email "rows-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "update rows" && git push)
