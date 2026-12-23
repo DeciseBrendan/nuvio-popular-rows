@@ -1,0 +1,612 @@
+{
+ "metas": [
+  {
+   "id": "tt33043892",
+   "type": "series",
+   "name": "Dexter: Resurrection",
+   "poster": "https://images.metahub.space/poster/small/tt33043892/img",
+   "background": "https://images.metahub.space/background/medium/tt33043892/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33043892/img",
+   "description": "Dexter Morgan awakens from a coma and sets out for New York City, determined to find Harrison and make things right. But when Miami Metro's Angel Batista arrives with questions, Dexter realizes his past is catching up to him fast.",
+   "releaseInfo": "2025\u2013",
+   "imdbRating": "9.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://images.metahub.space/poster/small/tt11691774/img",
+   "background": "https://images.metahub.space/background/medium/tt11691774/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
+   "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi...",
+   "releaseInfo": "2021\u2013",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Tulsa King",
+   "poster": "https://images.metahub.space/poster/small/tt16358384/img",
+   "background": "https://images.metahub.space/background/medium/tt16358384/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
+   "description": "After being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt18224594",
+   "type": "series",
+   "name": "Blade Runner 2099",
+   "poster": "https://images.metahub.space/poster/small/tt18224594/img",
+   "background": "https://images.metahub.space/background/medium/tt18224594/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18224594/img",
+   "description": "Takes place fifty years after the events of \"Blade Runner 2049\".",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt0121955",
+   "type": "series",
+   "name": "South Park",
+   "poster": "https://images.metahub.space/poster/small/tt0121955/img",
+   "background": "https://images.metahub.space/background/medium/tt0121955/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0121955/img",
+   "description": "The misadventures of four foul-mouthed, dirty-minded, irreverent grade-schoolers who live in the quiet, dysfunctional mountain town of South Park, Colorado.",
+   "releaseInfo": "1997\u2013",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt4406178",
+   "type": "series",
+   "name": "The Gilded Age",
+   "poster": "https://images.metahub.space/poster/small/tt4406178/img",
+   "background": "https://images.metahub.space/background/medium/tt4406178/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
+   "description": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt12324366",
+   "type": "series",
+   "name": "Percy Jackson and the Olympians",
+   "poster": "https://images.metahub.space/poster/small/tt12324366/img",
+   "background": "https://images.metahub.space/background/medium/tt12324366/img",
+   "logo": "https://images.metahub.space/logo/medium/tt12324366/img",
+   "description": "Demigod Percy Jackson leads a quest across America to prevent a war among the Olympian gods.",
+   "releaseInfo": "2023\u2013",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0206512",
+   "type": "series",
+   "name": "SpongeBob SquarePants",
+   "poster": "https://images.metahub.space/poster/small/tt0206512/img",
+   "background": "https://images.metahub.space/background/medium/tt0206512/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0206512/img",
+   "description": "The misadventures of a talking sea sponge who works at a fast food restaurant, attends a boating school, and lives in an underwater pineapple.",
+   "releaseInfo": "1999\u2013",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt7631058",
+   "type": "series",
+   "name": "The Lord of the Rings: The Rings of Power",
+   "poster": "https://images.metahub.space/poster/small/tt7631058/img",
+   "background": "https://images.metahub.space/background/medium/tt7631058/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7631058/img",
+   "description": "Epic drama set thousands of years before the events of J.R.R. Tolkien's 'The Hobbit' and 'The Lord of the Rings' follows an ensemble cast of characters, both familiar and new, as they confront the long-feared re-emergence of evil ...",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "The Simpsons",
+   "poster": "https://images.metahub.space/poster/small/tt0096697/img",
+   "background": "https://images.metahub.space/background/medium/tt0096697/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
+   "description": "The satiric half-hour adventures of a working-class family in the misfit city of Springfield.",
+   "releaseInfo": "1989\u2013",
+   "imdbRating": "8.6",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt11041332",
+   "type": "series",
+   "name": "Yellowjackets",
+   "poster": "https://images.metahub.space/poster/small/tt11041332/img",
+   "background": "https://images.metahub.space/background/medium/tt11041332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
+   "description": "A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness.",
+   "releaseInfo": "2021\u2013",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt14218830",
+   "type": "series",
+   "name": "Abbott Elementary",
+   "poster": "https://images.metahub.space/poster/small/tt14218830/img",
+   "background": "https://images.metahub.space/background/medium/tt14218830/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14218830/img",
+   "description": "A workplace comedy centered on a group of dedicated teachers - and an oblivious principal - in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life.",
+   "releaseInfo": "2021\u2013",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt26598805",
+   "type": "series",
+   "name": "Nocturne",
+   "poster": "https://images.metahub.space/poster/small/tt26598805/img",
+   "background": "https://images.metahub.space/background/medium/tt26598805/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
+   "description": "Ex-soldier Jonah Lynn leaves Philadelphia for a quiet life. When serial killer Jurek Walter threatens his new home and family, Jonah must protect them, even as he sends his FBI agent daughter Saga to track the killer's last victim.",
+   "releaseInfo": "2026\u2013",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.metahub.space/poster/small/tt37196475/img",
+   "background": "https://images.metahub.space/background/medium/tt37196475/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
+   "description": "Ex-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas.",
+   "releaseInfo": "2027\u2013",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt10946316",
+   "type": "series",
+   "name": "The Institute",
+   "poster": "https://images.metahub.space/poster/small/tt10946316/img",
+   "background": "https://images.metahub.space/background/medium/tt10946316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
+   "description": "A teen genius wakes up in a strange place full of children who got there the same way he did, and who all, like him, possess unusual abilities.",
+   "releaseInfo": "2025\u2013",
+   "imdbRating": "6.7",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0413573",
+   "type": "series",
+   "name": "Grey's Anatomy",
+   "poster": "https://images.metahub.space/poster/small/tt0413573/img",
+   "background": "https://images.metahub.space/background/medium/tt0413573/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0413573/img",
+   "description": "A drama centered on the personal and professional lives of five surgical interns and their supervisors.",
+   "releaseInfo": "2005\u2013",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Stick",
+   "poster": "https://images.metahub.space/poster/small/tt31710249/img",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "description": "An over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success.",
+   "releaseInfo": "2025\u2013",
+   "imdbRating": "7.2",
+   "genres": [
+    "Comedy",
+    "Sport"
+   ]
+  },
+  {
+   "id": "tt15203646",
+   "type": "series",
+   "name": "Bad Monkey",
+   "poster": "https://images.metahub.space/poster/small/tt15203646/img",
+   "background": "https://images.metahub.space/background/medium/tt15203646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
+   "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt15428778",
+   "type": "series",
+   "name": "Mayfair Witches",
+   "poster": "https://images.metahub.space/poster/small/tt15428778/img",
+   "background": "https://images.metahub.space/background/medium/tt15428778/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15428778/img",
+   "description": "A neurosurgeon discovers she is the unlikely heir to a family of witches and must contend with a sinister presence that has haunted her family for generations.",
+   "releaseInfo": "2023\u2013",
+   "imdbRating": "6.2",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt36849871",
+   "type": "series",
+   "name": "Marshals",
+   "poster": "https://images.metahub.space/poster/small/tt36849871/img",
+   "background": "https://images.metahub.space/background/medium/tt36849871/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36849871/img",
+   "description": "Ex-Navy SEAL Kayce Dutton leaves the Yellowstone ranch to work with an elite U.S. Marshals team.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "6.2",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0072562",
+   "type": "series",
+   "name": "Saturday Night Live",
+   "poster": "https://images.metahub.space/poster/small/tt0072562/img",
+   "background": "https://images.metahub.space/background/medium/tt0072562/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072562/img",
+   "description": "Actors, comedians and artists get together to perform short, hilarious skits on current, intelligent and at times ridiculous topics.",
+   "releaseInfo": "1975\u2013",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Music"
+   ]
+  },
+  {
+   "id": "tt36153709",
+   "type": "series",
+   "name": "The Fall and Rise of Reggie Dinkins",
+   "poster": "https://images.metahub.space/poster/small/tt36153709/img",
+   "background": "https://images.metahub.space/background/medium/tt36153709/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36153709/img",
+   "description": "A fallen football player star seeks redemption and a chance to restore his tarnished reputation.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "6.9",
+   "genres": [
+    "Comedy",
+    "Sport"
+   ]
+  },
+  {
+   "id": "tt40197357",
+   "type": "series",
+   "name": "Scrubs",
+   "poster": "https://images.metahub.space/poster/small/tt40197357/img",
+   "background": "https://images.metahub.space/background/medium/tt40197357/img",
+   "logo": "https://images.metahub.space/logo/medium/tt40197357/img",
+   "description": "JD and Turk scrub in together after a long break. Medicine and interns have evolved, but their friendship remains strong. New and familiar faces at Sacred Heart bring laughs, emotion, and unexpected moments.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "poster": "https://images.metahub.space/poster/small/tt32375763/img",
+   "background": "https://images.metahub.space/background/medium/tt32375763/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
+   "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe.",
+   "releaseInfo": "2026\u2013",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt11379026",
+   "type": "series",
+   "name": "Ghosts",
+   "poster": "https://images.metahub.space/poster/small/tt11379026/img",
+   "background": "https://images.metahub.space/background/medium/tt11379026/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11379026/img",
+   "description": "A young couple, Sam and Jay, inherit a haunted mansion and, unaware of their invisible housemates, plan to turn it into a B&amp;B. Their lives become much more complicated after a fall causes Sam to see the ghosts. Based on the UK ser...",
+   "releaseInfo": "2021\u2013",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt31589662",
+   "type": "series",
+   "name": "Georgie & Mandy's First Marriage",
+   "poster": "https://images.metahub.space/poster/small/tt31589662/img",
+   "background": "https://images.metahub.space/background/medium/tt31589662/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31589662/img",
+   "description": "Georgie and Mandy navigate the challenges of adulthood, parenting, and marriage while raising their young family in Texas.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "7.1",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0239195",
+   "type": "series",
+   "name": "Survivor",
+   "poster": "https://images.metahub.space/poster/small/tt0239195/img",
+   "background": "https://images.metahub.space/background/medium/tt0239195/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0239195/img",
+   "description": "A reality show where a group of contestants are stranded in a remote location with little more than the clothes on their back. The lone survivor of this contest takes home a million dollars.",
+   "releaseInfo": "2000\u2013",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "Game-Show",
+    "Reality-TV"
+   ]
+  },
+  {
+   "id": "tt0852863",
+   "type": "series",
+   "name": "Phineas and Ferb",
+   "poster": "https://images.metahub.space/poster/small/tt0852863/img",
+   "background": "https://images.metahub.space/background/medium/tt0852863/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0852863/img",
+   "description": "Phineas and Ferb invent, scheme, and stay one step ahead of their bratty sister. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
+   "releaseInfo": "2007\u2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Animation",
+    "Short",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt35515227",
+   "type": "series",
+   "name": "CIA",
+   "poster": "https://images.metahub.space/poster/small/tt35515227/img",
+   "background": "https://images.metahub.space/background/medium/tt35515227/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35515227/img",
+   "description": "Follows a partnership between an FBI agent and a CIA Case Officer who work together on a clandestine taskforce to prevent domestic terrorism in New York.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "6.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt11198330",
+   "type": "series",
+   "name": "House of the Dragon",
+   "poster": "https://images.metahub.space/poster/small/tt11198330/img",
+   "background": "https://images.metahub.space/background/medium/tt11198330/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11198330/img",
+   "description": "An internal succession war within House Targaryen at the height of its power, 172 years before the birth of Daenerys Targaryen.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt35984846",
+   "type": "series",
+   "name": "Octopus!",
+   "poster": "https://live.metahub.space/poster/small/tt35984846/img",
+   "background": "https://live.metahub.space/background/medium/tt35984846/img",
+   "logo": "https://live.metahub.space/logo/medium/tt35984846/img",
+   "description": "This is a documentary about being murdered by your lover, getting lost in Mexico, finding a unicorn, a competitive quilter, Tracy Morgan, and exploring our connection with a possible alien. In other words, it's a documentary about the octopus. Narrated by Phoebe Waller-Bridge.",
+   "releaseInfo": "2025\u20132025",
+   "imdbRating": "7.2",
+   "genres": [
+    "Documentary"
+   ]
+  },
+  {
+   "id": "tt52101992",
+   "type": "series",
+   "name": "Timberlake",
+   "poster": "https://images.metahub.space/poster/small/tt52101992/img",
+   "background": "https://images.metahub.space/background/medium/tt52101992/img",
+   "logo": "https://images.metahub.space/logo/medium/tt52101992/img",
+   "description": "Four-part documentary series exploring the personal and professional life of Justin Timberlake, featuring archival footage and interviews with Timberlake, Jessica Biel, and others.",
+   "releaseInfo": "2026\u2013",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ]
+  },
+  {
+   "id": "tt21433690",
+   "type": "series",
+   "name": "St. Denis Medical",
+   "poster": "https://images.metahub.space/poster/small/tt21433690/img",
+   "background": "https://images.metahub.space/background/medium/tt21433690/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21433690/img",
+   "description": "It follows an underfunded, understaffed hospital where the doctors and nurses try their best to treat patients while maintaining their own sanity.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "7.2",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0364845",
+   "type": "series",
+   "name": "NCIS",
+   "poster": "https://images.metahub.space/poster/small/tt0364845/img",
+   "background": "https://images.metahub.space/background/medium/tt0364845/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0364845/img",
+   "description": "Follows the Major Case Response Team (MCRT for short) of the Naval Criminal Investigative Servic (also known as NCIS) as they investigate criminal cases connected to the US Navy and Marines Corps personnel and their families.",
+   "releaseInfo": "2003\u2013",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt7491982",
+   "type": "series",
+   "name": "FBI",
+   "poster": "https://images.metahub.space/poster/small/tt7491982/img",
+   "background": "https://images.metahub.space/background/medium/tt7491982/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7491982/img",
+   "description": "Follows the inner workings of the New York Field Office of the Federal Bureau of Investigation (also known as the FBI for short) as they fight to keep New York City and the country safe.",
+   "releaseInfo": "2018\u2013",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt20859904",
+   "type": "series",
+   "name": "Beavis and Butt-Head",
+   "poster": "https://images.metahub.space/poster/small/tt20859904/img",
+   "background": "https://images.metahub.space/background/medium/tt20859904/img",
+   "logo": "https://images.metahub.space/logo/medium/tt20859904/img",
+   "description": "The iconic animated duo are back and dumber than ever. The '90s pop-culture phenomenons return, voiced by creator Mike Judge, to confound common sense, torment each other, and showcase some of the dumbest comedy imaginable.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Music"
+   ]
+  },
+  {
+   "id": "tt2261391",
+   "type": "series",
+   "name": "Chicago Fire",
+   "poster": "https://images.metahub.space/poster/small/tt2261391/img",
+   "background": "https://images.metahub.space/background/medium/tt2261391/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2261391/img",
+   "description": "Follows both the professional and personal lives of the firefighters, rescue personnel, and paramedics of the Chicago Fire Department at the fictional Firehouse 51 as they risk their lives to save and protect the city of Chicago, ...",
+   "releaseInfo": "2012\u2013",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt21376524",
+   "type": "series",
+   "name": "Animal Control",
+   "poster": "https://images.metahub.space/poster/small/tt21376524/img",
+   "background": "https://images.metahub.space/background/medium/tt21376524/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21376524/img",
+   "description": "A group of animal control workers begin to see their lives complicated by humans and not so much by animals.",
+   "releaseInfo": "2023\u2013",
+   "imdbRating": "6.9",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt21047514",
+   "type": "series",
+   "name": "Make Some Noise",
+   "poster": "https://images.metahub.space/poster/small/tt21047514/img",
+   "background": "https://images.metahub.space/background/medium/tt21047514/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21047514/img",
+   "description": "An improvisational game show, spun off from an episode of Game Changer, where contestants create wildly inventive scenes based on prompts delivered by host (and :Dropout CEO) Sam Reich.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.9",
+   "genres": [
+    "Comedy",
+    "Game-Show"
+   ]
+  },
+  {
+   "id": "tt2342499",
+   "type": "series",
+   "name": "Below Deck",
+   "poster": "https://images.metahub.space/poster/small/tt2342499/img",
+   "background": "https://images.metahub.space/background/medium/tt2342499/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2342499/img",
+   "description": "A young and single crew lives, loves and works aboard a luxurious yacht, meeting the ever-changing needs of demanding clients while visiting some of the world's most beautiful destinations.",
+   "releaseInfo": "2013\u2013",
+   "imdbRating": "7.5",
+   "genres": [
+    "Reality-TV"
+   ]
+  }
+ ]
+}
