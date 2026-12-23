@@ -11,8 +11,8 @@ Env: AIO_MANIFEST (secret, the main AIOStreams manifest URL). DRY=1 skips lookup
 import json, os, sys, time, urllib.parse, urllib.request
 
 SRC = 'https://torrent-catalogs.strem.fun'
-ROWS = [('movie', 'top-movies', 'popular-movies', 'Popular Movies'),
-        ('series', 'top-series', 'popular-shows', 'Popular Shows')]
+ROWS = [('movie', 'top-movies', 'playable-popular-movies', 'Popular Movies'),
+        ('series', 'top-series', 'playable-popular-shows', 'Popular Shows')]
 PAGES = 3              # 20 titles per page from the source
 KEEP = 40              # max titles per row
 MAX_LOOKUPS = 70       # per run; public instance allows ~100 up front, +1/minute
