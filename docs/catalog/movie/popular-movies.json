@@ -1,0 +1,465 @@
+{
+ "metas": [
+  {
+   "id": "tt45368240",
+   "type": "movie",
+   "name": "You Can See Everything",
+   "poster": "https://images.metahub.space/poster/small/tt45368240/img",
+   "background": "https://images.metahub.space/background/medium/tt45368240/img",
+   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
+   "description": "Thirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.9",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ]
+  },
+  {
+   "id": "tt34890576",
+   "type": "movie",
+   "name": "Clayface",
+   "poster": "https://images.metahub.space/poster/small/tt34890576/img",
+   "background": "https://images.metahub.space/background/medium/tt34890576/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34890576/img",
+   "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.4",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt2056785",
+   "type": "movie",
+   "name": "Wildwood",
+   "poster": "https://images.metahub.space/poster/small/tt2056785/img",
+   "background": "https://images.metahub.space/background/medium/tt2056785/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
+   "description": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
+   "releaseInfo": "2026",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt27419420",
+   "type": "movie",
+   "name": "Street Fighter",
+   "poster": "https://images.metahub.space/poster/small/tt27419420/img",
+   "background": "https://images.metahub.space/background/medium/tt27419420/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27419420/img",
+   "description": "Street Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction.",
+   "releaseInfo": "2026",
+   "imdbRating": "6.2",
+   "genres": [
+    "Action"
+   ]
+  },
+  {
+   "id": "tt11995650",
+   "type": "movie",
+   "name": "I Play Rocky",
+   "poster": "https://images.metahub.space/poster/small/tt11995650/img",
+   "background": "https://images.metahub.space/background/medium/tt11995650/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11995650/img",
+   "description": "A failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Biography",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt35866986",
+   "type": "movie",
+   "name": "How to Rob a Bank",
+   "poster": "https://images.metahub.space/poster/small/tt35866986/img",
+   "background": "https://images.metahub.space/background/medium/tt35866986/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35866986/img",
+   "description": "Bank robbers are posting their heists on social media, causing police to chase them.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.metahub.space/poster/small/tt18270542/img",
+   "background": "https://images.metahub.space/background/medium/tt18270542/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
+   "description": "The film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future wor...",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Family",
+    "Sci-Fi"
+   ]
+  },
+  {
+   "id": "tt36482679",
+   "type": "movie",
+   "name": "The Only Living Pickpocket in New York",
+   "poster": "https://images.metahub.space/poster/small/tt36482679/img",
+   "background": "https://images.metahub.space/background/medium/tt36482679/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36482679/img",
+   "description": "When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Crime",
+    "Sci-Fi",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt34385689",
+   "type": "movie",
+   "name": "Paper Tiger",
+   "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+   "background": "https://images.metahub.space/background/medium/tt34385689/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
+   "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
+   "releaseInfo": "2026",
+   "imdbRating": "6.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt16995302",
+   "type": "movie",
+   "name": "The Man with the Bag",
+   "poster": "https://images.metahub.space/poster/small/tt16995302/img",
+   "background": "https://images.metahub.space/background/medium/tt16995302/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
+   "description": "When Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back.",
+   "releaseInfo": "2026",
+   "imdbRating": "5.6",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt29611136",
+   "type": "movie",
+   "name": "Wicker",
+   "poster": "https://images.metahub.space/poster/small/tt29611136/img",
+   "background": "https://images.metahub.space/background/medium/tt29611136/img",
+   "logo": "https://images.metahub.space/logo/medium/tt29611136/img",
+   "description": "An ostracized fisherwoman commissions the local basketmaker to weave her a husband, but when her wicker creation proves unexpectedly extraordinary, his presence ignites jealousy and upheaval that threatens their quiet village.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt38807532",
+   "type": "movie",
+   "name": "Batman Knightfall Part 2: Knightquest",
+   "poster": "https://images.metahub.space/poster/small/tt38807532/img",
+   "background": "https://images.metahub.space/background/medium/tt38807532/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38807532/img",
+   "description": "Arkham Asylum's destruction releases Gotham's most dangerous criminals onto the streets. Batman must recapture them while being pushed to his breaking point, leading to an ultimate showdown with the formidable Bane.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt22084616",
+   "type": "movie",
+   "name": "Spider-Man: Brand New Day",
+   "poster": "https://images.metahub.space/poster/small/tt22084616/img",
+   "background": "https://images.metahub.space/background/medium/tt22084616/img",
+   "logo": "https://images.metahub.space/logo/medium/tt22084616/img",
+   "description": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
+   "releaseInfo": "2026",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt28535715",
+   "type": "movie",
+   "name": "Whalefall",
+   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+   "background": "https://images.metahub.space/background/medium/tt28535715/img",
+   "logo": "https://images.metahub.space/logo/medium/tt28535715/img",
+   "description": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Horror"
+   ]
+  },
+  {
+   "id": "tt37510326",
+   "type": "movie",
+   "name": "The Social Reckoning",
+   "poster": "https://images.metahub.space/poster/small/tt37510326/img",
+   "background": "https://images.metahub.space/background/medium/tt37510326/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37510326/img",
+   "description": "Follows Frances Haugen, a young Facebook engineer, who enlisted the help of Jeff Horwitz, a Wall Street Journal reporter, to blow the whistle on the social network's most guarded secrets.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Biography",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt38058097",
+   "type": "movie",
+   "name": "Club Kid",
+   "poster": "https://images.metahub.space/poster/small/tt38058097/img",
+   "background": "https://images.metahub.space/background/medium/tt38058097/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38058097/img",
+   "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+   "releaseInfo": "2026",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt2321555",
+   "type": "movie",
+   "name": "The Cat in the Hat",
+   "poster": "https://images.metahub.space/poster/small/tt2321555/img",
+   "background": "https://images.metahub.space/background/medium/tt2321555/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2321555/img",
+   "description": "Meet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme.",
+   "releaseInfo": "2026",
+   "imdbRating": "6.5",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt37593192",
+   "type": "movie",
+   "name": "Bad Day",
+   "poster": "https://images.metahub.space/poster/small/tt37593192/img",
+   "background": "https://images.metahub.space/background/medium/tt37593192/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
+   "description": "A single mother struggles to fulfill a small promise to her daughter during the most devastating day she's ever faced.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt9213874",
+   "type": "movie",
+   "name": "Breeder",
+   "poster": "https://images.metahub.space/poster/small/tt9213874/img",
+   "background": "https://images.metahub.space/background/medium/tt9213874/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9213874/img",
+   "description": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there's a catch.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "En nombre de otro",
+   "poster": "https://images.metahub.space/poster/small/tt38973703/img",
+   "background": "https://images.metahub.space/background/medium/tt38973703/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
+   "releaseInfo": "2026",
+   "genres": [
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt27988879",
+   "type": "movie",
+   "name": "Ramayana",
+   "poster": "https://images.metahub.space/poster/small/tt27988879/img",
+   "background": "https://images.metahub.space/background/medium/tt27988879/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27988879/img",
+   "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt14371256",
+   "type": "movie",
+   "name": "Klara and the Sun",
+   "poster": "https://images.metahub.space/poster/small/tt14371256/img",
+   "background": "https://images.metahub.space/background/medium/tt14371256/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14371256/img",
+   "description": "A robot girl designed to prevent loneliness tries to save a heartbroken family of humans.",
+   "releaseInfo": "2026",
+   "imdbRating": "6.4",
+   "genres": [
+    "Drama",
+    "Sci-Fi"
+   ]
+  },
+  {
+   "id": "tt36413910",
+   "type": "movie",
+   "name": "The Mosquito Bowl",
+   "poster": "https://images.metahub.space/poster/small/tt36413910/img",
+   "background": "https://images.metahub.space/background/medium/tt36413910/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36413910/img",
+   "description": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ]
+  },
+  {
+   "id": "tt34374553",
+   "type": "movie",
+   "name": "Victorian Psycho",
+   "poster": "https://images.metahub.space/poster/small/tt34374553/img",
+   "background": "https://images.metahub.space/background/medium/tt34374553/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34374553/img",
+   "description": "In 1858, an eccentric young governess, Winifred Notty, arrives at the remote gothic manor Ensor House. As Winifred assimilates, staff begin to inexplicably disappear, and the owners wonder if something is amiss about this new gove...",
+   "releaseInfo": "2026",
+   "imdbRating": "6.1",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt32213169",
+   "type": "movie",
+   "name": "Way of the Warrior Kid",
+   "poster": "https://images.metahub.space/poster/small/tt32213169/img",
+   "background": "https://images.metahub.space/background/medium/tt32213169/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32213169/img",
+   "description": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "The Odyssey",
+   "poster": "https://images.metahub.space/poster/small/tt33764258/img",
+   "background": "https://images.metahub.space/background/medium/tt33764258/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33764258/img",
+   "description": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
+   "releaseInfo": "2026",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt35410859",
+   "type": "movie",
+   "name": "Fjord",
+   "poster": "https://images.metahub.space/poster/small/tt35410859/img",
+   "background": "https://images.metahub.space/background/medium/tt35410859/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35410859/img",
+   "description": "An immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt40311603",
+   "type": "movie",
+   "name": "Ghosts: The Possession of Button House",
+   "poster": "https://images.metahub.space/poster/small/tt40311603/img",
+   "background": "https://images.metahub.space/background/medium/tt40311603/img",
+   "logo": "https://images.metahub.space/logo/medium/tt40311603/img",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt34382912",
+   "type": "movie",
+   "name": "The Gallerist",
+   "poster": "https://images.metahub.space/poster/small/tt34382912/img",
+   "background": "https://images.metahub.space/background/medium/tt34382912/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34382912/img",
+   "description": "A gallerist, driven by desperation, hatches a scheme to sell a dead guy at Art Basel Miami.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt17055444",
+   "type": "movie",
+   "name": "Hershey",
+   "poster": "https://images.metahub.space/poster/small/tt17055444/img",
+   "background": "https://images.metahub.space/background/medium/tt17055444/img",
+   "logo": "https://images.metahub.space/logo/medium/tt17055444/img",
+   "description": "The origin story of Milton and Kitty Hershey, who, when confronted by tragedy, determine to leave their amassed chocolate fortune in the hands of children.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt1756855",
+   "type": "movie",
+   "name": "Coyote vs. Acme",
+   "poster": "https://images.metahub.space/poster/small/tt1756855/img",
+   "background": "https://images.metahub.space/background/medium/tt1756855/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1756855/img",
+   "description": "After enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.3",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ]
+  }
+ ]
+}

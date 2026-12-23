@@ -1,0 +1,28 @@
+{
+ "id": "local.popular.rows",
+ "version": "1.0.0",
+ "name": "Popular Rows",
+ "description": "Most-watched titles that have a real playable copy",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie",
+  "series"
+ ],
+ "idPrefixes": [
+  "tt"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "popular-movies",
+   "name": "Popular Movies"
+  },
+  {
+   "type": "series",
+   "id": "popular-shows",
+   "name": "Popular Shows"
+  }
+ ]
+}
