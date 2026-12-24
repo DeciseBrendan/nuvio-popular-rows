@@ -49,18 +49,18 @@
    ]
   },
   {
-   "id": "tt18224594",
+   "id": "tt26598805",
    "type": "series",
-   "name": "Blade Runner 2099",
-   "poster": "https://images.metahub.space/poster/small/tt18224594/img",
-   "background": "https://images.metahub.space/background/medium/tt18224594/img",
-   "logo": "https://images.metahub.space/logo/medium/tt18224594/img",
-   "description": "Takes place fifty years after the events of \"Blade Runner 2049\".",
-   "releaseInfo": "2026",
+   "name": "Nocturne",
+   "poster": "https://images.metahub.space/poster/small/tt26598805/img",
+   "background": "https://images.metahub.space/background/medium/tt26598805/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
+   "description": "Ex-soldier Jonah Lynn leaves Philadelphia for a quiet life. When serial killer Jurek Walter threatens his new home and family, Jonah must protect them, even as he sends his FBI agent daughter Saga to track the killer's last victim.",
+   "releaseInfo": "2026\u2013",
    "genres": [
-    "Action",
+    "Crime",
     "Drama",
-    "Mystery"
+    "Thriller"
    ]
   },
   {
@@ -76,6 +76,52 @@
    "genres": [
     "Animation",
     "Comedy"
+   ]
+  },
+  {
+   "id": "tt18224594",
+   "type": "series",
+   "name": "Blade Runner 2099",
+   "poster": "https://images.metahub.space/poster/small/tt18224594/img",
+   "background": "https://images.metahub.space/background/medium/tt18224594/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18224594/img",
+   "description": "Takes place fifty years after the events of \"Blade Runner 2049\".",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Stick",
+   "poster": "https://images.metahub.space/poster/small/tt31710249/img",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "description": "An over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success.",
+   "releaseInfo": "2025\u2013",
+   "imdbRating": "7.2",
+   "genres": [
+    "Comedy",
+    "Sport"
+   ]
+  },
+  {
+   "id": "tt0206512",
+   "type": "series",
+   "name": "SpongeBob SquarePants",
+   "poster": "https://images.metahub.space/poster/small/tt0206512/img",
+   "background": "https://images.metahub.space/background/medium/tt0206512/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0206512/img",
+   "description": "The misadventures of a talking sea sponge who works at a fast food restaurant, attends a boating school, and lives in an underwater pineapple.",
+   "releaseInfo": "1999\u2013",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
    ]
   },
   {
@@ -109,50 +155,19 @@
    ]
   },
   {
-   "id": "tt0206512",
+   "id": "tt15203646",
    "type": "series",
-   "name": "SpongeBob SquarePants",
-   "poster": "https://images.metahub.space/poster/small/tt0206512/img",
-   "background": "https://images.metahub.space/background/medium/tt0206512/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0206512/img",
-   "description": "The misadventures of a talking sea sponge who works at a fast food restaurant, attends a boating school, and lives in an underwater pineapple.",
-   "releaseInfo": "1999\u2013",
-   "imdbRating": "8.2",
+   "name": "Bad Monkey",
+   "poster": "https://images.metahub.space/poster/small/tt15203646/img",
+   "background": "https://images.metahub.space/background/medium/tt15203646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
+   "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "7.4",
    "genres": [
-    "Animation",
     "Comedy",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt7631058",
-   "type": "series",
-   "name": "The Lord of the Rings: The Rings of Power",
-   "poster": "https://images.metahub.space/poster/small/tt7631058/img",
-   "background": "https://images.metahub.space/background/medium/tt7631058/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7631058/img",
-   "description": "Epic drama set thousands of years before the events of J.R.R. Tolkien's 'The Hobbit' and 'The Lord of the Rings' follows an ensemble cast of characters, both familiar and new, as they confront the long-feared re-emergence of evil ...",
-   "releaseInfo": "2022\u2013",
-   "imdbRating": "6.8",
-   "genres": [
-    "Action",
-    "Adventure",
+    "Crime",
     "Drama"
-   ]
-  },
-  {
-   "id": "tt0096697",
-   "type": "series",
-   "name": "The Simpsons",
-   "poster": "https://images.metahub.space/poster/small/tt0096697/img",
-   "background": "https://images.metahub.space/background/medium/tt0096697/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
-   "description": "The satiric half-hour adventures of a working-class family in the misfit city of Springfield.",
-   "releaseInfo": "1989\u2013",
-   "imdbRating": "8.6",
-   "genres": [
-    "Animation",
-    "Comedy"
    ]
   },
   {
@@ -172,6 +187,37 @@
    ]
   },
   {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "The Simpsons",
+   "poster": "https://images.metahub.space/poster/small/tt0096697/img",
+   "background": "https://images.metahub.space/background/medium/tt0096697/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
+   "description": "The satiric half-hour adventures of a working-class family in the misfit city of Springfield.",
+   "releaseInfo": "1989\u2013",
+   "imdbRating": "8.6",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt7631058",
+   "type": "series",
+   "name": "The Lord of the Rings: The Rings of Power",
+   "poster": "https://images.metahub.space/poster/small/tt7631058/img",
+   "background": "https://images.metahub.space/background/medium/tt7631058/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7631058/img",
+   "description": "Epic drama set thousands of years before the events of J.R.R. Tolkien's 'The Hobbit' and 'The Lord of the Rings' follows an ensemble cast of characters, both familiar and new, as they confront the long-feared re-emergence of evil ...",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
    "id": "tt14218830",
    "type": "series",
    "name": "Abbott Elementary",
@@ -186,21 +232,6 @@
    ]
   },
   {
-   "id": "tt26598805",
-   "type": "series",
-   "name": "Nocturne",
-   "poster": "https://images.metahub.space/poster/small/tt26598805/img",
-   "background": "https://images.metahub.space/background/medium/tt26598805/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
-   "description": "Ex-soldier Jonah Lynn leaves Philadelphia for a quiet life. When serial killer Jurek Walter threatens his new home and family, Jonah must protect them, even as he sends his FBI agent daughter Saga to track the killer's last victim.",
-   "releaseInfo": "2026\u2013",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ]
-  },
-  {
    "id": "tt37196475",
    "type": "series",
    "name": "Frisco King",
@@ -210,6 +241,52 @@
    "description": "Ex-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas.",
    "releaseInfo": "2027\u2013",
    "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "poster": "https://images.metahub.space/poster/small/tt32375763/img",
+   "background": "https://images.metahub.space/background/medium/tt32375763/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
+   "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe.",
+   "releaseInfo": "2026\u2013",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0413573",
+   "type": "series",
+   "name": "Grey's Anatomy",
+   "poster": "https://images.metahub.space/poster/small/tt0413573/img",
+   "background": "https://images.metahub.space/background/medium/tt0413573/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0413573/img",
+   "description": "A drama centered on the personal and professional lives of five surgical interns and their supervisors.",
+   "releaseInfo": "2005\u2013",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt36849871",
+   "type": "series",
+   "name": "Marshals",
+   "poster": "https://images.metahub.space/poster/small/tt36849871/img",
+   "background": "https://images.metahub.space/background/medium/tt36849871/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36849871/img",
+   "description": "Ex-Navy SEAL Kayce Dutton leaves the Yellowstone ranch to work with an elite U.S. Marshals team.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "6.2",
+   "genres": [
+    "Action",
     "Crime",
     "Drama"
    ]
@@ -231,113 +308,6 @@
    ]
   },
   {
-   "id": "tt0413573",
-   "type": "series",
-   "name": "Grey's Anatomy",
-   "poster": "https://images.metahub.space/poster/small/tt0413573/img",
-   "background": "https://images.metahub.space/background/medium/tt0413573/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0413573/img",
-   "description": "A drama centered on the personal and professional lives of five surgical interns and their supervisors.",
-   "releaseInfo": "2005\u2013",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Romance"
-   ]
-  },
-  {
-   "id": "tt31710249",
-   "type": "series",
-   "name": "Stick",
-   "poster": "https://images.metahub.space/poster/small/tt31710249/img",
-   "background": "https://images.metahub.space/background/medium/tt31710249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
-   "description": "An over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success.",
-   "releaseInfo": "2025\u2013",
-   "imdbRating": "7.2",
-   "genres": [
-    "Comedy",
-    "Sport"
-   ]
-  },
-  {
-   "id": "tt15203646",
-   "type": "series",
-   "name": "Bad Monkey",
-   "poster": "https://images.metahub.space/poster/small/tt15203646/img",
-   "background": "https://images.metahub.space/background/medium/tt15203646/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
-   "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-   "releaseInfo": "2024\u2013",
-   "imdbRating": "7.4",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt15428778",
-   "type": "series",
-   "name": "Mayfair Witches",
-   "poster": "https://images.metahub.space/poster/small/tt15428778/img",
-   "background": "https://images.metahub.space/background/medium/tt15428778/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15428778/img",
-   "description": "A neurosurgeon discovers she is the unlikely heir to a family of witches and must contend with a sinister presence that has haunted her family for generations.",
-   "releaseInfo": "2023\u2013",
-   "imdbRating": "6.2",
-   "genres": [
-    "Drama",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt36849871",
-   "type": "series",
-   "name": "Marshals",
-   "poster": "https://images.metahub.space/poster/small/tt36849871/img",
-   "background": "https://images.metahub.space/background/medium/tt36849871/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36849871/img",
-   "description": "Ex-Navy SEAL Kayce Dutton leaves the Yellowstone ranch to work with an elite U.S. Marshals team.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "6.2",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt0072562",
-   "type": "series",
-   "name": "Saturday Night Live",
-   "poster": "https://images.metahub.space/poster/small/tt0072562/img",
-   "background": "https://images.metahub.space/background/medium/tt0072562/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0072562/img",
-   "description": "Actors, comedians and artists get together to perform short, hilarious skits on current, intelligent and at times ridiculous topics.",
-   "releaseInfo": "1975\u2013",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Music"
-   ]
-  },
-  {
-   "id": "tt36153709",
-   "type": "series",
-   "name": "The Fall and Rise of Reggie Dinkins",
-   "poster": "https://images.metahub.space/poster/small/tt36153709/img",
-   "background": "https://images.metahub.space/background/medium/tt36153709/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36153709/img",
-   "description": "A fallen football player star seeks redemption and a chance to restore his tarnished reputation.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "6.9",
-   "genres": [
-    "Comedy",
-    "Sport"
-   ]
-  },
-  {
    "id": "tt40197357",
    "type": "series",
    "name": "Scrubs",
@@ -353,21 +323,6 @@
    ]
   },
   {
-   "id": "tt32375763",
-   "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.metahub.space/poster/small/tt32375763/img",
-   "background": "https://images.metahub.space/background/medium/tt32375763/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
-   "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe.",
-   "releaseInfo": "2026\u2013",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ]
-  },
-  {
    "id": "tt11379026",
    "type": "series",
    "name": "Ghosts",
@@ -380,20 +335,6 @@
    "genres": [
     "Comedy",
     "Fantasy"
-   ]
-  },
-  {
-   "id": "tt31589662",
-   "type": "series",
-   "name": "Georgie & Mandy's First Marriage",
-   "poster": "https://images.metahub.space/poster/small/tt31589662/img",
-   "background": "https://images.metahub.space/background/medium/tt31589662/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31589662/img",
-   "description": "Georgie and Mandy navigate the challenges of adulthood, parenting, and marriage while raising their young family in Texas.",
-   "releaseInfo": "2024\u2013",
-   "imdbRating": "7.1",
-   "genres": [
-    "Comedy"
    ]
   },
   {
@@ -429,34 +370,76 @@
    ]
   },
   {
-   "id": "tt35515227",
+   "id": "tt15428778",
    "type": "series",
-   "name": "CIA",
-   "poster": "https://images.metahub.space/poster/small/tt35515227/img",
-   "background": "https://images.metahub.space/background/medium/tt35515227/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35515227/img",
-   "description": "Follows a partnership between an FBI agent and a CIA Case Officer who work together on a clandestine taskforce to prevent domestic terrorism in New York.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "6.3",
+   "name": "Mayfair Witches",
+   "poster": "https://images.metahub.space/poster/small/tt15428778/img",
+   "background": "https://images.metahub.space/background/medium/tt15428778/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15428778/img",
+   "description": "A neurosurgeon discovers she is the unlikely heir to a family of witches and must contend with a sinister presence that has haunted her family for generations.",
+   "releaseInfo": "2023\u2013",
+   "imdbRating": "6.2",
    "genres": [
-    "Action",
-    "Adventure",
-    "Crime"
+    "Drama",
+    "Fantasy"
    ]
   },
   {
-   "id": "tt11198330",
+   "id": "tt0072562",
    "type": "series",
-   "name": "House of the Dragon",
-   "poster": "https://images.metahub.space/poster/small/tt11198330/img",
-   "background": "https://images.metahub.space/background/medium/tt11198330/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11198330/img",
-   "description": "An internal succession war within House Targaryen at the height of its power, 172 years before the birth of Daenerys Targaryen.",
-   "releaseInfo": "2022\u2013",
-   "imdbRating": "8.2",
+   "name": "Saturday Night Live",
+   "poster": "https://images.metahub.space/poster/small/tt0072562/img",
+   "background": "https://images.metahub.space/background/medium/tt0072562/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072562/img",
+   "description": "Actors, comedians and artists get together to perform short, hilarious skits on current, intelligent and at times ridiculous topics.",
+   "releaseInfo": "1975\u2013",
+   "imdbRating": "8.0",
    "genres": [
-    "Action",
-    "Adventure",
+    "Comedy",
+    "Music"
+   ]
+  },
+  {
+   "id": "tt52101992",
+   "type": "series",
+   "name": "Timberlake",
+   "poster": "https://images.metahub.space/poster/small/tt52101992/img",
+   "background": "https://images.metahub.space/background/medium/tt52101992/img",
+   "logo": "https://images.metahub.space/logo/medium/tt52101992/img",
+   "description": "Four-part documentary series exploring the personal and professional life of Justin Timberlake, featuring archival footage and interviews with Timberlake, Jessica Biel, and others.",
+   "releaseInfo": "2026\u2013",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ]
+  },
+  {
+   "id": "tt36153709",
+   "type": "series",
+   "name": "The Fall and Rise of Reggie Dinkins",
+   "poster": "https://images.metahub.space/poster/small/tt36153709/img",
+   "background": "https://images.metahub.space/background/medium/tt36153709/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36153709/img",
+   "description": "A fallen football player star seeks redemption and a chance to restore his tarnished reputation.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "6.9",
+   "genres": [
+    "Comedy",
+    "Sport"
+   ]
+  },
+  {
+   "id": "tt50135636",
+   "type": "series",
+   "name": "Mr & Mrs Office",
+   "poster": "https://live.metahub.space/poster/small/tt50135636/img",
+   "background": "https://live.metahub.space/background/medium/tt50135636/img",
+   "logo": "https://live.metahub.space/logo/medium/tt50135636/img",
+   "description": "Mr & Mrs Office explores the comedic and chaotic worlds of work-life balance, relationships, and corporate dynamics. The plot centers around a couple navigating the daily grind, combining relatable office tropes with domestic humor and romance.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
     "Drama"
    ]
   },
@@ -475,29 +458,46 @@
    ]
   },
   {
-   "id": "tt52101992",
+   "id": "tt14186672",
    "type": "series",
-   "name": "Timberlake",
-   "poster": "https://images.metahub.space/poster/small/tt52101992/img",
-   "background": "https://images.metahub.space/background/medium/tt52101992/img",
-   "logo": "https://images.metahub.space/logo/medium/tt52101992/img",
-   "description": "Four-part documentary series exploring the personal and professional life of Justin Timberlake, featuring archival footage and interviews with Timberlake, Jessica Biel, and others.",
-   "releaseInfo": "2026\u2013",
+   "name": "Landman",
+   "poster": "https://images.metahub.space/poster/small/tt14186672/img",
+   "background": "https://images.metahub.space/background/medium/tt14186672/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14186672/img",
+   "description": "A modern-day tale of fortune seeking in the world of West Texas oil rigs.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "8.2",
    "genres": [
-    "Documentary",
-    "Biography"
+    "Crime",
+    "Drama",
+    "Western"
    ]
   },
   {
-   "id": "tt21433690",
+   "id": "tt31812476",
    "type": "series",
-   "name": "St. Denis Medical",
-   "poster": "https://images.metahub.space/poster/small/tt21433690/img",
-   "background": "https://images.metahub.space/background/medium/tt21433690/img",
-   "logo": "https://images.metahub.space/logo/medium/tt21433690/img",
-   "description": "It follows an underfunded, understaffed hospital where the doctors and nurses try their best to treat patients while maintaining their own sanity.",
+   "name": "Beast Games",
+   "poster": "https://images.metahub.space/poster/small/tt31812476/img",
+   "background": "https://images.metahub.space/background/medium/tt31812476/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31812476/img",
+   "description": "A reality-competition show, in which over 1,000 contestants play for a single $5 million cash payout.",
    "releaseInfo": "2024\u2013",
-   "imdbRating": "7.2",
+   "imdbRating": "5.9",
+   "genres": [
+    "Game-Show",
+    "Reality-TV"
+   ]
+  },
+  {
+   "id": "tt31589662",
+   "type": "series",
+   "name": "Georgie & Mandy's First Marriage",
+   "poster": "https://images.metahub.space/poster/small/tt31589662/img",
+   "background": "https://images.metahub.space/background/medium/tt31589662/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31589662/img",
+   "description": "Georgie and Mandy navigate the challenges of adulthood, parenting, and marriage while raising their young family in Texas.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "7.1",
    "genres": [
     "Comedy"
    ]
@@ -512,22 +512,6 @@
    "description": "Follows the Major Case Response Team (MCRT for short) of the Naval Criminal Investigative Servic (also known as NCIS) as they investigate criminal cases connected to the US Navy and Marines Corps personnel and their families.",
    "releaseInfo": "2003\u2013",
    "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt7491982",
-   "type": "series",
-   "name": "FBI",
-   "poster": "https://images.metahub.space/poster/small/tt7491982/img",
-   "background": "https://images.metahub.space/background/medium/tt7491982/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7491982/img",
-   "description": "Follows the inner workings of the New York Field Office of the Federal Bureau of Investigation (also known as the FBI for short) as they fight to keep New York City and the country safe.",
-   "releaseInfo": "2018\u2013",
-   "imdbRating": "7.1",
    "genres": [
     "Action",
     "Crime",
@@ -551,6 +535,22 @@
    ]
   },
   {
+   "id": "tt11198330",
+   "type": "series",
+   "name": "House of the Dragon",
+   "poster": "https://images.metahub.space/poster/small/tt11198330/img",
+   "background": "https://images.metahub.space/background/medium/tt11198330/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11198330/img",
+   "description": "An internal succession war within House Targaryen at the height of its power, 172 years before the birth of Daenerys Targaryen.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
    "id": "tt2261391",
    "type": "series",
    "name": "Chicago Fire",
@@ -566,46 +566,50 @@
    ]
   },
   {
-   "id": "tt21376524",
+   "id": "tt15557874",
    "type": "series",
-   "name": "Animal Control",
-   "poster": "https://images.metahub.space/poster/small/tt21376524/img",
-   "background": "https://images.metahub.space/background/medium/tt21376524/img",
-   "logo": "https://images.metahub.space/logo/medium/tt21376524/img",
-   "description": "A group of animal control workers begin to see their lives complicated by humans and not so much by animals.",
+   "name": "The Traitors",
+   "poster": "https://images.metahub.space/poster/small/tt15557874/img",
+   "background": "https://images.metahub.space/background/medium/tt15557874/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15557874/img",
+   "description": "Contestants in the game move into a majestic castle and work as a team to complete a series of dramatic and challenging missions to earn money for the prize pot. Some contestants are loyal--but some are traitors.",
    "releaseInfo": "2023\u2013",
-   "imdbRating": "6.9",
+   "imdbRating": "7.7",
    "genres": [
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt21047514",
-   "type": "series",
-   "name": "Make Some Noise",
-   "poster": "https://images.metahub.space/poster/small/tt21047514/img",
-   "background": "https://images.metahub.space/background/medium/tt21047514/img",
-   "logo": "https://images.metahub.space/logo/medium/tt21047514/img",
-   "description": "An improvisational game show, spun off from an episode of Game Changer, where contestants create wildly inventive scenes based on prompts delivered by host (and :Dropout CEO) Sam Reich.",
-   "releaseInfo": "2022\u2013",
-   "imdbRating": "8.9",
-   "genres": [
-    "Comedy",
-    "Game-Show"
-   ]
-  },
-  {
-   "id": "tt2342499",
-   "type": "series",
-   "name": "Below Deck",
-   "poster": "https://images.metahub.space/poster/small/tt2342499/img",
-   "background": "https://images.metahub.space/background/medium/tt2342499/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2342499/img",
-   "description": "A young and single crew lives, loves and works aboard a luxurious yacht, meeting the ever-changing needs of demanding clients while visiting some of the world's most beautiful destinations.",
-   "releaseInfo": "2013\u2013",
-   "imdbRating": "7.5",
-   "genres": [
+    "Game-Show",
     "Reality-TV"
+   ]
+  },
+  {
+   "id": "tt0203259",
+   "type": "series",
+   "name": "Law & Order: Special Victims Unit",
+   "poster": "https://images.metahub.space/poster/small/tt0203259/img",
+   "background": "https://images.metahub.space/background/medium/tt0203259/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0203259/img",
+   "description": "Follows the NYPD's specially trained squad of detectives who investigate sex crimes, including rape, paedophilia, child abuse, human trafficking and domestic violence.",
+   "releaseInfo": "1999\u2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt2805096",
+   "type": "series",
+   "name": "Chicago P.D.",
+   "poster": "https://images.metahub.space/poster/small/tt2805096/img",
+   "background": "https://images.metahub.space/background/medium/tt2805096/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2805096/img",
+   "description": "Follows the lives of the personnel of the fictional 21st District, which houses both uniformed officers and the department's elite Intelligence Unit as they fight every day to keep the city of Chicago, Illinois safe.",
+   "releaseInfo": "2014\u2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
    ]
   }
  ]

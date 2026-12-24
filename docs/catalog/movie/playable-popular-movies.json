@@ -284,33 +284,19 @@
    ]
   },
   {
-   "id": "tt27988879",
+   "id": "tt2321555",
    "type": "movie",
-   "name": "Ramayana",
-   "poster": "https://images.metahub.space/poster/small/tt27988879/img",
-   "background": "https://images.metahub.space/background/medium/tt27988879/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27988879/img",
-   "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+   "name": "The Cat in the Hat",
+   "poster": "https://images.metahub.space/poster/small/tt2321555/img",
+   "background": "https://images.metahub.space/background/medium/tt2321555/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2321555/img",
+   "description": "Meet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme.",
    "releaseInfo": "2026",
+   "imdbRating": "6.5",
    "genres": [
-    "Action",
+    "Animation",
     "Adventure",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt14371256",
-   "type": "movie",
-   "name": "Klara and the Sun",
-   "poster": "https://images.metahub.space/poster/small/tt14371256/img",
-   "background": "https://images.metahub.space/background/medium/tt14371256/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14371256/img",
-   "description": "A robot girl designed to prevent loneliness tries to save a heartbroken family of humans.",
-   "releaseInfo": "2026",
-   "imdbRating": "6.4",
-   "genres": [
-    "Drama",
-    "Sci-Fi"
+    "Comedy"
    ]
   },
   {
@@ -329,21 +315,6 @@
    ]
   },
   {
-   "id": "tt34374553",
-   "type": "movie",
-   "name": "Victorian Psycho",
-   "poster": "https://images.metahub.space/poster/small/tt34374553/img",
-   "background": "https://images.metahub.space/background/medium/tt34374553/img",
-   "logo": "https://images.metahub.space/logo/medium/tt34374553/img",
-   "description": "In 1858, an eccentric young governess, Winifred Notty, arrives at the remote gothic manor Ensor House. As Winifred assimilates, staff begin to inexplicably disappear, and the owners wonder if something is amiss about this new gove...",
-   "releaseInfo": "2026",
-   "imdbRating": "6.1",
-   "genres": [
-    "Horror",
-    "Thriller"
-   ]
-  },
-  {
    "id": "tt32213169",
    "type": "movie",
    "name": "Way of the Warrior Kid",
@@ -356,6 +327,36 @@
     "Action",
     "Adventure",
     "Comedy"
+   ]
+  },
+  {
+   "id": "tt14371256",
+   "type": "movie",
+   "name": "Klara and the Sun",
+   "poster": "https://images.metahub.space/poster/small/tt14371256/img",
+   "background": "https://images.metahub.space/background/medium/tt14371256/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14371256/img",
+   "description": "A robot girl designed to prevent loneliness tries to save a heartbroken family of humans.",
+   "releaseInfo": "2026",
+   "imdbRating": "6.4",
+   "genres": [
+    "Drama",
+    "Sci-Fi"
+   ]
+  },
+  {
+   "id": "tt34374553",
+   "type": "movie",
+   "name": "Victorian Psycho",
+   "poster": "https://images.metahub.space/poster/small/tt34374553/img",
+   "background": "https://images.metahub.space/background/medium/tt34374553/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34374553/img",
+   "description": "In 1858, an eccentric young governess, Winifred Notty, arrives at the remote gothic manor Ensor House. As Winifred assimilates, staff begin to inexplicably disappear, and the owners wonder if something is amiss about this new gove...",
+   "releaseInfo": "2026",
+   "imdbRating": "6.1",
+   "genres": [
+    "Horror",
+    "Thriller"
    ]
   },
   {
@@ -375,6 +376,35 @@
    ]
   },
   {
+   "id": "tt27988879",
+   "type": "movie",
+   "name": "Ramayana",
+   "poster": "https://images.metahub.space/poster/small/tt27988879/img",
+   "background": "https://images.metahub.space/background/medium/tt27988879/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27988879/img",
+   "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt37510326",
+   "type": "movie",
+   "name": "The Social Reckoning",
+   "poster": "https://images.metahub.space/poster/small/tt37510326/img",
+   "background": "https://images.metahub.space/background/medium/tt37510326/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37510326/img",
+   "description": "Follows Frances Haugen, a young Facebook engineer, who enlisted the help of Jeff Horwitz, a Wall Street Journal reporter, to blow the whistle on the social network's most guarded secrets.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Biography",
+    "Drama"
+   ]
+  },
+  {
    "id": "tt35410859",
    "type": "movie",
    "name": "Fjord",
@@ -383,23 +413,10 @@
    "logo": "https://images.metahub.space/logo/medium/tt35410859/img",
    "description": "An immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system.",
    "releaseInfo": "2026",
-   "imdbRating": "7.6",
+   "imdbRating": "7.4",
    "genres": [
     "Drama",
     "Thriller"
-   ]
-  },
-  {
-   "id": "tt40311603",
-   "type": "movie",
-   "name": "Ghosts: The Possession of Button House",
-   "poster": "https://images.metahub.space/poster/small/tt40311603/img",
-   "background": "https://images.metahub.space/background/medium/tt40311603/img",
-   "logo": "https://images.metahub.space/logo/medium/tt40311603/img",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Fantasy"
    ]
   },
   {
@@ -413,21 +430,6 @@
    "releaseInfo": "2026",
    "genres": [
     "Thriller"
-   ]
-  },
-  {
-   "id": "tt17055444",
-   "type": "movie",
-   "name": "Hershey",
-   "poster": "https://images.metahub.space/poster/small/tt17055444/img",
-   "background": "https://images.metahub.space/background/medium/tt17055444/img",
-   "logo": "https://images.metahub.space/logo/medium/tt17055444/img",
-   "description": "The origin story of Milton and Kitty Hershey, who, when confronted by tragedy, determine to leave their amassed chocolate fortune in the hands of children.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Biography",
-    "Drama",
-    "Family"
    ]
   },
   {
@@ -462,18 +464,31 @@
    ]
   },
   {
-   "id": "tt35538033",
+   "id": "tt40311603",
    "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.metahub.space/poster/small/tt35538033/img",
-   "background": "https://images.metahub.space/background/medium/tt35538033/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35538033/img",
-   "description": "Follows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive.",
+   "name": "Ghosts: The Possession of Button House",
+   "poster": "https://images.metahub.space/poster/small/tt40311603/img",
+   "background": "https://images.metahub.space/background/medium/tt40311603/img",
+   "logo": "https://images.metahub.space/logo/medium/tt40311603/img",
    "releaseInfo": "2026",
    "genres": [
-    "Action",
-    "Horror",
-    "Sci-Fi"
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt17055444",
+   "type": "movie",
+   "name": "Hershey",
+   "poster": "https://images.metahub.space/poster/small/tt17055444/img",
+   "background": "https://images.metahub.space/background/medium/tt17055444/img",
+   "logo": "https://images.metahub.space/logo/medium/tt17055444/img",
+   "description": "The origin story of Milton and Kitty Hershey, who, when confronted by tragedy, determine to leave their amassed chocolate fortune in the hands of children.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Family"
    ]
   },
   {
@@ -490,6 +505,21 @@
     "Drama",
     "History",
     "Musical"
+   ]
+  },
+  {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://images.metahub.space/poster/small/tt35538033/img",
+   "background": "https://images.metahub.space/background/medium/tt35538033/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35538033/img",
+   "description": "Follows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
    ]
   },
   {
@@ -525,6 +555,19 @@
    ]
   },
   {
+   "id": "tt37267166",
+   "type": "movie",
+   "name": "The Hunchback, Soul of Paris",
+   "poster": "https://images.metahub.space/poster/small/tt37267166/img",
+   "background": "https://images.metahub.space/background/medium/tt37267166/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37267166/img",
+   "description": "As cholera threatens to ravage the city of Paris in 1830, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
    "id": "tt10098420",
    "type": "movie",
    "name": "Drummer Boy",
@@ -552,48 +595,6 @@
     "Action",
     "Crime",
     "Drama"
-   ]
-  },
-  {
-   "id": "tt37267166",
-   "type": "movie",
-   "name": "The Hunchback, Soul of Paris",
-   "poster": "https://images.metahub.space/poster/small/tt37267166/img",
-   "background": "https://images.metahub.space/background/medium/tt37267166/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37267166/img",
-   "description": "As cholera threatens to ravage the city of Paris in 1830, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt30057115",
-   "type": "movie",
-   "name": "Killing Castro",
-   "poster": "https://images.metahub.space/poster/small/tt30057115/img",
-   "background": "https://images.metahub.space/background/medium/tt30057115/img",
-   "logo": "https://images.metahub.space/logo/medium/tt30057115/img",
-   "description": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, attempt to eliminate him by any means neces...",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "tt38192494",
-   "type": "movie",
-   "name": "Suriya 47",
-   "poster": "https://images.metahub.space/poster/small/tt38192494/img",
-   "background": "https://images.metahub.space/background/medium/tt38192494/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38192494/img",
-   "description": "Follows an eccentric police officer and his quirky team whose lives take an unexpected turn after they are assigned a new mission.",
-   "releaseInfo": "2027",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
    ]
   }
  ]
