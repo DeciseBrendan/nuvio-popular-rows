@@ -32,19 +32,18 @@
    ]
   },
   {
-   "id": "tt2056785",
+   "id": "tt36408401",
    "type": "movie",
-   "name": "Wildwood",
-   "poster": "https://images.metahub.space/poster/small/tt2056785/img",
-   "background": "https://images.metahub.space/background/medium/tt2056785/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
-   "description": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "poster": "https://images.metahub.space/poster/small/tt36408401/img",
+   "background": "https://images.metahub.space/background/medium/tt36408401/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
+   "description": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
    "releaseInfo": "2026",
-   "imdbRating": "8.7",
    "genres": [
-    "Animation",
-    "Adventure",
-    "Fantasy"
+    "Action",
+    "Comedy",
+    "Crime"
    ]
   },
   {
@@ -62,17 +61,19 @@
    ]
   },
   {
-   "id": "tt11995650",
+   "id": "tt2056785",
    "type": "movie",
-   "name": "I Play Rocky",
-   "poster": "https://images.metahub.space/poster/small/tt11995650/img",
-   "background": "https://images.metahub.space/background/medium/tt11995650/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11995650/img",
-   "description": "A failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.",
+   "name": "Wildwood",
+   "poster": "https://images.metahub.space/poster/small/tt2056785/img",
+   "background": "https://images.metahub.space/background/medium/tt2056785/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
+   "description": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
    "releaseInfo": "2026",
+   "imdbRating": "8.7",
    "genres": [
-    "Biography",
-    "Drama"
+    "Animation",
+    "Adventure",
+    "Fantasy"
    ]
   },
   {
@@ -88,6 +89,20 @@
     "Action",
     "Crime",
     "Thriller"
+   ]
+  },
+  {
+   "id": "tt11995650",
+   "type": "movie",
+   "name": "I Play Rocky",
+   "poster": "https://images.metahub.space/poster/small/tt11995650/img",
+   "background": "https://images.metahub.space/background/medium/tt11995650/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11995650/img",
+   "description": "A failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Biography",
+    "Drama"
    ]
   },
   {
@@ -121,22 +136,6 @@
    ]
   },
   {
-   "id": "tt34385689",
-   "type": "movie",
-   "name": "Paper Tiger",
-   "poster": "https://images.metahub.space/poster/small/tt34385689/img",
-   "background": "https://images.metahub.space/background/medium/tt34385689/img",
-   "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
-   "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
-   "releaseInfo": "2026",
-   "imdbRating": "6.9",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ]
-  },
-  {
    "id": "tt16995302",
    "type": "movie",
    "name": "The Man with the Bag",
@@ -145,7 +144,7 @@
    "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
    "description": "When Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back.",
    "releaseInfo": "2026",
-   "imdbRating": "5.6",
+   "imdbRating": "5.8",
    "genres": [
     "Action",
     "Comedy",
@@ -169,6 +168,22 @@
    ]
   },
   {
+   "id": "tt34385689",
+   "type": "movie",
+   "name": "Paper Tiger",
+   "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+   "background": "https://images.metahub.space/background/medium/tt34385689/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
+   "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
+   "releaseInfo": "2026",
+   "imdbRating": "6.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
    "id": "tt38807532",
    "type": "movie",
    "name": "Batman Knightfall Part 2: Knightquest",
@@ -181,21 +196,6 @@
     "Animation",
     "Adventure",
     "Crime"
-   ]
-  },
-  {
-   "id": "tt22084616",
-   "type": "movie",
-   "name": "Spider-Man: Brand New Day",
-   "poster": "https://images.metahub.space/poster/small/tt22084616/img",
-   "background": "https://images.metahub.space/background/medium/tt22084616/img",
-   "logo": "https://images.metahub.space/logo/medium/tt22084616/img",
-   "description": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
-   "releaseInfo": "2026",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Adventure"
    ]
   },
   {
@@ -214,17 +214,18 @@
    ]
   },
   {
-   "id": "tt37510326",
+   "id": "tt22084616",
    "type": "movie",
-   "name": "The Social Reckoning",
-   "poster": "https://images.metahub.space/poster/small/tt37510326/img",
-   "background": "https://images.metahub.space/background/medium/tt37510326/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37510326/img",
-   "description": "Follows Frances Haugen, a young Facebook engineer, who enlisted the help of Jeff Horwitz, a Wall Street Journal reporter, to blow the whistle on the social network's most guarded secrets.",
+   "name": "Spider-Man: Brand New Day",
+   "poster": "https://images.metahub.space/poster/small/tt22084616/img",
+   "background": "https://images.metahub.space/background/medium/tt22084616/img",
+   "logo": "https://images.metahub.space/logo/medium/tt22084616/img",
+   "description": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
    "releaseInfo": "2026",
+   "imdbRating": "8.0",
    "genres": [
-    "Biography",
-    "Drama"
+    "Action",
+    "Adventure"
    ]
   },
   {
@@ -243,19 +244,17 @@
    ]
   },
   {
-   "id": "tt2321555",
+   "id": "tt9213874",
    "type": "movie",
-   "name": "The Cat in the Hat",
-   "poster": "https://images.metahub.space/poster/small/tt2321555/img",
-   "background": "https://images.metahub.space/background/medium/tt2321555/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2321555/img",
-   "description": "Meet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme.",
+   "name": "Breeder",
+   "poster": "https://images.metahub.space/poster/small/tt9213874/img",
+   "background": "https://images.metahub.space/background/medium/tt9213874/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9213874/img",
+   "description": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there's a catch.",
    "releaseInfo": "2026",
-   "imdbRating": "6.5",
    "genres": [
-    "Animation",
-    "Adventure",
-    "Comedy"
+    "Horror",
+    "Thriller"
    ]
   },
   {
@@ -270,20 +269,6 @@
    "genres": [
     "Action",
     "Comedy"
-   ]
-  },
-  {
-   "id": "tt9213874",
-   "type": "movie",
-   "name": "Breeder",
-   "poster": "https://images.metahub.space/poster/small/tt9213874/img",
-   "background": "https://images.metahub.space/background/medium/tt9213874/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9213874/img",
-   "description": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there's a catch.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Horror",
-    "Thriller"
    ]
   },
   {
@@ -594,6 +579,21 @@
    "genres": [
     "Drama",
     "Thriller"
+   ]
+  },
+  {
+   "id": "tt38192494",
+   "type": "movie",
+   "name": "Suriya 47",
+   "poster": "https://images.metahub.space/poster/small/tt38192494/img",
+   "background": "https://images.metahub.space/background/medium/tt38192494/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38192494/img",
+   "description": "Follows an eccentric police officer and his quirky team whose lives take an unexpected turn after they are assigned a new mission.",
+   "releaseInfo": "2027",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
    ]
   }
  ]
