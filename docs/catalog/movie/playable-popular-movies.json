@@ -271,6 +271,21 @@
    ]
   },
   {
+   "id": "tt32213169",
+   "type": "movie",
+   "name": "Way of the Warrior Kid",
+   "poster": "https://images.metahub.space/poster/small/tt32213169/img",
+   "background": "https://images.metahub.space/background/medium/tt32213169/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32213169/img",
+   "description": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
    "id": "tt36413910",
    "type": "movie",
    "name": "The Mosquito Bowl",
@@ -286,18 +301,18 @@
    ]
   },
   {
-   "id": "tt32213169",
+   "id": "tt27988879",
    "type": "movie",
-   "name": "Way of the Warrior Kid",
-   "poster": "https://images.metahub.space/poster/small/tt32213169/img",
-   "background": "https://images.metahub.space/background/medium/tt32213169/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32213169/img",
-   "description": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
+   "name": "Ramayana",
+   "poster": "https://images.metahub.space/poster/small/tt27988879/img",
+   "background": "https://images.metahub.space/background/medium/tt27988879/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27988879/img",
+   "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
    "releaseInfo": "2026",
    "genres": [
     "Action",
     "Adventure",
-    "Comedy"
+    "Drama"
    ]
   },
   {
@@ -331,6 +346,34 @@
    ]
   },
   {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://images.metahub.space/poster/small/tt35538033/img",
+   "background": "https://images.metahub.space/background/medium/tt35538033/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35538033/img",
+   "description": "Follows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ]
+  },
+  {
+   "id": "tt40311603",
+   "type": "movie",
+   "name": "Ghosts: The Possession of Button House",
+   "poster": "https://images.metahub.space/poster/small/tt40311603/img",
+   "background": "https://images.metahub.space/background/medium/tt40311603/img",
+   "logo": "https://images.metahub.space/logo/medium/tt40311603/img",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
    "id": "tt33764258",
    "type": "movie",
    "name": "The Odyssey",
@@ -344,63 +387,6 @@
     "Action",
     "Adventure",
     "Drama"
-   ]
-  },
-  {
-   "id": "tt27988879",
-   "type": "movie",
-   "name": "Ramayana",
-   "poster": "https://images.metahub.space/poster/small/tt27988879/img",
-   "background": "https://images.metahub.space/background/medium/tt27988879/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27988879/img",
-   "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt37510326",
-   "type": "movie",
-   "name": "The Social Reckoning",
-   "poster": "https://images.metahub.space/poster/small/tt37510326/img",
-   "background": "https://images.metahub.space/background/medium/tt37510326/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37510326/img",
-   "description": "Follows Frances Haugen, a young Facebook engineer, who enlisted the help of Jeff Horwitz, a Wall Street Journal reporter, to blow the whistle on the social network's most guarded secrets.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Biography",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt35410859",
-   "type": "movie",
-   "name": "Fjord",
-   "poster": "https://images.metahub.space/poster/small/tt35410859/img",
-   "background": "https://images.metahub.space/background/medium/tt35410859/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35410859/img",
-   "description": "An immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.4",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "tt34382912",
-   "type": "movie",
-   "name": "The Gallerist",
-   "poster": "https://images.metahub.space/poster/small/tt34382912/img",
-   "background": "https://images.metahub.space/background/medium/tt34382912/img",
-   "logo": "https://images.metahub.space/logo/medium/tt34382912/img",
-   "description": "A gallerist, driven by desperation, hatches a scheme to sell a dead guy at Art Basel Miami.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Thriller"
    ]
   },
   {
@@ -420,46 +406,16 @@
    ]
   },
   {
-   "id": "tt44766123",
+   "id": "tt34382912",
    "type": "movie",
-   "name": "Naza",
-   "poster": "https://images.metahub.space/poster/small/tt44766123/img",
-   "background": "https://images.metahub.space/background/medium/tt44766123/img",
-   "logo": "https://images.metahub.space/logo/medium/tt44766123/img",
-   "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.9",
-   "genres": [
-    "Documentary",
-    "War"
-   ]
-  },
-  {
-   "id": "tt40311603",
-   "type": "movie",
-   "name": "Ghosts: The Possession of Button House",
-   "poster": "https://images.metahub.space/poster/small/tt40311603/img",
-   "background": "https://images.metahub.space/background/medium/tt40311603/img",
-   "logo": "https://images.metahub.space/logo/medium/tt40311603/img",
+   "name": "The Gallerist",
+   "poster": "https://images.metahub.space/poster/small/tt34382912/img",
+   "background": "https://images.metahub.space/background/medium/tt34382912/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34382912/img",
+   "description": "A gallerist, driven by desperation, hatches a scheme to sell a dead guy at Art Basel Miami.",
    "releaseInfo": "2026",
    "genres": [
-    "Comedy",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt17055444",
-   "type": "movie",
-   "name": "Hershey",
-   "poster": "https://images.metahub.space/poster/small/tt17055444/img",
-   "background": "https://images.metahub.space/background/medium/tt17055444/img",
-   "logo": "https://images.metahub.space/logo/medium/tt17055444/img",
-   "description": "The origin story of Milton and Kitty Hershey, who, when confronted by tragedy, determine to leave their amassed chocolate fortune in the hands of children.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Biography",
-    "Drama",
-    "Family"
+    "Thriller"
    ]
   },
   {
@@ -479,34 +435,33 @@
    ]
   },
   {
-   "id": "tt35538033",
+   "id": "tt44766123",
    "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.metahub.space/poster/small/tt35538033/img",
-   "background": "https://images.metahub.space/background/medium/tt35538033/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35538033/img",
-   "description": "Follows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive.",
+   "name": "Naza",
+   "poster": "https://images.metahub.space/poster/small/tt44766123/img",
+   "background": "https://images.metahub.space/background/medium/tt44766123/img",
+   "logo": "https://images.metahub.space/logo/medium/tt44766123/img",
+   "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
    "releaseInfo": "2026",
+   "imdbRating": "7.9",
    "genres": [
-    "Action",
-    "Horror",
-    "Sci-Fi"
+    "Documentary",
+    "War"
    ]
   },
   {
-   "id": "tt14500286",
+   "id": "tt17055444",
    "type": "movie",
-   "name": "The Yeti",
-   "poster": "https://images.metahub.space/poster/small/tt14500286/img",
-   "background": "https://images.metahub.space/background/medium/tt14500286/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14500286/img",
-   "description": "Merriell Sunday Sr. and Hollis Bannister vanished in Alaska. Ellie and Merriell Jr. mount a search, but an ancient threat stalks their expedition into the wilderness, hunting them as they seek the truth behind the disappearances.",
+   "name": "Hershey",
+   "poster": "https://images.metahub.space/poster/small/tt17055444/img",
+   "background": "https://images.metahub.space/background/medium/tt17055444/img",
+   "logo": "https://images.metahub.space/logo/medium/tt17055444/img",
+   "description": "The origin story of Milton and Kitty Hershey, who, when confronted by tragedy, determine to leave their amassed chocolate fortune in the hands of children.",
    "releaseInfo": "2026",
-   "imdbRating": "3.6",
    "genres": [
-    "Adventure",
-    "Horror",
-    "Thriller"
+    "Biography",
+    "Drama",
+    "Family"
    ]
   },
   {
@@ -526,15 +481,31 @@
    ]
   },
   {
-   "id": "tt37267166",
+   "id": "tt35410859",
    "type": "movie",
-   "name": "The Hunchback, Soul of Paris",
-   "poster": "https://images.metahub.space/poster/small/tt37267166/img",
-   "background": "https://images.metahub.space/background/medium/tt37267166/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37267166/img",
-   "description": "As cholera threatens to ravage the city of Paris in 1830, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+   "name": "Fjord",
+   "poster": "https://images.metahub.space/poster/small/tt35410859/img",
+   "background": "https://images.metahub.space/background/medium/tt35410859/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35410859/img",
+   "description": "An immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.4",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt37510326",
+   "type": "movie",
+   "name": "The Social Reckoning",
+   "poster": "https://images.metahub.space/poster/small/tt37510326/img",
+   "background": "https://images.metahub.space/background/medium/tt37510326/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37510326/img",
+   "description": "Follows Frances Haugen, a young Facebook engineer, who enlisted the help of Jeff Horwitz, a Wall Street Journal reporter, to blow the whistle on the social network's most guarded secrets.",
    "releaseInfo": "2026",
    "genres": [
+    "Biography",
     "Drama"
    ]
   },
@@ -554,47 +525,76 @@
    ]
   },
   {
-   "id": "tt35856037",
+   "id": "tt29611136",
    "type": "movie",
-   "name": "Your Mother Your Mother Your Mother",
-   "poster": "https://images.metahub.space/poster/small/tt35856037/img",
-   "background": "https://images.metahub.space/background/medium/tt35856037/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35856037/img",
-   "description": "Follows Latif, a devoutly religious hitman, who embarks on a desperate journey across Houston to protect his children after his wife dies, confronting forces closing in and beliefs threatening to unravel.",
+   "name": "Wicker",
+   "poster": "https://images.metahub.space/poster/small/tt29611136/img",
+   "background": "https://images.metahub.space/background/medium/tt29611136/img",
+   "logo": "https://images.metahub.space/logo/medium/tt29611136/img",
+   "description": "An ostracized fisherwoman commissions the local basketmaker to weave her a husband, but when her wicker creation proves unexpectedly extraordinary, his presence ignites jealousy and upheaval that threatens their quiet village.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt37267166",
+   "type": "movie",
+   "name": "The Hunchback, Soul of Paris",
+   "poster": "https://images.metahub.space/poster/small/tt37267166/img",
+   "background": "https://images.metahub.space/background/medium/tt37267166/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37267166/img",
+   "description": "As cholera threatens to ravage the city of Paris in 1830, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
    "releaseInfo": "2026",
    "genres": [
-    "Action",
-    "Crime",
     "Drama"
    ]
   },
   {
-   "id": "tt30057115",
+   "id": "tt27369017",
    "type": "movie",
-   "name": "Killing Castro",
-   "poster": "https://images.metahub.space/poster/small/tt30057115/img",
-   "background": "https://images.metahub.space/background/medium/tt30057115/img",
-   "logo": "https://images.metahub.space/logo/medium/tt30057115/img",
-   "description": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, attempt to eliminate him by any means neces...",
+   "name": "Hope",
+   "poster": "https://images.metahub.space/poster/small/tt27369017/img",
+   "background": "https://images.metahub.space/background/medium/tt27369017/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27369017/img",
+   "description": "A mysterious discovery is made on the outskirts of the remote harbor town. The residents find themselves in a desperate fight for survival against something they have never encountered before.",
    "releaseInfo": "2026",
+   "imdbRating": "6.9",
    "genres": [
+    "Action",
     "Drama",
-    "Thriller"
+    "Horror"
    ]
   },
   {
-   "id": "tt38192494",
+   "id": "tt40657922",
    "type": "movie",
-   "name": "Suriya 47",
-   "poster": "https://images.metahub.space/poster/small/tt38192494/img",
-   "background": "https://images.metahub.space/background/medium/tt38192494/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38192494/img",
-   "description": "Follows an eccentric police officer and his quirky team whose lives take an unexpected turn after they are assigned a new mission.",
-   "releaseInfo": "2027",
+   "name": "Omega",
+   "poster": "https://images.metahub.space/poster/small/tt40657922/img",
+   "background": "https://images.metahub.space/background/medium/tt40657922/img",
+   "logo": "https://images.metahub.space/logo/medium/tt40657922/img",
+   "description": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her f...",
+   "releaseInfo": "2026",
    "genres": [
     "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt34691287",
+   "type": "movie",
+   "name": "In a Holidaze",
+   "poster": "https://images.metahub.space/poster/small/tt34691287/img",
+   "background": "https://images.metahub.space/background/medium/tt34691287/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34691287/img",
+   "description": "Maelyn Jones' holiday takes an unexpected turn when her wish for happiness at her family's snowy Utah cabin results in a time-loop, forcing her to relive Christmas repeatedly.",
+   "releaseInfo": "2026",
+   "genres": [
     "Comedy",
-    "Crime"
+    "Romance"
    ]
   }
  ]

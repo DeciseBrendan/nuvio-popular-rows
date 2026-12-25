@@ -49,18 +49,18 @@
    ]
   },
   {
-   "id": "tt26598805",
+   "id": "tt18224594",
    "type": "series",
-   "name": "Nocturne",
-   "poster": "https://images.metahub.space/poster/small/tt26598805/img",
-   "background": "https://images.metahub.space/background/medium/tt26598805/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
-   "description": "Ex-soldier Jonah Lynn leaves Philadelphia for a quiet life. When serial killer Jurek Walter threatens his new home and family, Jonah must protect them, even as he sends his FBI agent daughter Saga to track the killer's last victim.",
-   "releaseInfo": "2026\u2013",
+   "name": "Blade Runner 2099",
+   "poster": "https://images.metahub.space/poster/small/tt18224594/img",
+   "background": "https://images.metahub.space/background/medium/tt18224594/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18224594/img",
+   "description": "Takes place fifty years after the events of \"Blade Runner 2049\".",
+   "releaseInfo": "2026",
    "genres": [
-    "Crime",
+    "Action",
     "Drama",
-    "Thriller"
+    "Mystery"
    ]
   },
   {
@@ -79,33 +79,18 @@
    ]
   },
   {
-   "id": "tt18224594",
+   "id": "tt26598805",
    "type": "series",
-   "name": "Blade Runner 2099",
-   "poster": "https://images.metahub.space/poster/small/tt18224594/img",
-   "background": "https://images.metahub.space/background/medium/tt18224594/img",
-   "logo": "https://images.metahub.space/logo/medium/tt18224594/img",
-   "description": "Takes place fifty years after the events of \"Blade Runner 2049\".",
-   "releaseInfo": "2026",
+   "name": "Nocturne",
+   "poster": "https://images.metahub.space/poster/small/tt26598805/img",
+   "background": "https://images.metahub.space/background/medium/tt26598805/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
+   "description": "Ex-soldier Jonah Lynn leaves Philadelphia for a quiet life. When serial killer Jurek Walter threatens his new home and family, Jonah must protect them, even as he sends his FBI agent daughter Saga to track the killer's last victim.",
+   "releaseInfo": "2026\u2013",
    "genres": [
-    "Action",
+    "Crime",
     "Drama",
-    "Mystery"
-   ]
-  },
-  {
-   "id": "tt31710249",
-   "type": "series",
-   "name": "Stick",
-   "poster": "https://images.metahub.space/poster/small/tt31710249/img",
-   "background": "https://images.metahub.space/background/medium/tt31710249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
-   "description": "An over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success.",
-   "releaseInfo": "2025\u2013",
-   "imdbRating": "7.2",
-   "genres": [
-    "Comedy",
-    "Sport"
+    "Thriller"
    ]
   },
   {
@@ -125,20 +110,6 @@
    ]
   },
   {
-   "id": "tt4406178",
-   "type": "series",
-   "name": "The Gilded Age",
-   "poster": "https://images.metahub.space/poster/small/tt4406178/img",
-   "background": "https://images.metahub.space/background/medium/tt4406178/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
-   "description": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
-   "releaseInfo": "2022\u2013",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama"
-   ]
-  },
-  {
    "id": "tt12324366",
    "type": "series",
    "name": "Percy Jackson and the Olympians",
@@ -155,19 +126,19 @@
    ]
   },
   {
-   "id": "tt15203646",
+   "id": "tt8962124",
    "type": "series",
-   "name": "Bad Monkey",
-   "poster": "https://images.metahub.space/poster/small/tt15203646/img",
-   "background": "https://images.metahub.space/background/medium/tt15203646/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
-   "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-   "releaseInfo": "2024\u2013",
-   "imdbRating": "7.4",
+   "name": "Emily in Paris",
+   "poster": "https://images.metahub.space/poster/small/tt8962124/img",
+   "background": "https://images.metahub.space/background/medium/tt8962124/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8962124/img",
+   "description": "A young American woman from the Midwest is hired by a marketing firm in Paris to provide them with an American perspective on things.",
+   "releaseInfo": "2020\u20132026",
+   "imdbRating": "6.8",
    "genres": [
     "Comedy",
-    "Crime",
-    "Drama"
+    "Drama",
+    "Romance"
    ]
   },
   {
@@ -187,18 +158,32 @@
    ]
   },
   {
-   "id": "tt0096697",
+   "id": "tt4406178",
    "type": "series",
-   "name": "The Simpsons",
-   "poster": "https://images.metahub.space/poster/small/tt0096697/img",
-   "background": "https://images.metahub.space/background/medium/tt0096697/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
-   "description": "The satiric half-hour adventures of a working-class family in the misfit city of Springfield.",
-   "releaseInfo": "1989\u2013",
-   "imdbRating": "8.6",
+   "name": "The Gilded Age",
+   "poster": "https://images.metahub.space/poster/small/tt4406178/img",
+   "background": "https://images.metahub.space/background/medium/tt4406178/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
+   "description": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.1",
    "genres": [
-    "Animation",
-    "Comedy"
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Stick",
+   "poster": "https://images.metahub.space/poster/small/tt31710249/img",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "description": "An over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success.",
+   "releaseInfo": "2025\u2013",
+   "imdbRating": "7.2",
+   "genres": [
+    "Comedy",
+    "Sport"
    ]
   },
   {
@@ -218,6 +203,21 @@
    ]
   },
   {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "The Simpsons",
+   "poster": "https://images.metahub.space/poster/small/tt0096697/img",
+   "background": "https://images.metahub.space/background/medium/tt0096697/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
+   "description": "The satiric half-hour adventures of a working-class family in the misfit city of Springfield.",
+   "releaseInfo": "1989\u2013",
+   "imdbRating": "8.6",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
    "id": "tt14218830",
    "type": "series",
    "name": "Abbott Elementary",
@@ -232,6 +232,22 @@
    ]
   },
   {
+   "id": "tt15203646",
+   "type": "series",
+   "name": "Bad Monkey",
+   "poster": "https://images.metahub.space/poster/small/tt15203646/img",
+   "background": "https://images.metahub.space/background/medium/tt15203646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
+   "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
    "id": "tt37196475",
    "type": "series",
    "name": "Frisco King",
@@ -243,21 +259,6 @@
    "genres": [
     "Crime",
     "Drama"
-   ]
-  },
-  {
-   "id": "tt32375763",
-   "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.metahub.space/poster/small/tt32375763/img",
-   "background": "https://images.metahub.space/background/medium/tt32375763/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
-   "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe.",
-   "releaseInfo": "2026\u2013",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
    ]
   },
   {
@@ -292,18 +293,17 @@
    ]
   },
   {
-   "id": "tt10946316",
+   "id": "tt32375763",
    "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.metahub.space/poster/small/tt10946316/img",
-   "background": "https://images.metahub.space/background/medium/tt10946316/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
-   "description": "A teen genius wakes up in a strange place full of children who got there the same way he did, and who all, like him, possess unusual abilities.",
-   "releaseInfo": "2025\u2013",
-   "imdbRating": "6.7",
+   "name": "12 12 12",
+   "poster": "https://images.metahub.space/poster/small/tt32375763/img",
+   "background": "https://images.metahub.space/background/medium/tt32375763/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
+   "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe.",
+   "releaseInfo": "2026\u2013",
    "genres": [
-    "Horror",
-    "Sci-Fi",
+    "Crime",
+    "Drama",
     "Thriller"
    ]
   },
@@ -354,19 +354,34 @@
    ]
   },
   {
-   "id": "tt0852863",
+   "id": "tt10946316",
    "type": "series",
-   "name": "Phineas and Ferb",
-   "poster": "https://images.metahub.space/poster/small/tt0852863/img",
-   "background": "https://images.metahub.space/background/medium/tt0852863/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0852863/img",
-   "description": "Phineas and Ferb invent, scheme, and stay one step ahead of their bratty sister. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
-   "releaseInfo": "2007\u2013",
-   "imdbRating": "8.1",
+   "name": "The Institute",
+   "poster": "https://images.metahub.space/poster/small/tt10946316/img",
+   "background": "https://images.metahub.space/background/medium/tt10946316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
+   "description": "A teen genius wakes up in a strange place full of children who got there the same way he did, and who all, like him, possess unusual abilities.",
+   "releaseInfo": "2025\u2013",
+   "imdbRating": "6.7",
    "genres": [
-    "Animation",
-    "Short",
-    "Action"
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0072562",
+   "type": "series",
+   "name": "Saturday Night Live",
+   "poster": "https://images.metahub.space/poster/small/tt0072562/img",
+   "background": "https://images.metahub.space/background/medium/tt0072562/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072562/img",
+   "description": "Actors, comedians and artists get together to perform short, hilarious skits on current, intelligent and at times ridiculous topics.",
+   "releaseInfo": "1975\u2013",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Music"
    ]
   },
   {
@@ -385,18 +400,33 @@
    ]
   },
   {
-   "id": "tt0072562",
+   "id": "tt35984846",
    "type": "series",
-   "name": "Saturday Night Live",
-   "poster": "https://images.metahub.space/poster/small/tt0072562/img",
-   "background": "https://images.metahub.space/background/medium/tt0072562/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0072562/img",
-   "description": "Actors, comedians and artists get together to perform short, hilarious skits on current, intelligent and at times ridiculous topics.",
-   "releaseInfo": "1975\u2013",
-   "imdbRating": "8.0",
+   "name": "Octopus!",
+   "poster": "https://live.metahub.space/poster/small/tt35984846/img",
+   "background": "https://live.metahub.space/background/medium/tt35984846/img",
+   "logo": "https://live.metahub.space/logo/medium/tt35984846/img",
+   "description": "This is a documentary about being murdered by your lover, getting lost in Mexico, finding a unicorn, a competitive quilter, Tracy Morgan, and exploring our connection with a possible alien. In other words, it's a documentary about the octopus. Narrated by Phoebe Waller-Bridge.",
+   "releaseInfo": "2025\u20132025",
+   "imdbRating": "7.2",
    "genres": [
-    "Comedy",
-    "Music"
+    "Documentary"
+   ]
+  },
+  {
+   "id": "tt0852863",
+   "type": "series",
+   "name": "Phineas and Ferb",
+   "poster": "https://images.metahub.space/poster/small/tt0852863/img",
+   "background": "https://images.metahub.space/background/medium/tt0852863/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0852863/img",
+   "description": "Phineas and Ferb invent, scheme, and stay one step ahead of their bratty sister. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
+   "releaseInfo": "2007\u2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Animation",
+    "Short",
+    "Action"
    ]
   },
   {
@@ -429,66 +459,6 @@
    ]
   },
   {
-   "id": "tt50135636",
-   "type": "series",
-   "name": "Mr & Mrs Office",
-   "poster": "https://live.metahub.space/poster/small/tt50135636/img",
-   "background": "https://live.metahub.space/background/medium/tt50135636/img",
-   "logo": "https://live.metahub.space/logo/medium/tt50135636/img",
-   "description": "Mr & Mrs Office explores the comedic and chaotic worlds of work-life balance, relationships, and corporate dynamics. The plot centers around a couple navigating the daily grind, combining relatable office tropes with domestic humor and romance.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt35984846",
-   "type": "series",
-   "name": "Octopus!",
-   "poster": "https://live.metahub.space/poster/small/tt35984846/img",
-   "background": "https://live.metahub.space/background/medium/tt35984846/img",
-   "logo": "https://live.metahub.space/logo/medium/tt35984846/img",
-   "description": "This is a documentary about being murdered by your lover, getting lost in Mexico, finding a unicorn, a competitive quilter, Tracy Morgan, and exploring our connection with a possible alien. In other words, it's a documentary about the octopus. Narrated by Phoebe Waller-Bridge.",
-   "releaseInfo": "2025\u20132025",
-   "imdbRating": "7.2",
-   "genres": [
-    "Documentary"
-   ]
-  },
-  {
-   "id": "tt14186672",
-   "type": "series",
-   "name": "Landman",
-   "poster": "https://images.metahub.space/poster/small/tt14186672/img",
-   "background": "https://images.metahub.space/background/medium/tt14186672/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14186672/img",
-   "description": "A modern-day tale of fortune seeking in the world of West Texas oil rigs.",
-   "releaseInfo": "2024\u2013",
-   "imdbRating": "8.2",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Western"
-   ]
-  },
-  {
-   "id": "tt31812476",
-   "type": "series",
-   "name": "Beast Games",
-   "poster": "https://images.metahub.space/poster/small/tt31812476/img",
-   "background": "https://images.metahub.space/background/medium/tt31812476/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31812476/img",
-   "description": "A reality-competition show, in which over 1,000 contestants play for a single $5 million cash payout.",
-   "releaseInfo": "2024\u2013",
-   "imdbRating": "5.9",
-   "genres": [
-    "Game-Show",
-    "Reality-TV"
-   ]
-  },
-  {
    "id": "tt31589662",
    "type": "series",
    "name": "Georgie & Mandy's First Marriage",
@@ -516,22 +486,6 @@
     "Action",
     "Crime",
     "Drama"
-   ]
-  },
-  {
-   "id": "tt20859904",
-   "type": "series",
-   "name": "Beavis and Butt-Head",
-   "poster": "https://images.metahub.space/poster/small/tt20859904/img",
-   "background": "https://images.metahub.space/background/medium/tt20859904/img",
-   "logo": "https://images.metahub.space/logo/medium/tt20859904/img",
-   "description": "The iconic animated duo are back and dumber than ever. The '90s pop-culture phenomenons return, voiced by creator Mike Judge, to confound common sense, torment each other, and showcase some of the dumbest comedy imaginable.",
-   "releaseInfo": "2022\u2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Music"
    ]
   },
   {
@@ -581,22 +535,6 @@
    ]
   },
   {
-   "id": "tt0203259",
-   "type": "series",
-   "name": "Law & Order: Special Victims Unit",
-   "poster": "https://images.metahub.space/poster/small/tt0203259/img",
-   "background": "https://images.metahub.space/background/medium/tt0203259/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0203259/img",
-   "description": "Follows the NYPD's specially trained squad of detectives who investigate sex crimes, including rape, paedophilia, child abuse, human trafficking and domestic violence.",
-   "releaseInfo": "1999\u2013",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ]
-  },
-  {
    "id": "tt2805096",
    "type": "series",
    "name": "Chicago P.D.",
@@ -610,6 +548,65 @@
     "Action",
     "Crime",
     "Drama"
+   ]
+  },
+  {
+   "id": "tt31812476",
+   "type": "series",
+   "name": "Beast Games",
+   "poster": "https://images.metahub.space/poster/small/tt31812476/img",
+   "background": "https://images.metahub.space/background/medium/tt31812476/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31812476/img",
+   "description": "A reality-competition show, in which over 1,000 contestants play for a single $5 million cash payout.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "5.9",
+   "genres": [
+    "Game-Show",
+    "Reality-TV"
+   ]
+  },
+  {
+   "id": "tt20859904",
+   "type": "series",
+   "name": "Beavis and Butt-Head",
+   "poster": "https://images.metahub.space/poster/small/tt20859904/img",
+   "background": "https://images.metahub.space/background/medium/tt20859904/img",
+   "logo": "https://images.metahub.space/logo/medium/tt20859904/img",
+   "description": "The iconic animated duo are back and dumber than ever. The '90s pop-culture phenomenons return, voiced by creator Mike Judge, to confound common sense, torment each other, and showcase some of the dumbest comedy imaginable.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Music"
+   ]
+  },
+  {
+   "id": "tt37433759",
+   "type": "series",
+   "name": "Trinity",
+   "poster": "https://images.metahub.space/poster/small/tt37433759/img",
+   "background": "https://images.metahub.space/background/medium/tt37433759/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37433759/img",
+   "description": "A dedicated Naval Officer's life takes an unexpected turn when her connection to the Secretary of Defense leads her into a web of political intrigue and potential conspiracy.",
+   "releaseInfo": "2026\u2013",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt21433690",
+   "type": "series",
+   "name": "St. Denis Medical",
+   "poster": "https://images.metahub.space/poster/small/tt21433690/img",
+   "background": "https://images.metahub.space/background/medium/tt21433690/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21433690/img",
+   "description": "It follows an underfunded, understaffed hospital where the doctors and nurses try their best to treat patients while maintaining their own sanity.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "7.2",
+   "genres": [
+    "Comedy"
    ]
   }
  ]
