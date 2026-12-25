@@ -1,21 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt45368240",
-   "type": "movie",
-   "name": "You Can See Everything",
-   "poster": "https://images.metahub.space/poster/small/tt45368240/img",
-   "background": "https://images.metahub.space/background/medium/tt45368240/img",
-   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
-   "description": "Thirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.9",
-   "genres": [
-    "Documentary",
-    "Biography"
-   ]
-  },
-  {
    "id": "tt34890576",
    "type": "movie",
    "name": "Clayface",
@@ -40,6 +25,7 @@
    "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
    "description": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
    "releaseInfo": "2026",
+   "imdbRating": "7.7",
    "genres": [
     "Action",
     "Comedy",
@@ -77,21 +63,6 @@
    ]
   },
   {
-   "id": "tt35866986",
-   "type": "movie",
-   "name": "How to Rob a Bank",
-   "poster": "https://images.metahub.space/poster/small/tt35866986/img",
-   "background": "https://images.metahub.space/background/medium/tt35866986/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35866986/img",
-   "description": "Bank robbers are posting their heists on social media, causing police to chase them.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ]
-  },
-  {
    "id": "tt11995650",
    "type": "movie",
    "name": "I Play Rocky",
@@ -118,6 +89,21 @@
     "Animation",
     "Family",
     "Sci-Fi"
+   ]
+  },
+  {
+   "id": "tt35866986",
+   "type": "movie",
+   "name": "How to Rob a Bank",
+   "poster": "https://images.metahub.space/poster/small/tt35866986/img",
+   "background": "https://images.metahub.space/background/medium/tt35866986/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35866986/img",
+   "description": "Bank robbers are posting their heists on social media, causing police to chase them.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
    ]
   },
   {
@@ -152,19 +138,18 @@
    ]
   },
   {
-   "id": "tt29611136",
+   "id": "tt28535715",
    "type": "movie",
-   "name": "Wicker",
-   "poster": "https://images.metahub.space/poster/small/tt29611136/img",
-   "background": "https://images.metahub.space/background/medium/tt29611136/img",
-   "logo": "https://images.metahub.space/logo/medium/tt29611136/img",
-   "description": "An ostracized fisherwoman commissions the local basketmaker to weave her a husband, but when her wicker creation proves unexpectedly extraordinary, his presence ignites jealousy and upheaval that threatens their quiet village.",
+   "name": "Whalefall",
+   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+   "background": "https://images.metahub.space/background/medium/tt28535715/img",
+   "logo": "https://images.metahub.space/logo/medium/tt28535715/img",
+   "description": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
    "releaseInfo": "2026",
-   "imdbRating": "7.4",
    "genres": [
-    "Comedy",
+    "Adventure",
     "Drama",
-    "Fantasy"
+    "Horror"
    ]
   },
   {
@@ -199,18 +184,33 @@
    ]
   },
   {
-   "id": "tt28535715",
+   "id": "tt38058097",
    "type": "movie",
-   "name": "Whalefall",
-   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
-   "background": "https://images.metahub.space/background/medium/tt28535715/img",
-   "logo": "https://images.metahub.space/logo/medium/tt28535715/img",
-   "description": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
+   "name": "Club Kid",
+   "poster": "https://images.metahub.space/poster/small/tt38058097/img",
+   "background": "https://images.metahub.space/background/medium/tt38058097/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38058097/img",
+   "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
    "releaseInfo": "2026",
+   "imdbRating": "8.1",
    "genres": [
-    "Adventure",
-    "Drama",
-    "Horror"
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt45368240",
+   "type": "movie",
+   "name": "You Can See Everything",
+   "poster": "https://images.metahub.space/poster/small/tt45368240/img",
+   "background": "https://images.metahub.space/background/medium/tt45368240/img",
+   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
+   "description": "Thirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.9",
+   "genres": [
+    "Documentary",
+    "Biography"
    ]
   },
   {
@@ -229,31 +229,14 @@
    ]
   },
   {
-   "id": "tt38058097",
+   "id": "tt38973703",
    "type": "movie",
-   "name": "Club Kid",
-   "poster": "https://images.metahub.space/poster/small/tt38058097/img",
-   "background": "https://images.metahub.space/background/medium/tt38058097/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38058097/img",
-   "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-   "releaseInfo": "2026",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt9213874",
-   "type": "movie",
-   "name": "Breeder",
-   "poster": "https://images.metahub.space/poster/small/tt9213874/img",
-   "background": "https://images.metahub.space/background/medium/tt9213874/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9213874/img",
-   "description": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there's a catch.",
+   "name": "En nombre de otro",
+   "poster": "https://images.metahub.space/poster/small/tt38973703/img",
+   "background": "https://images.metahub.space/background/medium/tt38973703/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
    "releaseInfo": "2026",
    "genres": [
-    "Horror",
     "Thriller"
    ]
   },
@@ -269,18 +252,6 @@
    "genres": [
     "Action",
     "Comedy"
-   ]
-  },
-  {
-   "id": "tt38973703",
-   "type": "movie",
-   "name": "En nombre de otro",
-   "poster": "https://images.metahub.space/poster/small/tt38973703/img",
-   "background": "https://images.metahub.space/background/medium/tt38973703/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
-   "releaseInfo": "2026",
-   "genres": [
-    "Thriller"
    ]
   },
   {
@@ -595,6 +566,35 @@
     "Action",
     "Crime",
     "Drama"
+   ]
+  },
+  {
+   "id": "tt30057115",
+   "type": "movie",
+   "name": "Killing Castro",
+   "poster": "https://images.metahub.space/poster/small/tt30057115/img",
+   "background": "https://images.metahub.space/background/medium/tt30057115/img",
+   "logo": "https://images.metahub.space/logo/medium/tt30057115/img",
+   "description": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, attempt to eliminate him by any means neces...",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt38192494",
+   "type": "movie",
+   "name": "Suriya 47",
+   "poster": "https://images.metahub.space/poster/small/tt38192494/img",
+   "background": "https://images.metahub.space/background/medium/tt38192494/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38192494/img",
+   "description": "Follows an eccentric police officer and his quirky team whose lives take an unexpected turn after they are assigned a new mission.",
+   "releaseInfo": "2027",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
    ]
   }
  ]
