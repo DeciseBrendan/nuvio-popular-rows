@@ -63,6 +63,22 @@
    ]
   },
   {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.metahub.space/poster/small/tt18270542/img",
+   "background": "https://images.metahub.space/background/medium/tt18270542/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
+   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.5",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
    "id": "tt11995650",
    "type": "movie",
    "name": "I Play Rocky",
@@ -74,21 +90,6 @@
    "genres": [
     "Biography",
     "Drama"
-   ]
-  },
-  {
-   "id": "tt18270542",
-   "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://images.metahub.space/poster/small/tt18270542/img",
-   "background": "https://images.metahub.space/background/medium/tt18270542/img",
-   "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
-   "description": "The film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future wor...",
-   "releaseInfo": "2026",
-   "genres": [
-    "Animation",
-    "Family",
-    "Sci-Fi"
    ]
   },
   {
@@ -122,6 +123,21 @@
    ]
   },
   {
+   "id": "tt28535715",
+   "type": "movie",
+   "name": "Whalefall",
+   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+   "background": "https://images.metahub.space/background/medium/tt28535715/img",
+   "logo": "https://images.metahub.space/logo/medium/tt28535715/img",
+   "description": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Horror"
+   ]
+  },
+  {
    "id": "tt16995302",
    "type": "movie",
    "name": "The Man with the Bag",
@@ -135,21 +151,6 @@
     "Action",
     "Comedy",
     "Crime"
-   ]
-  },
-  {
-   "id": "tt28535715",
-   "type": "movie",
-   "name": "Whalefall",
-   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
-   "background": "https://images.metahub.space/background/medium/tt28535715/img",
-   "logo": "https://images.metahub.space/logo/medium/tt28535715/img",
-   "description": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Horror"
    ]
   },
   {
@@ -199,36 +200,6 @@
    ]
   },
   {
-   "id": "tt45368240",
-   "type": "movie",
-   "name": "You Can See Everything",
-   "poster": "https://images.metahub.space/poster/small/tt45368240/img",
-   "background": "https://images.metahub.space/background/medium/tt45368240/img",
-   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
-   "description": "Thirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.9",
-   "genres": [
-    "Documentary",
-    "Biography"
-   ]
-  },
-  {
-   "id": "tt22084616",
-   "type": "movie",
-   "name": "Spider-Man: Brand New Day",
-   "poster": "https://images.metahub.space/poster/small/tt22084616/img",
-   "background": "https://images.metahub.space/background/medium/tt22084616/img",
-   "logo": "https://images.metahub.space/logo/medium/tt22084616/img",
-   "description": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
-   "releaseInfo": "2026",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Adventure"
-   ]
-  },
-  {
    "id": "tt38973703",
    "type": "movie",
    "name": "En nombre de otro",
@@ -252,6 +223,21 @@
    "genres": [
     "Action",
     "Comedy"
+   ]
+  },
+  {
+   "id": "tt22084616",
+   "type": "movie",
+   "name": "Spider-Man: Brand New Day",
+   "poster": "https://images.metahub.space/poster/small/tt22084616/img",
+   "background": "https://images.metahub.space/background/medium/tt22084616/img",
+   "logo": "https://images.metahub.space/logo/medium/tt22084616/img",
+   "description": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
+   "releaseInfo": "2026",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure"
    ]
   },
   {
@@ -595,6 +581,19 @@
    "genres": [
     "Comedy",
     "Romance"
+   ]
+  },
+  {
+   "id": "tt38884617",
+   "type": "movie",
+   "name": "'Tis So Sweet",
+   "poster": "https://images.metahub.space/poster/small/tt38884617/img",
+   "background": "https://images.metahub.space/background/medium/tt38884617/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38884617/img",
+   "description": "A Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
    ]
   }
  ]
