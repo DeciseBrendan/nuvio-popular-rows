@@ -257,51 +257,6 @@
    ]
   },
   {
-   "id": "tt32213169",
-   "type": "movie",
-   "name": "Way of the Warrior Kid",
-   "poster": "https://images.metahub.space/poster/small/tt32213169/img",
-   "background": "https://images.metahub.space/background/medium/tt32213169/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32213169/img",
-   "description": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt36413910",
-   "type": "movie",
-   "name": "The Mosquito Bowl",
-   "poster": "https://images.metahub.space/poster/small/tt36413910/img",
-   "background": "https://images.metahub.space/background/medium/tt36413910/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36413910/img",
-   "description": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ]
-  },
-  {
-   "id": "tt27988879",
-   "type": "movie",
-   "name": "Ramayana",
-   "poster": "https://images.metahub.space/poster/small/tt27988879/img",
-   "background": "https://images.metahub.space/background/medium/tt27988879/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27988879/img",
-   "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama"
-   ]
-  },
-  {
    "id": "tt14371256",
    "type": "movie",
    "name": "Klara and the Sun",
@@ -347,6 +302,36 @@
    ]
   },
   {
+   "id": "tt27988879",
+   "type": "movie",
+   "name": "Ramayana",
+   "poster": "https://images.metahub.space/poster/small/tt27988879/img",
+   "background": "https://images.metahub.space/background/medium/tt27988879/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27988879/img",
+   "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt45368240",
+   "type": "movie",
+   "name": "You Can See Everything",
+   "poster": "https://images.metahub.space/poster/small/tt45368240/img",
+   "background": "https://images.metahub.space/background/medium/tt45368240/img",
+   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
+   "description": "Thirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.9",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ]
+  },
+  {
    "id": "tt40311603",
    "type": "movie",
    "name": "Ghosts: The Possession of Button House",
@@ -357,22 +342,6 @@
    "genres": [
     "Comedy",
     "Fantasy"
-   ]
-  },
-  {
-   "id": "tt33764258",
-   "type": "movie",
-   "name": "The Odyssey",
-   "poster": "https://images.metahub.space/poster/small/tt33764258/img",
-   "background": "https://images.metahub.space/background/medium/tt33764258/img",
-   "logo": "https://images.metahub.space/logo/medium/tt33764258/img",
-   "description": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
-   "releaseInfo": "2026",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama"
    ]
   },
   {
@@ -389,6 +358,22 @@
     "Animation",
     "Adventure",
     "Comedy"
+   ]
+  },
+  {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "The Odyssey",
+   "poster": "https://images.metahub.space/poster/small/tt33764258/img",
+   "background": "https://images.metahub.space/background/medium/tt33764258/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33764258/img",
+   "description": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
+   "releaseInfo": "2026",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
    ]
   },
   {
@@ -451,22 +436,6 @@
    ]
   },
   {
-   "id": "tt31349844",
-   "type": "movie",
-   "name": "Runner",
-   "poster": "https://images.metahub.space/poster/small/tt31349844/img",
-   "background": "https://images.metahub.space/background/medium/tt31349844/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31349844/img",
-   "description": "A former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl.",
-   "releaseInfo": "2026",
-   "imdbRating": "6.2",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Thriller"
-   ]
-  },
-  {
    "id": "tt35410859",
    "type": "movie",
    "name": "Fjord",
@@ -482,17 +451,33 @@
    ]
   },
   {
-   "id": "tt37510326",
+   "id": "tt36413910",
    "type": "movie",
-   "name": "The Social Reckoning",
-   "poster": "https://images.metahub.space/poster/small/tt37510326/img",
-   "background": "https://images.metahub.space/background/medium/tt37510326/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37510326/img",
-   "description": "Follows Frances Haugen, a young Facebook engineer, who enlisted the help of Jeff Horwitz, a Wall Street Journal reporter, to blow the whistle on the social network's most guarded secrets.",
+   "name": "The Mosquito Bowl",
+   "poster": "https://images.metahub.space/poster/small/tt36413910/img",
+   "background": "https://images.metahub.space/background/medium/tt36413910/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36413910/img",
+   "description": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
    "releaseInfo": "2026",
    "genres": [
-    "Biography",
-    "Drama"
+    "Drama",
+    "History",
+    "War"
+   ]
+  },
+  {
+   "id": "tt32213169",
+   "type": "movie",
+   "name": "Way of the Warrior Kid",
+   "poster": "https://images.metahub.space/poster/small/tt32213169/img",
+   "background": "https://images.metahub.space/background/medium/tt32213169/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32213169/img",
+   "description": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
    ]
   },
   {
@@ -511,19 +496,19 @@
    ]
   },
   {
-   "id": "tt29611136",
+   "id": "tt31349844",
    "type": "movie",
-   "name": "Wicker",
-   "poster": "https://images.metahub.space/poster/small/tt29611136/img",
-   "background": "https://images.metahub.space/background/medium/tt29611136/img",
-   "logo": "https://images.metahub.space/logo/medium/tt29611136/img",
-   "description": "An ostracized fisherwoman commissions the local basketmaker to weave her a husband, but when her wicker creation proves unexpectedly extraordinary, his presence ignites jealousy and upheaval that threatens their quiet village.",
+   "name": "Runner",
+   "poster": "https://images.metahub.space/poster/small/tt31349844/img",
+   "background": "https://images.metahub.space/background/medium/tt31349844/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31349844/img",
+   "description": "A former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl.",
    "releaseInfo": "2026",
-   "imdbRating": "7.4",
+   "imdbRating": "6.2",
    "genres": [
+    "Action",
     "Comedy",
-    "Drama",
-    "Fantasy"
+    "Thriller"
    ]
   },
   {
@@ -537,6 +522,22 @@
    "releaseInfo": "2026",
    "genres": [
     "Drama"
+   ]
+  },
+  {
+   "id": "tt37304295",
+   "type": "movie",
+   "name": "Fatherland",
+   "poster": "https://images.metahub.space/poster/small/tt37304295/img",
+   "background": "https://images.metahub.space/background/medium/tt37304295/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37304295/img",
+   "description": "At the height of the Cold War, Fatherland centers on the relationship between the writer Thomas Mann and his daughter Erika\u2014actress, writer and rally driver\u2014as they embark on a road trip in a black Buick cruiser across a Germany i...",
+   "releaseInfo": "2026",
+   "imdbRating": "7.3",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
    ]
   },
   {
@@ -556,20 +557,6 @@
    ]
   },
   {
-   "id": "tt40657922",
-   "type": "movie",
-   "name": "Omega",
-   "poster": "https://images.metahub.space/poster/small/tt40657922/img",
-   "background": "https://images.metahub.space/background/medium/tt40657922/img",
-   "logo": "https://images.metahub.space/logo/medium/tt40657922/img",
-   "description": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her f...",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Adventure"
-   ]
-  },
-  {
    "id": "tt34691287",
    "type": "movie",
    "name": "In a Holidaze",
@@ -584,16 +571,32 @@
    ]
   },
   {
-   "id": "tt38884617",
+   "id": "tt37510326",
    "type": "movie",
-   "name": "'Tis So Sweet",
-   "poster": "https://images.metahub.space/poster/small/tt38884617/img",
-   "background": "https://images.metahub.space/background/medium/tt38884617/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38884617/img",
-   "description": "A Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities.",
+   "name": "The Social Reckoning",
+   "poster": "https://images.metahub.space/poster/small/tt37510326/img",
+   "background": "https://images.metahub.space/background/medium/tt37510326/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37510326/img",
+   "description": "Follows Frances Haugen, a young Facebook engineer, who enlisted the help of Jeff Horwitz, a Wall Street Journal reporter, to blow the whistle on the social network's most guarded secrets.",
    "releaseInfo": "2026",
    "genres": [
+    "Biography",
     "Drama"
+   ]
+  },
+  {
+   "id": "tt0095016",
+   "type": "movie",
+   "name": "Die Hard",
+   "poster": "https://images.metahub.space/poster/small/tt0095016/img",
+   "background": "https://images.metahub.space/background/medium/tt0095016/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095016/img",
+   "description": "A New York City cop tries to save his wife and several others taken hostage by terrorists during a Christmas party in a Los Angeles skyscraper.",
+   "releaseInfo": "1988",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Thriller"
    ]
   }
  ]
