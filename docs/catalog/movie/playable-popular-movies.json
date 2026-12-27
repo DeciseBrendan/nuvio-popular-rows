@@ -200,6 +200,20 @@
    ]
   },
   {
+   "id": "tt31450459",
+   "type": "movie",
+   "name": "Digger",
+   "poster": "https://images.metahub.space/poster/small/tt31450459/img",
+   "background": "https://images.metahub.space/background/medium/tt31450459/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31450459/img",
+   "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
    "id": "tt37593192",
    "type": "movie",
    "name": "Bad Day",
@@ -579,20 +593,6 @@
    "description": "A Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities.",
    "releaseInfo": "2026",
    "genres": [
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt37510326",
-   "type": "movie",
-   "name": "The Social Reckoning",
-   "poster": "https://images.metahub.space/poster/small/tt37510326/img",
-   "background": "https://images.metahub.space/background/medium/tt37510326/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37510326/img",
-   "description": "Follows Frances Haugen, a young Facebook engineer, who enlisted the help of Jeff Horwitz, a Wall Street Journal reporter, to blow the whistle on the social network's most guarded secrets.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Biography",
     "Drama"
    ]
   }
