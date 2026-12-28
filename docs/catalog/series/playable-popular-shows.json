@@ -32,18 +32,29 @@
    ]
   },
   {
-   "id": "tt16358384",
+   "id": "tt38681839",
    "type": "series",
-   "name": "Tulsa King",
-   "poster": "https://images.metahub.space/poster/small/tt16358384/img",
-   "background": "https://images.metahub.space/background/medium/tt16358384/img",
-   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
-   "description": "After being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma.",
-   "releaseInfo": "2022\u2013",
-   "imdbRating": "7.9",
+   "name": "Bunt",
+   "poster": "https://images.metahub.space/poster/small/tt38681839/img",
+   "background": "https://images.metahub.space/background/medium/tt38681839/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38681839/img",
+   "description": "Chaos erupts as inmates seize control during Poland's largest post-war prison uprising. Amid violence and political scheming, two ex-cellmates now on opposing sides race to stop a looming bloodbath and save lives.",
+   "releaseInfo": "2026\u2013",
    "genres": [
-    "Action",
-    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt4406178",
+   "type": "series",
+   "name": "The Gilded Age",
+   "poster": "https://images.metahub.space/poster/small/tt4406178/img",
+   "background": "https://images.metahub.space/background/medium/tt4406178/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
+   "description": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.1",
+   "genres": [
     "Drama"
    ]
   },
@@ -59,6 +70,22 @@
    "imdbRating": "8.0",
    "genres": [
     "Comedy",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Tulsa King",
+   "poster": "https://images.metahub.space/poster/small/tt16358384/img",
+   "background": "https://images.metahub.space/background/medium/tt16358384/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
+   "description": "After being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
     "Crime",
     "Drama"
    ]
@@ -95,19 +122,40 @@
    ]
   },
   {
-   "id": "tt11041332",
+   "id": "tt38961437",
    "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://images.metahub.space/poster/small/tt11041332/img",
-   "background": "https://images.metahub.space/background/medium/tt11041332/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
-   "description": "A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness.",
-   "releaseInfo": "2021\u2013",
-   "imdbRating": "7.7",
+   "name": "Wsrod nocnej ciszy",
+   "poster": "https://images.metahub.space/poster/small/tt38961437/img",
+   "background": "https://images.metahub.space/background/medium/tt38961437/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38961437/img",
+   "description": "After three young people are killed by a bus on Christmas Day 1976, a grieving mother and a young investigator challenge the official account of an accident and uncover a conspiracy of silence.",
+   "releaseInfo": "2026\u2013"
+  },
+  {
+   "id": "tt41295083",
+   "type": "series",
+   "name": "Toaru Anbu no Item",
+   "poster": "https://images.metahub.space/poster/small/tt41295083/img",
+   "background": "https://images.metahub.space/background/medium/tt41295083/img",
+   "logo": "https://images.metahub.space/logo/medium/tt41295083/img",
+   "releaseInfo": "2026\u2013",
    "genres": [
-    "Drama",
-    "Horror",
-    "Mystery"
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt41416782",
+   "type": "series",
+   "name": "Kamen Rider MY-TH",
+   "poster": "https://live.metahub.space/poster/small/tt41416782/img",
+   "background": "https://live.metahub.space/background/medium/tt41416782/img",
+   "logo": "https://live.metahub.space/logo/medium/tt41416782/img",
+   "description": "The cynical butler, Sora Otosumi lives alone in a mansion with the innocent and carefree young lady, Yuna Mizuki. The two lead elegant lives, but they harbor a secret. Otosumi transforms into Kamen Rider MY-TH to fight mysterious monsters known as Fukashigi, and effortlessly defeats these creatures like a mouse.  Around the same time, the Zyunishi Doumei (The Twelve Animal Signs Alliance), who also fight the Fukashigi, awaken from their 100-year slumber. Their leader is none other than a cat?! The alliance has begun to realize that their prey is being stolen. The battle between mouse and cat begins now!",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
    ]
   },
   {
@@ -127,154 +175,6 @@
    ]
   },
   {
-   "id": "tt31710249",
-   "type": "series",
-   "name": "Stick",
-   "poster": "https://images.metahub.space/poster/small/tt31710249/img",
-   "background": "https://images.metahub.space/background/medium/tt31710249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
-   "description": "An over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success.",
-   "releaseInfo": "2025\u2013",
-   "imdbRating": "7.2",
-   "genres": [
-    "Comedy",
-    "Sport"
-   ]
-  },
-  {
-   "id": "tt11306366",
-   "type": "series",
-   "name": "Ruthless",
-   "poster": "https://images.metahub.space/poster/small/tt11306366/img",
-   "background": "https://images.metahub.space/background/medium/tt11306366/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11306366/img",
-   "description": "This spinoff of \"The Oval\" follows Ruth Truesdale as she is forced to play nice with a scandalous, religious cult of powerful, sex-crazed fanatics in the hope of freeing herself and her daughter.",
-   "releaseInfo": "2020\u2013",
-   "imdbRating": "4.8",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Romance"
-   ]
-  },
-  {
-   "id": "tt40826376",
-   "type": "series",
-   "name": "Britain's X-Files",
-   "poster": "https://live.metahub.space/poster/small/tt40826376/img",
-   "background": "https://live.metahub.space/background/medium/tt40826376/img",
-   "logo": "https://live.metahub.space/logo/medium/tt40826376/img",
-   "description": "Deep beneath the streets of London sit thousands of highly classified and previously top-secret government files which disclose the details of extensive military, spy agency and police investigations into the paranormal. With hundreds of hours dedicated to examining these formerly off-limits documents from the National Archives, investigative journalist Tim Tate reveals just how far authorities on both sides of the Atlantic were willing to go to venture into the unknown. Combining his findings with expert insight from Dr David Clarke, Britain\u2019s X-Files fact-checks out-of-this-world phenomena with cases including the legend of the Flying Dutchman, Harry Grindell Matthews and his Death Ray, the Beast of Bodmin, Uri Geller, the Comet plane catastrophes, premonitions on the Aberfan disaster and more.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "5.8",
-   "genres": [
-    "Documentary"
-   ]
-  },
-  {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall: The World Between Us",
-   "poster": "https://images.metahub.space/poster/small/tt27792190/img",
-   "background": "https://images.metahub.space/background/medium/tt27792190/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27792190/img",
-   "description": "Quick-witted scholarship student Ruby unwittingly witnesses a secret at Maxton Hall. Arrogant millionaire heir James is determined to silence her, but their clash ignites an unexpected spark between them.",
-   "releaseInfo": "2024\u20132026",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Romance"
-   ]
-  },
-  {
-   "id": "tt38937893",
-   "type": "series",
-   "name": "Portrait Artist of the Year",
-   "poster": "https://live.metahub.space/poster/small/tt38937893/img",
-   "background": "https://live.metahub.space/background/medium/tt38937893/img",
-   "logo": "https://live.metahub.space/logo/medium/tt38937893/img",
-   "description": "Hosted by award winning actor Miranda Tapsell and beloved comedian Luke McGregor, this captivating eight-part art competition series explores one of the most accessible and provocative forms of art - the portrait.",
-   "releaseInfo": "2025\u2013",
-   "imdbRating": "7.8",
-   "genres": [
-    "Reality"
-   ]
-  },
-  {
-   "id": "tt23030000",
-   "type": "series",
-   "name": "Jet Lag: The Game",
-   "poster": "https://images.metahub.space/poster/small/tt23030000/img",
-   "background": "https://images.metahub.space/background/medium/tt23030000/img",
-   "logo": "https://images.metahub.space/logo/medium/tt23030000/img",
-   "description": "Competitive game show based around traveling (and its hardships) where contestants complete challenges to use different modes of transportation. With the world as the \"board,\" each season is a unique take on classic household games.",
-   "releaseInfo": "2022\u2013",
-   "imdbRating": "9.3",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Game-Show"
-   ]
-  },
-  {
-   "id": "tt8273006",
-   "type": "series",
-   "name": "Disasters at Sea",
-   "poster": "https://images.metahub.space/poster/small/tt8273006/img",
-   "background": "https://images.metahub.space/background/medium/tt8273006/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8273006/img",
-   "description": "Series about recent marine disasters and the subsequent investigations.",
-   "releaseInfo": "2018\u2013",
-   "imdbRating": "8.1",
-   "genres": [
-    "History"
-   ]
-  },
-  {
-   "id": "tt23469464",
-   "type": "series",
-   "name": "Universal Basic Guys",
-   "poster": "https://images.metahub.space/poster/small/tt23469464/img",
-   "background": "https://images.metahub.space/background/medium/tt23469464/img",
-   "logo": "https://images.metahub.space/logo/medium/tt23469464/img",
-   "description": "Brothers Mark and Hank Hoagies suddenly find themselves without a job, when the Glantontown Hot Dog factory switches over to automation. But they are lucky enough, because they will be part of a new Universal Basic Income program.",
-   "releaseInfo": "2024\u2013",
-   "imdbRating": "5.4",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt43643879",
-   "type": "series",
-   "name": "Ed Gamble's Unacceptable!",
-   "poster": "https://live.metahub.space/poster/small/tt43643879/img",
-   "background": "https://live.metahub.space/background/medium/tt43643879/img",
-   "logo": "https://live.metahub.space/logo/medium/tt43643879/img",
-   "description": "Competing comedians as they try to convince a live studio audience of their most outrageous and unacceptable opinions. Hosted by Ed Gamble, with team captains Richard Ayoade & Joanne McNally.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "5.8",
-   "genres": [
-    "Comedy",
-    "Talk"
-   ]
-  },
-  {
-   "id": "tt4406178",
-   "type": "series",
-   "name": "The Gilded Age",
-   "poster": "https://images.metahub.space/poster/small/tt4406178/img",
-   "background": "https://images.metahub.space/background/medium/tt4406178/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
-   "description": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
-   "releaseInfo": "2022\u2013",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama"
-   ]
-  },
-  {
    "id": "tt8962124",
    "type": "series",
    "name": "Emily in Paris",
@@ -291,18 +191,19 @@
    ]
   },
   {
-   "id": "tt43750678",
+   "id": "tt11041332",
    "type": "series",
-   "name": "Settling",
-   "poster": "https://live.metahub.space/poster/small/tt43750678/img",
-   "background": "https://live.metahub.space/background/medium/tt43750678/img",
-   "logo": "https://live.metahub.space/logo/medium/tt43750678/img",
-   "description": "Two disillusioned 30-somethings carry out their teenage pact - a platonic marriage - to satisfy family and societal expectations.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "7.2",
+   "name": "Yellowjackets",
+   "poster": "https://images.metahub.space/poster/small/tt11041332/img",
+   "background": "https://images.metahub.space/background/medium/tt11041332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
+   "description": "A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness.",
+   "releaseInfo": "2021\u2013",
+   "imdbRating": "7.7",
    "genres": [
-    "Comedy",
-    "Drama"
+    "Drama",
+    "Horror",
+    "Mystery"
    ]
   },
   {
@@ -335,19 +236,18 @@
    ]
   },
   {
-   "id": "tt15203646",
+   "id": "tt31710249",
    "type": "series",
-   "name": "Bad Monkey",
-   "poster": "https://images.metahub.space/poster/small/tt15203646/img",
-   "background": "https://images.metahub.space/background/medium/tt15203646/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
-   "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-   "releaseInfo": "2024\u2013",
-   "imdbRating": "7.4",
+   "name": "Stick",
+   "poster": "https://images.metahub.space/poster/small/tt31710249/img",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "description": "An over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success.",
+   "releaseInfo": "2025\u2013",
+   "imdbRating": "7.2",
    "genres": [
     "Comedy",
-    "Crime",
-    "Drama"
+    "Sport"
    ]
   },
   {
@@ -366,76 +266,19 @@
    ]
   },
   {
-   "id": "tt10561700",
+   "id": "tt15203646",
    "type": "series",
-   "name": "Celebrity Gogglebox",
-   "poster": "https://images.metahub.space/poster/small/tt10561700/img",
-   "background": "https://images.metahub.space/background/medium/tt10561700/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10561700/img",
-   "description": "Celebrity Gogglebox is a spin off series of the successful Channel 4 series Gogglebox.",
-   "releaseInfo": "2019\u2013",
-   "imdbRating": "6.6",
+   "name": "Bad Monkey",
+   "poster": "https://images.metahub.space/poster/small/tt15203646/img",
+   "background": "https://images.metahub.space/background/medium/tt15203646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
+   "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "7.4",
    "genres": [
-    "Reality-TV"
-   ]
-  },
-  {
-   "id": "tt45335545",
-   "type": "series",
-   "name": "The Detour with David Chang",
-   "poster": "https://live.metahub.space/poster/small/tt45335545/img",
-   "background": "https://live.metahub.space/background/medium/tt45335545/img",
-   "logo": "https://live.metahub.space/logo/medium/tt45335545/img",
-   "description": "In the age of influencers, algorithms and listicles, Chang cuts through the noise on a classic American road trip following local leads and friends\u2019 recommendations to his next meal. Each episode represents a different leg of Chang\u2019s journey, pairing him with a new travel companion and a new culinary adventure.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "6.8",
-   "genres": [
-    "Documentary"
-   ]
-  },
-  {
-   "id": "tt5622316",
-   "type": "series",
-   "name": "The Chosen",
-   "poster": "https://images.metahub.space/poster/small/tt5622316/img",
-   "background": "https://images.metahub.space/background/medium/tt5622316/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5622316/img",
-   "description": "The Chosen is a historical drama based on the life of Jesus and those who knew him. Set against the backdrop of Roman oppression in first-century Israel, the series shares an authentic look at Jesus' revolutionary life and teachings.",
-   "releaseInfo": "2017\u2013",
-   "imdbRating": "9.1",
-   "genres": [
-    "Biography",
-    "Drama",
-    "History"
-   ]
-  },
-  {
-   "id": "tt5327970",
-   "type": "series",
-   "name": "The Real Housewives of Potomac",
-   "poster": "https://images.metahub.space/poster/small/tt5327970/img",
-   "background": "https://images.metahub.space/background/medium/tt5327970/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5327970/img",
-   "description": "Follows the lives of 6 women residents of Potomac, Maryland, each in various stages of life and affluence, shaping their community and their lives.",
-   "releaseInfo": "2016\u2013",
-   "imdbRating": "5.7",
-   "genres": [
-    "Reality-TV"
-   ]
-  },
-  {
-   "id": "tt51612504",
-   "type": "series",
-   "name": "My Favorite Murder",
-   "poster": "https://live.metahub.space/poster/small/tt51612504/img",
-   "background": "https://live.metahub.space/background/medium/tt51612504/img",
-   "logo": "https://live.metahub.space/logo/medium/tt51612504/img",
-   "description": "Karen Kilgariff and Georgia Hardstark take their wildly popular podcast on tour across the United States, blending true crime, comedy, and deeply personal storytelling from their passionate community of Murderinos.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "7.1",
-   "genres": [
-    "Documentary",
-    "Crime"
+    "Comedy",
+    "Crime",
+    "Drama"
    ]
   },
   {
@@ -450,21 +293,6 @@
    "imdbRating": "8.2",
    "genres": [
     "Comedy"
-   ]
-  },
-  {
-   "id": "tt32375763",
-   "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.metahub.space/poster/small/tt32375763/img",
-   "background": "https://images.metahub.space/background/medium/tt32375763/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
-   "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe.",
-   "releaseInfo": "2026\u2013",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
    ]
   },
   {
@@ -514,6 +342,35 @@
    ]
   },
   {
+   "id": "tt45114341",
+   "type": "series",
+   "name": "Melania Rea",
+   "poster": "https://live.metahub.space/poster/small/tt45114341/img",
+   "background": "https://live.metahub.space/background/medium/tt45114341/img",
+   "logo": "https://live.metahub.space/logo/medium/tt45114341/img",
+   "description": "The tragic story of Melania Rea, whose case reveals a toxic marriage marked by lies and manipulation.",
+   "releaseInfo": "2026\u20132026",
+   "imdbRating": "5.8",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt42167088",
+   "type": "series",
+   "name": "Genialna M.",
+   "poster": "https://live.metahub.space/poster/small/tt42167088/img",
+   "background": "https://live.metahub.space/background/medium/tt42167088/img",
+   "logo": "https://live.metahub.space/logo/medium/tt42167088/img",
+   "description": "Marta works as a cleaner at a police station in Bielsko-Bia\u0142a. One evening, unable to resist the temptation, she begins tidying up an investigation board for a complex case that has reached a dead end. To the officers' surprise, she uncovers a clue that brings them significantly closer to catching the perpetrator. It soon emerges that Marta possesses an exceptionally high IQ of 160. Although her superior intellect offers little advantage in her everyday life, it proves to be a powerful weapon in the fight against crime\u2014leading the sharp-witted cleaner to begin assisting the police in solving criminal cases.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "5.0",
+   "genres": [
+    "Crime",
+    "Comedy"
+   ]
+  },
+  {
    "id": "tt0072562",
    "type": "series",
    "name": "Saturday Night Live",
@@ -529,6 +386,37 @@
    ]
   },
   {
+   "id": "tt0149460",
+   "type": "series",
+   "name": "Futurama",
+   "poster": "https://live.metahub.space/poster/small/tt0149460/img",
+   "background": "https://live.metahub.space/background/medium/tt0149460/img",
+   "logo": "https://live.metahub.space/logo/medium/tt0149460/img",
+   "description": "The adventures of a late-20th-century New York City pizza delivery boy, Philip J. Fry, who, after being unwittingly cryogenically frozen for one thousand years, finds employment at Planet Express, an interplanetary delivery company in the retro-futuristic 31st century.",
+   "releaseInfo": "1999\u20132026",
+   "imdbRating": "8.5",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "poster": "https://images.metahub.space/poster/small/tt32375763/img",
+   "background": "https://images.metahub.space/background/medium/tt32375763/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
+   "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe.",
+   "releaseInfo": "2026\u2013",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
    "id": "tt15428778",
    "type": "series",
    "name": "Mayfair Witches",
@@ -541,21 +429,6 @@
    "genres": [
     "Drama",
     "Fantasy"
-   ]
-  },
-  {
-   "id": "tt10986410",
-   "type": "series",
-   "name": "Ted Lasso",
-   "poster": "https://images.metahub.space/poster/small/tt10986410/img",
-   "background": "https://images.metahub.space/background/medium/tt10986410/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
-   "description": "American college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans.",
-   "releaseInfo": "2020\u2013",
-   "imdbRating": "8.7",
-   "genres": [
-    "Comedy",
-    "Sport"
    ]
   },
   {
@@ -590,17 +463,136 @@
    ]
   },
   {
-   "id": "tt10590066",
+   "id": "tt0413573",
    "type": "series",
-   "name": "All Creatures Great & Small",
-   "poster": "https://images.metahub.space/poster/small/tt10590066/img",
-   "background": "https://images.metahub.space/background/medium/tt10590066/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10590066/img",
-   "description": "The heartwarming life and work of country vets in the 1930s and 1940s Yorkshire Dales, based on the beloved books by James Herriot.",
-   "releaseInfo": "2020\u2013",
-   "imdbRating": "8.6",
+   "name": "Grey's Anatomy",
+   "poster": "https://images.metahub.space/poster/small/tt0413573/img",
+   "background": "https://images.metahub.space/background/medium/tt0413573/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0413573/img",
+   "description": "A drama centered on the personal and professional lives of five surgical interns and their supervisors.",
+   "releaseInfo": "2005\u2013",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0239195",
+   "type": "series",
+   "name": "Survivor",
+   "poster": "https://images.metahub.space/poster/small/tt0239195/img",
+   "background": "https://images.metahub.space/background/medium/tt0239195/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0239195/img",
+   "description": "A reality show where a group of contestants are stranded in a remote location with little more than the clothes on their back. The lone survivor of this contest takes home a million dollars.",
+   "releaseInfo": "2000\u2013",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "Game-Show",
+    "Reality-TV"
+   ]
+  },
+  {
+   "id": "tt43599829",
+   "type": "series",
+   "name": "Kakuseihunter Omegahorn",
+   "poster": "https://live.metahub.space/poster/small/tt43599829/img",
+   "background": "https://live.metahub.space/background/medium/tt43599829/img",
+   "logo": "https://live.metahub.space/logo/medium/tt43599829/img",
+   "description": "Mega Horns, powerful, mysterious beings worshipped as gods by humans in the super ancient past. Reigning supreme over all Mega Horns was their king, Enkaku. But that era suddenly came to an end... Time passed, bringing us to the present day. Now, Hunters summon the power of Mega Horns using Egorgear and awakening kits. The strength of a Hunter lies in the strength of their ego. Ego is a powerful sense of self, an unwavering will to follow one's own path.  Shout the Flame, an explorer well-versed in ancient scripts one day discovers an Omegahorn and an Egorgear on an altar of an ancient ruin. Confused by the \"Omegahorn\", which is different from the standard version, he sets the Egorgear in place and Enkaku appears! Seeing the qualities of a \"king\" in Shout's Ego, Enkaku demands to call himself \"Captain Omegahorn\" and fight alongside him, leading to a battle against a diverse cast of hunters wherever they go.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "7.8"
+  },
+  {
+   "id": "tt35515227",
+   "type": "series",
+   "name": "CIA",
+   "poster": "https://images.metahub.space/poster/small/tt35515227/img",
+   "background": "https://images.metahub.space/background/medium/tt35515227/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35515227/img",
+   "description": "Follows a partnership between an FBI agent and a CIA Case Officer who work together on a clandestine taskforce to prevent domestic terrorism in New York.",
+   "releaseInfo": "2026\u2013",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt6850902",
+   "type": "series",
+   "name": "Gon",
+   "poster": "https://images.metahub.space/poster/small/tt6850902/img",
+   "background": "https://images.metahub.space/background/medium/tt6850902/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6850902/img",
+   "description": "The Gon series features the adventures of the irascible title character, a tiny fictional dinosaur, as he interacts with the natural world. Gon somehow survived the extinction of his fellow dinosaurs and interacts with paleolithic...",
+   "releaseInfo": "2012\u20132013",
+   "imdbRating": "5.0",
+   "genres": [
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt36849871",
+   "type": "series",
+   "name": "Marshals",
+   "poster": "https://images.metahub.space/poster/small/tt36849871/img",
+   "background": "https://images.metahub.space/background/medium/tt36849871/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36849871/img",
+   "description": "Ex-Navy SEAL Kayce Dutton leaves the Yellowstone ranch to work with an elite U.S. Marshals team.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "6.2",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt5834204",
+   "type": "series",
+   "name": "The Handmaid's Tale",
+   "poster": "https://images.metahub.space/poster/small/tt5834204/img",
+   "background": "https://images.metahub.space/background/medium/tt5834204/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5834204/img",
+   "description": "Set in a dystopian future, a woman is forced to live as a concubine under a fundamentalist theocratic dictatorship.",
+   "releaseInfo": "2017\u20132025",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Sci-Fi",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt36153709",
+   "type": "series",
+   "name": "The Fall and Rise of Reggie Dinkins",
+   "poster": "https://images.metahub.space/poster/small/tt36153709/img",
+   "background": "https://images.metahub.space/background/medium/tt36153709/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36153709/img",
+   "description": "A fallen football player star seeks redemption and a chance to restore his tarnished reputation.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "6.9",
    "genres": [
     "Comedy",
+    "Sport"
+   ]
+  },
+  {
+   "id": "tt0364845",
+   "type": "series",
+   "name": "NCIS",
+   "poster": "https://images.metahub.space/poster/small/tt0364845/img",
+   "background": "https://images.metahub.space/background/medium/tt0364845/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0364845/img",
+   "description": "Follows the Major Case Response Team (MCRT for short) of the Naval Criminal Investigative Servic (also known as NCIS) as they investigate criminal cases connected to the US Navy and Marines Corps personnel and their families.",
+   "releaseInfo": "2003\u2013",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Crime",
     "Drama"
    ]
   }
