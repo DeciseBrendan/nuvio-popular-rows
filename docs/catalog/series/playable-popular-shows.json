@@ -16,6 +16,35 @@
    ]
   },
   {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.metahub.space/poster/small/tt37196475/img",
+   "background": "https://images.metahub.space/background/medium/tt37196475/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
+   "description": "Ex-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas.",
+   "releaseInfo": "2027\u2013",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "The Simpsons",
+   "poster": "https://images.metahub.space/poster/small/tt0096697/img",
+   "background": "https://images.metahub.space/background/medium/tt0096697/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
+   "description": "The satiric half-hour adventures of a working-class family in the misfit city of Springfield.",
+   "releaseInfo": "1989\u2013",
+   "imdbRating": "8.6",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
    "id": "tt33043892",
    "type": "series",
    "name": "Dexter: Resurrection",
@@ -29,6 +58,22 @@
     "Crime",
     "Drama",
     "Mystery"
+   ]
+  },
+  {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://images.metahub.space/poster/small/tt11691774/img",
+   "background": "https://images.metahub.space/background/medium/tt11691774/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
+   "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi...",
+   "releaseInfo": "2021\u2013",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
    ]
   },
   {
@@ -59,22 +104,6 @@
    ]
   },
   {
-   "id": "tt11691774",
-   "type": "series",
-   "name": "Only Murders in the Building",
-   "poster": "https://images.metahub.space/poster/small/tt11691774/img",
-   "background": "https://images.metahub.space/background/medium/tt11691774/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
-   "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi...",
-   "releaseInfo": "2021\u2013",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
    "id": "tt16358384",
    "type": "series",
    "name": "Tulsa King",
@@ -88,22 +117,6 @@
     "Action",
     "Crime",
     "Drama"
-   ]
-  },
-  {
-   "id": "tt0206512",
-   "type": "series",
-   "name": "SpongeBob SquarePants",
-   "poster": "https://images.metahub.space/poster/small/tt0206512/img",
-   "background": "https://images.metahub.space/background/medium/tt0206512/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0206512/img",
-   "description": "The misadventures of a talking sea sponge who works at a fast food restaurant, attends a boating school, and lives in an underwater pineapple.",
-   "releaseInfo": "1999\u2013",
-   "imdbRating": "8.2",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
    ]
   },
   {
@@ -132,33 +145,6 @@
    "releaseInfo": "2026\u2013"
   },
   {
-   "id": "tt41295083",
-   "type": "series",
-   "name": "Toaru Anbu no Item",
-   "poster": "https://images.metahub.space/poster/small/tt41295083/img",
-   "background": "https://images.metahub.space/background/medium/tt41295083/img",
-   "logo": "https://images.metahub.space/logo/medium/tt41295083/img",
-   "releaseInfo": "2026\u2013",
-   "genres": [
-    "Animation"
-   ]
-  },
-  {
-   "id": "tt41416782",
-   "type": "series",
-   "name": "Kamen Rider MY-TH",
-   "poster": "https://live.metahub.space/poster/small/tt41416782/img",
-   "background": "https://live.metahub.space/background/medium/tt41416782/img",
-   "logo": "https://live.metahub.space/logo/medium/tt41416782/img",
-   "description": "The cynical butler, Sora Otosumi lives alone in a mansion with the innocent and carefree young lady, Yuna Mizuki. The two lead elegant lives, but they harbor a secret. Otosumi transforms into Kamen Rider MY-TH to fight mysterious monsters known as Fukashigi, and effortlessly defeats these creatures like a mouse.  Around the same time, the Zyunishi Doumei (The Twelve Animal Signs Alliance), who also fight the Fukashigi, awaken from their 100-year slumber. Their leader is none other than a cat?! The alliance has begun to realize that their prey is being stolen. The battle between mouse and cat begins now!",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
    "id": "tt12324366",
    "type": "series",
    "name": "Percy Jackson and the Olympians",
@@ -175,19 +161,19 @@
    ]
   },
   {
-   "id": "tt8962124",
+   "id": "tt0206512",
    "type": "series",
-   "name": "Emily in Paris",
-   "poster": "https://images.metahub.space/poster/small/tt8962124/img",
-   "background": "https://images.metahub.space/background/medium/tt8962124/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8962124/img",
-   "description": "A young American woman from the Midwest is hired by a marketing firm in Paris to provide them with an American perspective on things.",
-   "releaseInfo": "2020\u20132026",
-   "imdbRating": "6.8",
+   "name": "SpongeBob SquarePants",
+   "poster": "https://images.metahub.space/poster/small/tt0206512/img",
+   "background": "https://images.metahub.space/background/medium/tt0206512/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0206512/img",
+   "description": "The misadventures of a talking sea sponge who works at a fast food restaurant, attends a boating school, and lives in an underwater pineapple.",
+   "releaseInfo": "1999\u2013",
+   "imdbRating": "8.2",
    "genres": [
+    "Animation",
     "Comedy",
-    "Drama",
-    "Romance"
+    "Family"
    ]
   },
   {
@@ -207,32 +193,19 @@
    ]
   },
   {
-   "id": "tt0096697",
+   "id": "tt8962124",
    "type": "series",
-   "name": "The Simpsons",
-   "poster": "https://images.metahub.space/poster/small/tt0096697/img",
-   "background": "https://images.metahub.space/background/medium/tt0096697/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
-   "description": "The satiric half-hour adventures of a working-class family in the misfit city of Springfield.",
-   "releaseInfo": "1989\u2013",
-   "imdbRating": "8.6",
+   "name": "Emily in Paris",
+   "poster": "https://images.metahub.space/poster/small/tt8962124/img",
+   "background": "https://images.metahub.space/background/medium/tt8962124/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8962124/img",
+   "description": "A young American woman from the Midwest is hired by a marketing firm in Paris to provide them with an American perspective on things.",
+   "releaseInfo": "2020\u20132026",
+   "imdbRating": "6.8",
    "genres": [
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt37196475",
-   "type": "series",
-   "name": "Frisco King",
-   "poster": "https://images.metahub.space/poster/small/tt37196475/img",
-   "background": "https://images.metahub.space/background/medium/tt37196475/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
-   "description": "Ex-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas.",
-   "releaseInfo": "2027\u2013",
-   "genres": [
-    "Crime",
-    "Drama"
+    "Comedy",
+    "Drama",
+    "Romance"
    ]
   },
   {
@@ -296,22 +269,6 @@
    ]
   },
   {
-   "id": "tt10946316",
-   "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.metahub.space/poster/small/tt10946316/img",
-   "background": "https://images.metahub.space/background/medium/tt10946316/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
-   "description": "A teen genius wakes up in a strange place full of children who got there the same way he did, and who all, like him, possess unusual abilities.",
-   "releaseInfo": "2025\u2013",
-   "imdbRating": "6.7",
-   "genres": [
-    "Horror",
-    "Sci-Fi",
-    "Thriller"
-   ]
-  },
-  {
    "id": "tt40197357",
    "type": "series",
    "name": "Scrubs",
@@ -342,20 +299,6 @@
    ]
   },
   {
-   "id": "tt45114341",
-   "type": "series",
-   "name": "Melania Rea",
-   "poster": "https://live.metahub.space/poster/small/tt45114341/img",
-   "background": "https://live.metahub.space/background/medium/tt45114341/img",
-   "logo": "https://live.metahub.space/logo/medium/tt45114341/img",
-   "description": "The tragic story of Melania Rea, whose case reveals a toxic marriage marked by lies and manipulation.",
-   "releaseInfo": "2026\u20132026",
-   "imdbRating": "5.8",
-   "genres": [
-    "Drama"
-   ]
-  },
-  {
    "id": "tt42167088",
    "type": "series",
    "name": "Genialna M.",
@@ -368,37 +311,6 @@
    "genres": [
     "Crime",
     "Comedy"
-   ]
-  },
-  {
-   "id": "tt0072562",
-   "type": "series",
-   "name": "Saturday Night Live",
-   "poster": "https://images.metahub.space/poster/small/tt0072562/img",
-   "background": "https://images.metahub.space/background/medium/tt0072562/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0072562/img",
-   "description": "Actors, comedians and artists get together to perform short, hilarious skits on current, intelligent and at times ridiculous topics.",
-   "releaseInfo": "1975\u2013",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Music"
-   ]
-  },
-  {
-   "id": "tt0149460",
-   "type": "series",
-   "name": "Futurama",
-   "poster": "https://live.metahub.space/poster/small/tt0149460/img",
-   "background": "https://live.metahub.space/background/medium/tt0149460/img",
-   "logo": "https://live.metahub.space/logo/medium/tt0149460/img",
-   "description": "The adventures of a late-20th-century New York City pizza delivery boy, Philip J. Fry, who, after being unwittingly cryogenically frozen for one thousand years, finds employment at Planet Express, an interplanetary delivery company in the retro-futuristic 31st century.",
-   "releaseInfo": "1999\u20132026",
-   "imdbRating": "8.5",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
    ]
   },
   {
@@ -463,6 +375,22 @@
    ]
   },
   {
+   "id": "tt10946316",
+   "type": "series",
+   "name": "The Institute",
+   "poster": "https://images.metahub.space/poster/small/tt10946316/img",
+   "background": "https://images.metahub.space/background/medium/tt10946316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
+   "description": "A teen genius wakes up in a strange place full of children who got there the same way he did, and who all, like him, possess unusual abilities.",
+   "releaseInfo": "2025\u2013",
+   "imdbRating": "6.7",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ]
+  },
+  {
    "id": "tt0413573",
    "type": "series",
    "name": "Grey's Anatomy",
@@ -513,6 +441,7 @@
    "logo": "https://images.metahub.space/logo/medium/tt35515227/img",
    "description": "Follows a partnership between an FBI agent and a CIA Case Officer who work together on a clandestine taskforce to prevent domestic terrorism in New York.",
    "releaseInfo": "2026\u2013",
+   "imdbRating": "6.3",
    "genres": [
     "Action",
     "Adventure",
@@ -528,9 +457,24 @@
    "logo": "https://images.metahub.space/logo/medium/tt6850902/img",
    "description": "The Gon series features the adventures of the irascible title character, a tiny fictional dinosaur, as he interacts with the natural world. Gon somehow survived the extinction of his fellow dinosaurs and interacts with paleolithic...",
    "releaseInfo": "2012\u20132013",
-   "imdbRating": "5.0",
+   "imdbRating": "5.7",
    "genres": [
     "Animation"
+   ]
+  },
+  {
+   "id": "tt0072562",
+   "type": "series",
+   "name": "Saturday Night Live",
+   "poster": "https://images.metahub.space/poster/small/tt0072562/img",
+   "background": "https://images.metahub.space/background/medium/tt0072562/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072562/img",
+   "description": "Actors, comedians and artists get together to perform short, hilarious skits on current, intelligent and at times ridiculous topics.",
+   "releaseInfo": "1975\u2013",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Music"
    ]
   },
   {
@@ -547,22 +491,6 @@
     "Action",
     "Crime",
     "Drama"
-   ]
-  },
-  {
-   "id": "tt5834204",
-   "type": "series",
-   "name": "The Handmaid's Tale",
-   "poster": "https://images.metahub.space/poster/small/tt5834204/img",
-   "background": "https://images.metahub.space/background/medium/tt5834204/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5834204/img",
-   "description": "Set in a dystopian future, a woman is forced to live as a concubine under a fundamentalist theocratic dictatorship.",
-   "releaseInfo": "2017\u20132025",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Sci-Fi",
-    "Thriller"
    ]
   },
   {
@@ -593,6 +521,82 @@
    "genres": [
     "Action",
     "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt52101992",
+   "type": "series",
+   "name": "Timberlake",
+   "poster": "https://images.metahub.space/poster/small/tt52101992/img",
+   "background": "https://images.metahub.space/background/medium/tt52101992/img",
+   "logo": "https://images.metahub.space/logo/medium/tt52101992/img",
+   "description": "Four-part documentary series exploring the personal and professional life of Justin Timberlake, featuring archival footage and interviews with Timberlake, Jessica Biel, and others.",
+   "releaseInfo": "2026\u2013",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ]
+  },
+  {
+   "id": "tt2261391",
+   "type": "series",
+   "name": "Chicago Fire",
+   "poster": "https://images.metahub.space/poster/small/tt2261391/img",
+   "background": "https://images.metahub.space/background/medium/tt2261391/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2261391/img",
+   "description": "Follows both the professional and personal lives of the firefighters, rescue personnel, and paramedics of the Chicago Fire Department at the fictional Firehouse 51 as they risk their lives to save and protect the city of Chicago, ...",
+   "releaseInfo": "2012\u2013",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt41416782",
+   "type": "series",
+   "name": "Kamen Rider MY-TH",
+   "poster": "https://live.metahub.space/poster/small/tt41416782/img",
+   "background": "https://live.metahub.space/background/medium/tt41416782/img",
+   "logo": "https://live.metahub.space/logo/medium/tt41416782/img",
+   "description": "The cynical butler, Sora Otosumi lives alone in a mansion with the innocent and carefree young lady, Yuna Mizuki. The two lead elegant lives, but they harbor a secret. Otosumi transforms into Kamen Rider MY-TH to fight mysterious monsters known as Fukashigi, and effortlessly defeats these creatures like a mouse.  Around the same time, the Zyunishi Doumei (The Twelve Animal Signs Alliance), who also fight the Fukashigi, awaken from their 100-year slumber. Their leader is none other than a cat?! The alliance has begun to realize that their prey is being stolen. The battle between mouse and cat begins now!",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt20859904",
+   "type": "series",
+   "name": "Beavis and Butt-Head",
+   "poster": "https://images.metahub.space/poster/small/tt20859904/img",
+   "background": "https://images.metahub.space/background/medium/tt20859904/img",
+   "logo": "https://images.metahub.space/logo/medium/tt20859904/img",
+   "description": "The iconic animated duo are back and dumber than ever. The '90s pop-culture phenomenons return, voiced by creator Mike Judge, to confound common sense, torment each other, and showcase some of the dumbest comedy imaginable.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Music"
+   ]
+  },
+  {
+   "id": "tt11198330",
+   "type": "series",
+   "name": "House of the Dragon",
+   "poster": "https://images.metahub.space/poster/small/tt11198330/img",
+   "background": "https://images.metahub.space/background/medium/tt11198330/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11198330/img",
+   "description": "An internal succession war within House Targaryen at the height of its power, 172 years before the birth of Daenerys Targaryen.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Adventure",
     "Drama"
    ]
   }
