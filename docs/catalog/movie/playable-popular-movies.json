@@ -15,6 +15,51 @@
    ]
   },
   {
+   "id": "tt36408401",
+   "type": "movie",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "poster": "https://images.metahub.space/poster/small/tt36408401/img",
+   "background": "https://images.metahub.space/background/medium/tt36408401/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
+   "description": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt32558705",
+   "type": "movie",
+   "name": "The Hunger Games: Sunrise on the Reaping",
+   "poster": "https://images.metahub.space/poster/small/tt32558705/img",
+   "background": "https://images.metahub.space/background/medium/tt32558705/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32558705/img",
+   "description": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt34966140",
+   "type": "movie",
+   "name": "Focker-In-Law",
+   "poster": "https://images.metahub.space/poster/small/tt34966140/img",
+   "background": "https://images.metahub.space/background/medium/tt34966140/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34966140/img",
+   "description": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
    "id": "tt34890576",
    "type": "movie",
    "name": "Clayface",
@@ -47,15 +92,15 @@
    ]
   },
   {
-   "id": "tt36408401",
+   "id": "tt16995302",
    "type": "movie",
-   "name": "The Further Mis-Adventures of Cliff Booth",
-   "poster": "https://images.metahub.space/poster/small/tt36408401/img",
-   "background": "https://images.metahub.space/background/medium/tt36408401/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
-   "description": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
+   "name": "The Man with the Bag",
+   "poster": "https://images.metahub.space/poster/small/tt16995302/img",
+   "background": "https://images.metahub.space/background/medium/tt16995302/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
+   "description": "When Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back.",
    "releaseInfo": "2026",
-   "imdbRating": "7.7",
+   "imdbRating": "5.6",
    "genres": [
     "Action",
     "Comedy",
@@ -79,22 +124,6 @@
    ]
   },
   {
-   "id": "tt16995302",
-   "type": "movie",
-   "name": "The Man with the Bag",
-   "poster": "https://images.metahub.space/poster/small/tt16995302/img",
-   "background": "https://images.metahub.space/background/medium/tt16995302/img",
-   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
-   "description": "When Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back.",
-   "releaseInfo": "2026",
-   "imdbRating": "5.6",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
-   ]
-  },
-  {
    "id": "tt35866986",
    "type": "movie",
    "name": "How to Rob a Bank",
@@ -110,37 +139,6 @@
    ]
   },
   {
-   "id": "tt32558705",
-   "type": "movie",
-   "name": "The Hunger Games: Sunrise on the Reaping",
-   "poster": "https://images.metahub.space/poster/small/tt32558705/img",
-   "background": "https://images.metahub.space/background/medium/tt32558705/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32558705/img",
-   "description": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt28535715",
-   "type": "movie",
-   "name": "Whalefall",
-   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
-   "background": "https://images.metahub.space/background/medium/tt28535715/img",
-   "logo": "https://images.metahub.space/logo/medium/tt28535715/img",
-   "description": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Horror"
-   ]
-  },
-  {
    "id": "tt11995650",
    "type": "movie",
    "name": "I Play Rocky",
@@ -151,20 +149,6 @@
    "releaseInfo": "2026",
    "genres": [
     "Biography",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt38686316",
-   "type": "movie",
-   "name": "Archangel",
-   "poster": "https://images.metahub.space/poster/small/tt38686316/img",
-   "background": "https://images.metahub.space/background/medium/tt38686316/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38686316/img",
-   "description": "A weapon systems engineer and former Green Beret protects his Wyoming neighbors against a ruthless corporation threatening their rural community.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
     "Drama"
    ]
   },
@@ -185,6 +169,20 @@
    ]
   },
   {
+   "id": "tt38686316",
+   "type": "movie",
+   "name": "Archangel",
+   "poster": "https://images.metahub.space/poster/small/tt38686316/img",
+   "background": "https://images.metahub.space/background/medium/tt38686316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38686316/img",
+   "description": "A weapon systems engineer and former Green Beret protects his Wyoming neighbors against a ruthless corporation threatening their rural community.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Drama"
+   ]
+  },
+  {
    "id": "tt36482679",
    "type": "movie",
    "name": "The Only Living Pickpocket in New York",
@@ -197,6 +195,21 @@
     "Crime",
     "Sci-Fi",
     "Thriller"
+   ]
+  },
+  {
+   "id": "tt28535715",
+   "type": "movie",
+   "name": "Whalefall",
+   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+   "background": "https://images.metahub.space/background/medium/tt28535715/img",
+   "logo": "https://images.metahub.space/logo/medium/tt28535715/img",
+   "description": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Horror"
    ]
   },
   {
@@ -260,19 +273,6 @@
    ]
   },
   {
-   "id": "tt34966140",
-   "type": "movie",
-   "name": "Focker-In-Law",
-   "poster": "https://images.metahub.space/poster/small/tt34966140/img",
-   "background": "https://images.metahub.space/background/medium/tt34966140/img",
-   "logo": "https://images.metahub.space/logo/medium/tt34966140/img",
-   "description": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy"
-   ]
-  },
-  {
    "id": "tt38973703",
    "type": "movie",
    "name": "En nombre de otro",
@@ -282,21 +282,6 @@
    "releaseInfo": "2026",
    "genres": [
     "Thriller"
-   ]
-  },
-  {
-   "id": "tt14371256",
-   "type": "movie",
-   "name": "Klara and the Sun",
-   "poster": "https://images.metahub.space/poster/small/tt14371256/img",
-   "background": "https://images.metahub.space/background/medium/tt14371256/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14371256/img",
-   "description": "A robot girl designed to prevent loneliness tries to save a heartbroken family of humans.",
-   "releaseInfo": "2026",
-   "imdbRating": "6.4",
-   "genres": [
-    "Drama",
-    "Sci-Fi"
    ]
   },
   {
@@ -316,32 +301,48 @@
    ]
   },
   {
-   "id": "tt35511966",
+   "id": "tt14371256",
    "type": "movie",
-   "name": "La bola negra",
-   "poster": "https://images.metahub.space/poster/small/tt35511966/img",
-   "background": "https://images.metahub.space/background/medium/tt35511966/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35511966/img",
-   "description": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
+   "name": "Klara and the Sun",
+   "poster": "https://images.metahub.space/poster/small/tt14371256/img",
+   "background": "https://images.metahub.space/background/medium/tt14371256/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14371256/img",
+   "description": "A robot girl designed to prevent loneliness tries to save a heartbroken family of humans.",
    "releaseInfo": "2026",
-   "imdbRating": "7.0",
+   "imdbRating": "6.4",
    "genres": [
     "Drama",
-    "History",
-    "Musical"
+    "Sci-Fi"
    ]
   },
   {
-   "id": "tt34382912",
+   "id": "tt44766123",
    "type": "movie",
-   "name": "The Gallerist",
-   "poster": "https://images.metahub.space/poster/small/tt34382912/img",
-   "background": "https://images.metahub.space/background/medium/tt34382912/img",
-   "logo": "https://images.metahub.space/logo/medium/tt34382912/img",
-   "description": "A gallerist, driven by desperation, hatches a scheme to sell a dead guy at Art Basel Miami.",
+   "name": "Naza",
+   "poster": "https://images.metahub.space/poster/small/tt44766123/img",
+   "background": "https://images.metahub.space/background/medium/tt44766123/img",
+   "logo": "https://images.metahub.space/logo/medium/tt44766123/img",
+   "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
    "releaseInfo": "2026",
+   "imdbRating": "7.9",
    "genres": [
-    "Thriller"
+    "Documentary",
+    "War"
+   ]
+  },
+  {
+   "id": "tt22084616",
+   "type": "movie",
+   "name": "Spider-Man: Brand New Day",
+   "poster": "https://images.metahub.space/poster/small/tt22084616/img",
+   "background": "https://images.metahub.space/background/medium/tt22084616/img",
+   "logo": "https://images.metahub.space/logo/medium/tt22084616/img",
+   "description": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
+   "releaseInfo": "2026",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure"
    ]
   },
   {
@@ -361,35 +362,6 @@
    ]
   },
   {
-   "id": "tt22084616",
-   "type": "movie",
-   "name": "Spider-Man: Brand New Day",
-   "poster": "https://images.metahub.space/poster/small/tt22084616/img",
-   "background": "https://images.metahub.space/background/medium/tt22084616/img",
-   "logo": "https://images.metahub.space/logo/medium/tt22084616/img",
-   "description": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
-   "releaseInfo": "2026",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Adventure"
-   ]
-  },
-  {
-   "id": "tt27419420",
-   "type": "movie",
-   "name": "Street Fighter",
-   "poster": "https://images.metahub.space/poster/small/tt27419420/img",
-   "background": "https://images.metahub.space/background/medium/tt27419420/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27419420/img",
-   "description": "Street Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction.",
-   "releaseInfo": "2026",
-   "imdbRating": "6.2",
-   "genres": [
-    "Action"
-   ]
-  },
-  {
    "id": "tt27988879",
    "type": "movie",
    "name": "Ramayana",
@@ -402,6 +374,19 @@
     "Action",
     "Adventure",
     "Drama"
+   ]
+  },
+  {
+   "id": "tt34382912",
+   "type": "movie",
+   "name": "The Gallerist",
+   "poster": "https://images.metahub.space/poster/small/tt34382912/img",
+   "background": "https://images.metahub.space/background/medium/tt34382912/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34382912/img",
+   "description": "A gallerist, driven by desperation, hatches a scheme to sell a dead guy at Art Basel Miami.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Thriller"
    ]
   },
   {
@@ -435,22 +420,6 @@
    ]
   },
   {
-   "id": "tt37304295",
-   "type": "movie",
-   "name": "Fatherland",
-   "poster": "https://images.metahub.space/poster/small/tt37304295/img",
-   "background": "https://images.metahub.space/background/medium/tt37304295/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37304295/img",
-   "description": "At the height of the Cold War, Fatherland centers on the relationship between the writer Thomas Mann and his daughter Erika\u2014actress, writer and rally driver\u2014as they embark on a road trip in a black Buick cruiser across a Germany i...",
-   "releaseInfo": "2026",
-   "imdbRating": "7.3",
-   "genres": [
-    "Biography",
-    "Drama",
-    "History"
-   ]
-  },
-  {
    "id": "tt34691287",
    "type": "movie",
    "name": "In a Holidaze",
@@ -462,21 +431,6 @@
    "genres": [
     "Comedy",
     "Romance"
-   ]
-  },
-  {
-   "id": "tt10098420",
-   "type": "movie",
-   "name": "Drummer Boy",
-   "poster": "https://images.metahub.space/poster/small/tt10098420/img",
-   "background": "https://images.metahub.space/background/medium/tt10098420/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10098420/img",
-   "description": "Two brothers they find themselves on opposite sides of the American Revolutionary War.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Family",
-    "Musical"
    ]
   },
   {
@@ -496,32 +450,35 @@
    ]
   },
   {
-   "id": "tt37510326",
+   "id": "tt37304295",
    "type": "movie",
-   "name": "The Social Reckoning",
-   "poster": "https://images.metahub.space/poster/small/tt37510326/img",
-   "background": "https://images.metahub.space/background/medium/tt37510326/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37510326/img",
-   "description": "Follows Frances Haugen, a young Facebook engineer, who enlisted the help of Jeff Horwitz, a Wall Street Journal reporter, to blow the whistle on the social network's most guarded secrets.",
+   "name": "Fatherland",
+   "poster": "https://images.metahub.space/poster/small/tt37304295/img",
+   "background": "https://images.metahub.space/background/medium/tt37304295/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37304295/img",
+   "description": "At the height of the Cold War, Fatherland centers on the relationship between the writer Thomas Mann and his daughter Erika\u2014actress, writer and rally driver\u2014as they embark on a road trip in a black Buick cruiser across a Germany i...",
    "releaseInfo": "2026",
+   "imdbRating": "7.3",
    "genres": [
     "Biography",
-    "Drama"
+    "Drama",
+    "History"
    ]
   },
   {
-   "id": "tt0095016",
+   "id": "tt35511966",
    "type": "movie",
-   "name": "Die Hard",
-   "poster": "https://images.metahub.space/poster/small/tt0095016/img",
-   "background": "https://images.metahub.space/background/medium/tt0095016/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0095016/img",
-   "description": "A New York City cop tries to save his wife and several others taken hostage by terrorists during a Christmas party in a Los Angeles skyscraper.",
-   "releaseInfo": "1988",
-   "imdbRating": "8.2",
+   "name": "La bola negra",
+   "poster": "https://images.metahub.space/poster/small/tt35511966/img",
+   "background": "https://images.metahub.space/background/medium/tt35511966/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35511966/img",
+   "description": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.0",
    "genres": [
-    "Action",
-    "Thriller"
+    "Drama",
+    "History",
+    "Musical"
    ]
   },
   {
@@ -540,6 +497,35 @@
    ]
   },
   {
+   "id": "tt0095016",
+   "type": "movie",
+   "name": "Die Hard",
+   "poster": "https://images.metahub.space/poster/small/tt0095016/img",
+   "background": "https://images.metahub.space/background/medium/tt0095016/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095016/img",
+   "description": "A New York City cop tries to save his wife and several others taken hostage by terrorists during a Christmas party in a Los Angeles skyscraper.",
+   "releaseInfo": "1988",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt40657922",
+   "type": "movie",
+   "name": "Omega",
+   "poster": "https://images.metahub.space/poster/small/tt40657922/img",
+   "background": "https://images.metahub.space/background/medium/tt40657922/img",
+   "logo": "https://images.metahub.space/logo/medium/tt40657922/img",
+   "description": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her f...",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
    "id": "tt39396318",
    "type": "movie",
    "name": "Permafrost",
@@ -555,18 +541,30 @@
    ]
   },
   {
-   "id": "tt44766123",
+   "id": "tt27419420",
    "type": "movie",
-   "name": "Naza",
-   "poster": "https://images.metahub.space/poster/small/tt44766123/img",
-   "background": "https://images.metahub.space/background/medium/tt44766123/img",
-   "logo": "https://images.metahub.space/logo/medium/tt44766123/img",
-   "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+   "name": "Street Fighter",
+   "poster": "https://images.metahub.space/poster/small/tt27419420/img",
+   "background": "https://images.metahub.space/background/medium/tt27419420/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27419420/img",
+   "description": "Street Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction.",
    "releaseInfo": "2026",
-   "imdbRating": "7.9",
+   "imdbRating": "6.2",
    "genres": [
-    "Documentary",
-    "War"
+    "Action"
+   ]
+  },
+  {
+   "id": "tt36586020",
+   "type": "movie",
+   "name": "Other Mommy",
+   "poster": "https://images.metahub.space/poster/small/tt36586020/img",
+   "background": "https://images.metahub.space/background/medium/tt36586020/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36586020/img",
+   "description": "Bela, an 8-year-old girl living in a home with marital problems, confronts a sinister entity which comes out of her closet. The presence, whom she calls \"Other Mommy,\" becomes increasingly threatening to her and her family.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Horror"
    ]
   },
   {
@@ -585,16 +583,18 @@
    ]
   },
   {
-   "id": "tt38884617",
+   "id": "tt10098420",
    "type": "movie",
-   "name": "'Tis So Sweet",
-   "poster": "https://images.metahub.space/poster/small/tt38884617/img",
-   "background": "https://images.metahub.space/background/medium/tt38884617/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38884617/img",
-   "description": "A Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities.",
+   "name": "Drummer Boy",
+   "poster": "https://images.metahub.space/poster/small/tt10098420/img",
+   "background": "https://images.metahub.space/background/medium/tt10098420/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10098420/img",
+   "description": "Two brothers they find themselves on opposite sides of the American Revolutionary War.",
    "releaseInfo": "2026",
    "genres": [
-    "Drama"
+    "Action",
+    "Family",
+    "Musical"
    ]
   }
  ]

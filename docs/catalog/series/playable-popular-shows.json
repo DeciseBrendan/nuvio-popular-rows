@@ -16,35 +16,6 @@
    ]
   },
   {
-   "id": "tt37196475",
-   "type": "series",
-   "name": "Frisco King",
-   "poster": "https://images.metahub.space/poster/small/tt37196475/img",
-   "background": "https://images.metahub.space/background/medium/tt37196475/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
-   "description": "Ex-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas.",
-   "releaseInfo": "2027\u2013",
-   "genres": [
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt0096697",
-   "type": "series",
-   "name": "The Simpsons",
-   "poster": "https://images.metahub.space/poster/small/tt0096697/img",
-   "background": "https://images.metahub.space/background/medium/tt0096697/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
-   "description": "The satiric half-hour adventures of a working-class family in the misfit city of Springfield.",
-   "releaseInfo": "1989\u2013",
-   "imdbRating": "8.6",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
    "id": "tt33043892",
    "type": "series",
    "name": "Dexter: Resurrection",
@@ -73,19 +44,6 @@
    "genres": [
     "Comedy",
     "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt38681839",
-   "type": "series",
-   "name": "Bunt",
-   "poster": "https://images.metahub.space/poster/small/tt38681839/img",
-   "background": "https://images.metahub.space/background/medium/tt38681839/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38681839/img",
-   "description": "Chaos erupts as inmates seize control during Poland's largest post-war prison uprising. Amid violence and political scheming, two ex-cellmates now on opposing sides race to stop a looming bloodbath and save lives.",
-   "releaseInfo": "2026\u2013",
-   "genres": [
     "Drama"
    ]
   },
@@ -193,6 +151,21 @@
    ]
   },
   {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "The Simpsons",
+   "poster": "https://images.metahub.space/poster/small/tt0096697/img",
+   "background": "https://images.metahub.space/background/medium/tt0096697/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
+   "description": "The satiric half-hour adventures of a working-class family in the misfit city of Springfield.",
+   "releaseInfo": "1989\u2013",
+   "imdbRating": "8.6",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
    "id": "tt8962124",
    "type": "series",
    "name": "Emily in Paris",
@@ -209,6 +182,20 @@
    ]
   },
   {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.metahub.space/poster/small/tt37196475/img",
+   "background": "https://images.metahub.space/background/medium/tt37196475/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
+   "description": "Ex-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas.",
+   "releaseInfo": "2027\u2013",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
    "id": "tt31710249",
    "type": "series",
    "name": "Stick",
@@ -221,21 +208,6 @@
    "genres": [
     "Comedy",
     "Sport"
-   ]
-  },
-  {
-   "id": "tt52630276",
-   "type": "series",
-   "name": "Raathiri",
-   "poster": "https://live.metahub.space/poster/small/tt52630276/img",
-   "background": "https://live.metahub.space/background/medium/tt52630276/img",
-   "logo": "https://live.metahub.space/logo/medium/tt52630276/img",
-   "description": "A Tamil horror anthology featuring four chilling stories of ordinary people haunted by the supernatural. From a forbidden hospital room to a mysterious apartment presence and dark family secrets, each story unfolds a terrifying journey of love, guilt, betrayal and fear, where survival means confronting the unknown.",
-   "releaseInfo": "2026\u20132026",
-   "imdbRating": "5.2",
-   "genres": [
-    "Mystery",
-    "Drama"
    ]
   },
   {
@@ -255,17 +227,32 @@
    ]
   },
   {
-   "id": "tt14218830",
+   "id": "tt2342499",
    "type": "series",
-   "name": "Abbott Elementary",
-   "poster": "https://images.metahub.space/poster/small/tt14218830/img",
-   "background": "https://images.metahub.space/background/medium/tt14218830/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14218830/img",
-   "description": "A workplace comedy centered on a group of dedicated teachers - and an oblivious principal - in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life.",
-   "releaseInfo": "2021\u2013",
-   "imdbRating": "8.2",
+   "name": "Below Deck",
+   "poster": "https://images.metahub.space/poster/small/tt2342499/img",
+   "background": "https://images.metahub.space/background/medium/tt2342499/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2342499/img",
+   "description": "A young and single crew lives, loves and works aboard a luxurious yacht, meeting the ever-changing needs of demanding clients while visiting some of the world's most beautiful destinations.",
+   "releaseInfo": "2013\u2013",
+   "imdbRating": "7.5",
    "genres": [
-    "Comedy"
+    "Reality-TV"
+   ]
+  },
+  {
+   "id": "tt21047514",
+   "type": "series",
+   "name": "Make Some Noise",
+   "poster": "https://images.metahub.space/poster/small/tt21047514/img",
+   "background": "https://images.metahub.space/background/medium/tt21047514/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21047514/img",
+   "description": "An improvisational game show, spun off from an episode of Game Changer, where contestants create wildly inventive scenes based on prompts delivered by host (and :Dropout CEO) Sam Reich.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.9",
+   "genres": [
+    "Comedy",
+    "Game-Show"
    ]
   },
   {
@@ -299,6 +286,20 @@
    ]
   },
   {
+   "id": "tt14218830",
+   "type": "series",
+   "name": "Abbott Elementary",
+   "poster": "https://images.metahub.space/poster/small/tt14218830/img",
+   "background": "https://images.metahub.space/background/medium/tt14218830/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14218830/img",
+   "description": "A workplace comedy centered on a group of dedicated teachers - and an oblivious principal - in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life.",
+   "releaseInfo": "2021\u2013",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
    "id": "tt42167088",
    "type": "series",
    "name": "Genialna M.",
@@ -326,21 +327,6 @@
     "Crime",
     "Drama",
     "Thriller"
-   ]
-  },
-  {
-   "id": "tt15428778",
-   "type": "series",
-   "name": "Mayfair Witches",
-   "poster": "https://images.metahub.space/poster/small/tt15428778/img",
-   "background": "https://images.metahub.space/background/medium/tt15428778/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15428778/img",
-   "description": "A neurosurgeon discovers she is the unlikely heir to a family of witches and must contend with a sinister presence that has haunted her family for generations.",
-   "releaseInfo": "2023\u2013",
-   "imdbRating": "6.2",
-   "genres": [
-    "Drama",
-    "Fantasy"
    ]
   },
   {
@@ -422,47 +408,6 @@
    ]
   },
   {
-   "id": "tt43599829",
-   "type": "series",
-   "name": "Kakuseihunter Omegahorn",
-   "poster": "https://live.metahub.space/poster/small/tt43599829/img",
-   "background": "https://live.metahub.space/background/medium/tt43599829/img",
-   "logo": "https://live.metahub.space/logo/medium/tt43599829/img",
-   "description": "Mega Horns, powerful, mysterious beings worshipped as gods by humans in the super ancient past. Reigning supreme over all Mega Horns was their king, Enkaku. But that era suddenly came to an end... Time passed, bringing us to the present day. Now, Hunters summon the power of Mega Horns using Egorgear and awakening kits. The strength of a Hunter lies in the strength of their ego. Ego is a powerful sense of self, an unwavering will to follow one's own path.  Shout the Flame, an explorer well-versed in ancient scripts one day discovers an Omegahorn and an Egorgear on an altar of an ancient ruin. Confused by the \"Omegahorn\", which is different from the standard version, he sets the Egorgear in place and Enkaku appears! Seeing the qualities of a \"king\" in Shout's Ego, Enkaku demands to call himself \"Captain Omegahorn\" and fight alongside him, leading to a battle against a diverse cast of hunters wherever they go.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "7.8"
-  },
-  {
-   "id": "tt35515227",
-   "type": "series",
-   "name": "CIA",
-   "poster": "https://images.metahub.space/poster/small/tt35515227/img",
-   "background": "https://images.metahub.space/background/medium/tt35515227/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35515227/img",
-   "description": "Follows a partnership between an FBI agent and a CIA Case Officer who work together on a clandestine taskforce to prevent domestic terrorism in New York.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "6.3",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Crime"
-   ]
-  },
-  {
-   "id": "tt6850902",
-   "type": "series",
-   "name": "Gon",
-   "poster": "https://images.metahub.space/poster/small/tt6850902/img",
-   "background": "https://images.metahub.space/background/medium/tt6850902/img",
-   "logo": "https://images.metahub.space/logo/medium/tt6850902/img",
-   "description": "The Gon series features the adventures of the irascible title character, a tiny fictional dinosaur, as he interacts with the natural world. Gon somehow survived the extinction of his fellow dinosaurs and interacts with paleolithic...",
-   "releaseInfo": "2012\u20132013",
-   "imdbRating": "5.7",
-   "genres": [
-    "Animation"
-   ]
-  },
-  {
    "id": "tt0072562",
    "type": "series",
    "name": "Saturday Night Live",
@@ -475,6 +420,36 @@
    "genres": [
     "Comedy",
     "Music"
+   ]
+  },
+  {
+   "id": "tt15428778",
+   "type": "series",
+   "name": "Mayfair Witches",
+   "poster": "https://images.metahub.space/poster/small/tt15428778/img",
+   "background": "https://images.metahub.space/background/medium/tt15428778/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15428778/img",
+   "description": "A neurosurgeon discovers she is the unlikely heir to a family of witches and must contend with a sinister presence that has haunted her family for generations.",
+   "releaseInfo": "2023\u2013",
+   "imdbRating": "6.2",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt36153709",
+   "type": "series",
+   "name": "The Fall and Rise of Reggie Dinkins",
+   "poster": "https://images.metahub.space/poster/small/tt36153709/img",
+   "background": "https://images.metahub.space/background/medium/tt36153709/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36153709/img",
+   "description": "A fallen football player star seeks redemption and a chance to restore his tarnished reputation.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "6.9",
+   "genres": [
+    "Comedy",
+    "Sport"
    ]
   },
   {
@@ -494,34 +469,19 @@
    ]
   },
   {
-   "id": "tt36153709",
+   "id": "tt5691552",
    "type": "series",
-   "name": "The Fall and Rise of Reggie Dinkins",
-   "poster": "https://images.metahub.space/poster/small/tt36153709/img",
-   "background": "https://images.metahub.space/background/medium/tt36153709/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36153709/img",
-   "description": "A fallen football player star seeks redemption and a chance to restore his tarnished reputation.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "6.9",
+   "name": "The Orville",
+   "poster": "https://images.metahub.space/poster/small/tt5691552/img",
+   "background": "https://images.metahub.space/background/medium/tt5691552/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5691552/img",
+   "description": "Set 400 years in the future, the crew of the U.S.S. Orville continue their mission of exploration, navigating both the mysteries of the universe, and the complexities of their own interpersonal relationships.",
+   "releaseInfo": "2017\u20132022",
+   "imdbRating": "8.0",
    "genres": [
+    "Adventure",
     "Comedy",
-    "Sport"
-   ]
-  },
-  {
-   "id": "tt0364845",
-   "type": "series",
-   "name": "NCIS",
-   "poster": "https://images.metahub.space/poster/small/tt0364845/img",
-   "background": "https://images.metahub.space/background/medium/tt0364845/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0364845/img",
-   "description": "Follows the Major Case Response Team (MCRT for short) of the Naval Criminal Investigative Servic (also known as NCIS) as they investigate criminal cases connected to the US Navy and Marines Corps personnel and their families.",
-   "releaseInfo": "2003\u2013",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
+    "Sci-Fi"
    ]
   },
   {
@@ -554,34 +514,18 @@
    ]
   },
   {
-   "id": "tt41416782",
+   "id": "tt52630276",
    "type": "series",
-   "name": "Kamen Rider MY-TH",
-   "poster": "https://live.metahub.space/poster/small/tt41416782/img",
-   "background": "https://live.metahub.space/background/medium/tt41416782/img",
-   "logo": "https://live.metahub.space/logo/medium/tt41416782/img",
-   "description": "The cynical butler, Sora Otosumi lives alone in a mansion with the innocent and carefree young lady, Yuna Mizuki. The two lead elegant lives, but they harbor a secret. Otosumi transforms into Kamen Rider MY-TH to fight mysterious monsters known as Fukashigi, and effortlessly defeats these creatures like a mouse.  Around the same time, the Zyunishi Doumei (The Twelve Animal Signs Alliance), who also fight the Fukashigi, awaken from their 100-year slumber. Their leader is none other than a cat?! The alliance has begun to realize that their prey is being stolen. The battle between mouse and cat begins now!",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "8.3",
+   "name": "Raathiri",
+   "poster": "https://live.metahub.space/poster/small/tt52630276/img",
+   "background": "https://live.metahub.space/background/medium/tt52630276/img",
+   "logo": "https://live.metahub.space/logo/medium/tt52630276/img",
+   "description": "A Tamil horror anthology featuring four chilling stories of ordinary people haunted by the supernatural. From a forbidden hospital room to a mysterious apartment presence and dark family secrets, each story unfolds a terrifying journey of love, guilt, betrayal and fear, where survival means confronting the unknown.",
+   "releaseInfo": "2026\u20132026",
+   "imdbRating": "5.2",
    "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
-   "id": "tt20859904",
-   "type": "series",
-   "name": "Beavis and Butt-Head",
-   "poster": "https://images.metahub.space/poster/small/tt20859904/img",
-   "background": "https://images.metahub.space/background/medium/tt20859904/img",
-   "logo": "https://images.metahub.space/logo/medium/tt20859904/img",
-   "description": "The iconic animated duo are back and dumber than ever. The '90s pop-culture phenomenons return, voiced by creator Mike Judge, to confound common sense, torment each other, and showcase some of the dumbest comedy imaginable.",
-   "releaseInfo": "2022\u2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Music"
+    "Mystery",
+    "Drama"
    ]
   },
   {
@@ -597,6 +541,66 @@
    "genres": [
     "Action",
     "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt31589662",
+   "type": "series",
+   "name": "Georgie & Mandy's First Marriage",
+   "poster": "https://images.metahub.space/poster/small/tt31589662/img",
+   "background": "https://images.metahub.space/background/medium/tt31589662/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31589662/img",
+   "description": "Georgie and Mandy navigate the challenges of adulthood, parenting, and marriage while raising their young family in Texas.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "7.1",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0149460",
+   "type": "series",
+   "name": "Futurama",
+   "poster": "https://live.metahub.space/poster/small/tt0149460/img",
+   "background": "https://live.metahub.space/background/medium/tt0149460/img",
+   "logo": "https://live.metahub.space/logo/medium/tt0149460/img",
+   "description": "The adventures of a late-20th-century New York City pizza delivery boy, Philip J. Fry, who, after being unwittingly cryogenically frozen for one thousand years, finds employment at Planet Express, an interplanetary delivery company in the retro-futuristic 31st century.",
+   "releaseInfo": "1999\u20132026",
+   "imdbRating": "8.5",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt35685457",
+   "type": "series",
+   "name": "Show Business",
+   "poster": "https://images.metahub.space/poster/small/tt35685457/img",
+   "background": "https://images.metahub.space/background/medium/tt35685457/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35685457/img",
+   "description": "Set against the backdrop of the gritty and intense 1960s and 80s Korean entertainment industry, 'Show Business' follows the journey of individuals who, despite having little, dreamed of glimmering success and gave it their all.",
+   "releaseInfo": "2026\u2013",
+   "genres": [
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "id": "tt2805096",
+   "type": "series",
+   "name": "Chicago P.D.",
+   "poster": "https://images.metahub.space/poster/small/tt2805096/img",
+   "background": "https://images.metahub.space/background/medium/tt2805096/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2805096/img",
+   "description": "Follows the lives of the personnel of the fictional 21st District, which houses both uniformed officers and the department's elite Intelligence Unit as they fight every day to keep the city of Chicago, Illinois safe.",
+   "releaseInfo": "2014\u2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Crime",
     "Drama"
    ]
   }
