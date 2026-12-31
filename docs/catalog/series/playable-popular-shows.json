@@ -32,6 +32,20 @@
    ]
   },
   {
+   "id": "tt4406178",
+   "type": "series",
+   "name": "The Gilded Age",
+   "poster": "https://images.metahub.space/poster/small/tt4406178/img",
+   "background": "https://images.metahub.space/background/medium/tt4406178/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
+   "description": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
    "id": "tt11691774",
    "type": "series",
    "name": "Only Murders in the Building",
@@ -44,20 +58,6 @@
    "genres": [
     "Comedy",
     "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt4406178",
-   "type": "series",
-   "name": "The Gilded Age",
-   "poster": "https://images.metahub.space/poster/small/tt4406178/img",
-   "background": "https://images.metahub.space/background/medium/tt4406178/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
-   "description": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
-   "releaseInfo": "2022\u2013",
-   "imdbRating": "8.1",
-   "genres": [
     "Drama"
    ]
   },
@@ -93,6 +93,38 @@
    ]
   },
   {
+   "id": "tt15203646",
+   "type": "series",
+   "name": "Bad Monkey",
+   "poster": "https://images.metahub.space/poster/small/tt15203646/img",
+   "background": "https://images.metahub.space/background/medium/tt15203646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
+   "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt36849871",
+   "type": "series",
+   "name": "Marshals",
+   "poster": "https://images.metahub.space/poster/small/tt36849871/img",
+   "background": "https://images.metahub.space/background/medium/tt36849871/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36849871/img",
+   "description": "Ex-Navy SEAL Kayce Dutton leaves the Yellowstone ranch to work with an elite U.S. Marshals team.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "6.2",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
    "id": "tt38961437",
    "type": "series",
    "name": "Wsrod nocnej ciszy",
@@ -101,6 +133,35 @@
    "logo": "https://images.metahub.space/logo/medium/tt38961437/img",
    "description": "After three young people are killed by a bus on Christmas Day 1976, a grieving mother and a young investigator challenge the official account of an accident and uncover a conspiracy of silence.",
    "releaseInfo": "2026\u2013"
+  },
+  {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Stick",
+   "poster": "https://images.metahub.space/poster/small/tt31710249/img",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "description": "An over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success.",
+   "releaseInfo": "2025\u2013",
+   "imdbRating": "7.2",
+   "genres": [
+    "Comedy",
+    "Sport"
+   ]
+  },
+  {
+   "id": "tt14218830",
+   "type": "series",
+   "name": "Abbott Elementary",
+   "poster": "https://images.metahub.space/poster/small/tt14218830/img",
+   "background": "https://images.metahub.space/background/medium/tt14218830/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14218830/img",
+   "description": "A workplace comedy centered on a group of dedicated teachers - and an oblivious principal - in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life.",
+   "releaseInfo": "2021\u2013",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy"
+   ]
   },
   {
    "id": "tt12324366",
@@ -196,78 +257,34 @@
    ]
   },
   {
-   "id": "tt31710249",
+   "id": "tt13875494",
    "type": "series",
-   "name": "Stick",
-   "poster": "https://images.metahub.space/poster/small/tt31710249/img",
-   "background": "https://images.metahub.space/background/medium/tt31710249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
-   "description": "An over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success.",
-   "releaseInfo": "2025\u2013",
+   "name": "Tracker",
+   "poster": "https://images.metahub.space/poster/small/tt13875494/img",
+   "background": "https://images.metahub.space/background/medium/tt13875494/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13875494/img",
+   "description": "Colter Shaw travels the country in his old-school RV, helping police and private citizens solve crimes and locate missing persons--until his latest case changes everything.",
+   "releaseInfo": "2024\u2013",
    "imdbRating": "7.2",
    "genres": [
-    "Comedy",
-    "Sport"
-   ]
-  },
-  {
-   "id": "tt15203646",
-   "type": "series",
-   "name": "Bad Monkey",
-   "poster": "https://images.metahub.space/poster/small/tt15203646/img",
-   "background": "https://images.metahub.space/background/medium/tt15203646/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
-   "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-   "releaseInfo": "2024\u2013",
-   "imdbRating": "7.4",
-   "genres": [
-    "Comedy",
+    "Action",
     "Crime",
     "Drama"
    ]
   },
   {
-   "id": "tt2342499",
+   "id": "tt42167088",
    "type": "series",
-   "name": "Below Deck",
-   "poster": "https://images.metahub.space/poster/small/tt2342499/img",
-   "background": "https://images.metahub.space/background/medium/tt2342499/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2342499/img",
-   "description": "A young and single crew lives, loves and works aboard a luxurious yacht, meeting the ever-changing needs of demanding clients while visiting some of the world's most beautiful destinations.",
-   "releaseInfo": "2013\u2013",
-   "imdbRating": "7.5",
-   "genres": [
-    "Reality-TV"
-   ]
-  },
-  {
-   "id": "tt21047514",
-   "type": "series",
-   "name": "Make Some Noise",
-   "poster": "https://images.metahub.space/poster/small/tt21047514/img",
-   "background": "https://images.metahub.space/background/medium/tt21047514/img",
-   "logo": "https://images.metahub.space/logo/medium/tt21047514/img",
-   "description": "An improvisational game show, spun off from an episode of Game Changer, where contestants create wildly inventive scenes based on prompts delivered by host (and :Dropout CEO) Sam Reich.",
-   "releaseInfo": "2022\u2013",
-   "imdbRating": "8.9",
-   "genres": [
-    "Comedy",
-    "Game-Show"
-   ]
-  },
-  {
-   "id": "tt40197357",
-   "type": "series",
-   "name": "Scrubs",
-   "poster": "https://images.metahub.space/poster/small/tt40197357/img",
-   "background": "https://images.metahub.space/background/medium/tt40197357/img",
-   "logo": "https://images.metahub.space/logo/medium/tt40197357/img",
-   "description": "JD and Turk scrub in together after a long break. Medicine and interns have evolved, but their friendship remains strong. New and familiar faces at Sacred Heart bring laughs, emotion, and unexpected moments.",
+   "name": "Genialna M.",
+   "poster": "https://live.metahub.space/poster/small/tt42167088/img",
+   "background": "https://live.metahub.space/background/medium/tt42167088/img",
+   "logo": "https://live.metahub.space/logo/medium/tt42167088/img",
+   "description": "Marta works as a cleaner at a police station in Bielsko-Bia\u0142a. One evening, unable to resist the temptation, she begins tidying up an investigation board for a complex case that has reached a dead end. To the officers' surprise, she uncovers a clue that brings them significantly closer to catching the perpetrator. It soon emerges that Marta possesses an exceptionally high IQ of 160. Although her superior intellect offers little advantage in her everyday life, it proves to be a powerful weapon in the fight against crime\u2014leading the sharp-witted cleaner to begin assisting the police in solving criminal cases.",
    "releaseInfo": "2026\u2013",
-   "imdbRating": "8.2",
+   "imdbRating": "5.1",
    "genres": [
-    "Comedy",
-    "Drama"
+    "Crime",
+    "Comedy"
    ]
   },
   {
@@ -286,32 +303,18 @@
    ]
   },
   {
-   "id": "tt14218830",
+   "id": "tt40197357",
    "type": "series",
-   "name": "Abbott Elementary",
-   "poster": "https://images.metahub.space/poster/small/tt14218830/img",
-   "background": "https://images.metahub.space/background/medium/tt14218830/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14218830/img",
-   "description": "A workplace comedy centered on a group of dedicated teachers - and an oblivious principal - in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life.",
-   "releaseInfo": "2021\u2013",
+   "name": "Scrubs",
+   "poster": "https://images.metahub.space/poster/small/tt40197357/img",
+   "background": "https://images.metahub.space/background/medium/tt40197357/img",
+   "logo": "https://images.metahub.space/logo/medium/tt40197357/img",
+   "description": "JD and Turk scrub in together after a long break. Medicine and interns have evolved, but their friendship remains strong. New and familiar faces at Sacred Heart bring laughs, emotion, and unexpected moments.",
+   "releaseInfo": "2026\u2013",
    "imdbRating": "8.2",
    "genres": [
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt42167088",
-   "type": "series",
-   "name": "Genialna M.",
-   "poster": "https://live.metahub.space/poster/small/tt42167088/img",
-   "background": "https://live.metahub.space/background/medium/tt42167088/img",
-   "logo": "https://live.metahub.space/logo/medium/tt42167088/img",
-   "description": "Marta works as a cleaner at a police station in Bielsko-Bia\u0142a. One evening, unable to resist the temptation, she begins tidying up an investigation board for a complex case that has reached a dead end. To the officers' surprise, she uncovers a clue that brings them significantly closer to catching the perpetrator. It soon emerges that Marta possesses an exceptionally high IQ of 160. Although her superior intellect offers little advantage in her everyday life, it proves to be a powerful weapon in the fight against crime\u2014leading the sharp-witted cleaner to begin assisting the police in solving criminal cases.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "5.0",
-   "genres": [
-    "Crime",
-    "Comedy"
+    "Comedy",
+    "Drama"
    ]
   },
   {
@@ -327,21 +330,6 @@
     "Crime",
     "Drama",
     "Thriller"
-   ]
-  },
-  {
-   "id": "tt0121955",
-   "type": "series",
-   "name": "South Park",
-   "poster": "https://images.metahub.space/poster/small/tt0121955/img",
-   "background": "https://images.metahub.space/background/medium/tt0121955/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0121955/img",
-   "description": "The misadventures of four foul-mouthed, dirty-minded, irreverent grade-schoolers who live in the quiet, dysfunctional mountain town of South Park, Colorado.",
-   "releaseInfo": "1997\u2013",
-   "imdbRating": "8.7",
-   "genres": [
-    "Animation",
-    "Comedy"
    ]
   },
   {
@@ -377,18 +365,49 @@
    ]
   },
   {
-   "id": "tt0413573",
+   "id": "tt21047514",
    "type": "series",
-   "name": "Grey's Anatomy",
-   "poster": "https://images.metahub.space/poster/small/tt0413573/img",
-   "background": "https://images.metahub.space/background/medium/tt0413573/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0413573/img",
-   "description": "A drama centered on the personal and professional lives of five surgical interns and their supervisors.",
-   "releaseInfo": "2005\u2013",
-   "imdbRating": "7.6",
+   "name": "Make Some Noise",
+   "poster": "https://images.metahub.space/poster/small/tt21047514/img",
+   "background": "https://images.metahub.space/background/medium/tt21047514/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21047514/img",
+   "description": "An improvisational game show, spun off from an episode of Game Changer, where contestants create wildly inventive scenes based on prompts delivered by host (and :Dropout CEO) Sam Reich.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.9",
    "genres": [
+    "Comedy",
+    "Game-Show"
+   ]
+  },
+  {
+   "id": "tt0773262",
+   "type": "series",
+   "name": "Dexter",
+   "poster": "https://images.metahub.space/poster/small/tt0773262/img",
+   "background": "https://images.metahub.space/background/medium/tt0773262/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0773262/img",
+   "description": "He's smart. He's lovable. He's Dexter Morgan, America's favorite serial killer, who spends his days solving crimes and his nights committing them.",
+   "releaseInfo": "2006\u20132013",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
     "Drama",
-    "Romance"
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt0121955",
+   "type": "series",
+   "name": "South Park",
+   "poster": "https://images.metahub.space/poster/small/tt0121955/img",
+   "background": "https://images.metahub.space/background/medium/tt0121955/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0121955/img",
+   "description": "The misadventures of four foul-mouthed, dirty-minded, irreverent grade-schoolers who live in the quiet, dysfunctional mountain town of South Park, Colorado.",
+   "releaseInfo": "1997\u2013",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Comedy"
    ]
   },
   {
@@ -438,50 +457,33 @@
    ]
   },
   {
-   "id": "tt36153709",
+   "id": "tt31812476",
    "type": "series",
-   "name": "The Fall and Rise of Reggie Dinkins",
-   "poster": "https://images.metahub.space/poster/small/tt36153709/img",
-   "background": "https://images.metahub.space/background/medium/tt36153709/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36153709/img",
-   "description": "A fallen football player star seeks redemption and a chance to restore his tarnished reputation.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "6.9",
+   "name": "Beast Games",
+   "poster": "https://images.metahub.space/poster/small/tt31812476/img",
+   "background": "https://images.metahub.space/background/medium/tt31812476/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31812476/img",
+   "description": "A reality-competition show, in which over 1,000 contestants play for a single $5 million cash payout.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "5.9",
    "genres": [
-    "Comedy",
-    "Sport"
+    "Game-Show",
+    "Reality-TV"
    ]
   },
   {
-   "id": "tt36849871",
+   "id": "tt0413573",
    "type": "series",
-   "name": "Marshals",
-   "poster": "https://images.metahub.space/poster/small/tt36849871/img",
-   "background": "https://images.metahub.space/background/medium/tt36849871/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36849871/img",
-   "description": "Ex-Navy SEAL Kayce Dutton leaves the Yellowstone ranch to work with an elite U.S. Marshals team.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "6.2",
+   "name": "Grey's Anatomy",
+   "poster": "https://images.metahub.space/poster/small/tt0413573/img",
+   "background": "https://images.metahub.space/background/medium/tt0413573/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0413573/img",
+   "description": "A drama centered on the personal and professional lives of five surgical interns and their supervisors.",
+   "releaseInfo": "2005\u2013",
+   "imdbRating": "7.6",
    "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt5691552",
-   "type": "series",
-   "name": "The Orville",
-   "poster": "https://images.metahub.space/poster/small/tt5691552/img",
-   "background": "https://images.metahub.space/background/medium/tt5691552/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5691552/img",
-   "description": "Set 400 years in the future, the crew of the U.S.S. Orville continue their mission of exploration, navigating both the mysteries of the universe, and the complexities of their own interpersonal relationships.",
-   "releaseInfo": "2017\u20132022",
-   "imdbRating": "8.0",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Sci-Fi"
+    "Drama",
+    "Romance"
    ]
   },
   {
@@ -496,21 +498,6 @@
    "genres": [
     "Documentary",
     "Biography"
-   ]
-  },
-  {
-   "id": "tt2261391",
-   "type": "series",
-   "name": "Chicago Fire",
-   "poster": "https://images.metahub.space/poster/small/tt2261391/img",
-   "background": "https://images.metahub.space/background/medium/tt2261391/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2261391/img",
-   "description": "Follows both the professional and personal lives of the firefighters, rescue personnel, and paramedics of the Chicago Fire Department at the fictional Firehouse 51 as they risk their lives to save and protect the city of Chicago, ...",
-   "releaseInfo": "2012\u2013",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Drama"
    ]
   },
   {
@@ -545,20 +532,6 @@
    ]
   },
   {
-   "id": "tt31589662",
-   "type": "series",
-   "name": "Georgie & Mandy's First Marriage",
-   "poster": "https://images.metahub.space/poster/small/tt31589662/img",
-   "background": "https://images.metahub.space/background/medium/tt31589662/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31589662/img",
-   "description": "Georgie and Mandy navigate the challenges of adulthood, parenting, and marriage while raising their young family in Texas.",
-   "releaseInfo": "2024\u2013",
-   "imdbRating": "7.1",
-   "genres": [
-    "Comedy"
-   ]
-  },
-  {
    "id": "tt0149460",
    "type": "series",
    "name": "Futurama",
@@ -572,6 +545,36 @@
     "Animation",
     "Comedy",
     "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0364845",
+   "type": "series",
+   "name": "NCIS",
+   "poster": "https://images.metahub.space/poster/small/tt0364845/img",
+   "background": "https://images.metahub.space/background/medium/tt0364845/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0364845/img",
+   "description": "Follows the Major Case Response Team (MCRT for short) of the Naval Criminal Investigative Servic (also known as NCIS) as they investigate criminal cases connected to the US Navy and Marines Corps personnel and their families.",
+   "releaseInfo": "2003\u2013",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt31589662",
+   "type": "series",
+   "name": "Georgie & Mandy's First Marriage",
+   "poster": "https://images.metahub.space/poster/small/tt31589662/img",
+   "background": "https://images.metahub.space/background/medium/tt31589662/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31589662/img",
+   "description": "Georgie and Mandy navigate the challenges of adulthood, parenting, and marriage while raising their young family in Texas.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "7.1",
+   "genres": [
+    "Comedy"
    ]
   },
   {
@@ -589,18 +592,17 @@
    ]
   },
   {
-   "id": "tt2805096",
+   "id": "tt2261391",
    "type": "series",
-   "name": "Chicago P.D.",
-   "poster": "https://images.metahub.space/poster/small/tt2805096/img",
-   "background": "https://images.metahub.space/background/medium/tt2805096/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2805096/img",
-   "description": "Follows the lives of the personnel of the fictional 21st District, which houses both uniformed officers and the department's elite Intelligence Unit as they fight every day to keep the city of Chicago, Illinois safe.",
-   "releaseInfo": "2014\u2013",
-   "imdbRating": "8.1",
+   "name": "Chicago Fire",
+   "poster": "https://images.metahub.space/poster/small/tt2261391/img",
+   "background": "https://images.metahub.space/background/medium/tt2261391/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2261391/img",
+   "description": "Follows both the professional and personal lives of the firefighters, rescue personnel, and paramedics of the Chicago Fire Department at the fictional Firehouse 51 as they risk their lives to save and protect the city of Chicago, ...",
+   "releaseInfo": "2012\u2013",
+   "imdbRating": "8.0",
    "genres": [
     "Action",
-    "Crime",
     "Drama"
    ]
   }
