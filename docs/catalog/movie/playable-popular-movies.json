@@ -16,38 +16,6 @@
    ]
   },
   {
-   "id": "tt36408401",
-   "type": "movie",
-   "name": "The Further Mis-Adventures of Cliff Booth",
-   "poster": "https://images.metahub.space/poster/small/tt36408401/img",
-   "background": "https://images.metahub.space/background/medium/tt36408401/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
-   "description": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
-   ]
-  },
-  {
-   "id": "tt38773219",
-   "type": "movie",
-   "name": "Ebenezer",
-   "poster": "https://images.metahub.space/poster/small/tt38773219/img",
-   "background": "https://images.metahub.space/background/medium/tt38773219/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38773219/img",
-   "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.2",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Drama"
-   ]
-  },
-  {
    "id": "tt32558705",
    "type": "movie",
    "name": "The Hunger Games: Sunrise on the Reaping",
@@ -61,22 +29,6 @@
     "Action",
     "Adventure",
     "Fantasy"
-   ]
-  },
-  {
-   "id": "tt34890576",
-   "type": "movie",
-   "name": "Clayface",
-   "poster": "https://images.metahub.space/poster/small/tt34890576/img",
-   "background": "https://images.metahub.space/background/medium/tt34890576/img",
-   "logo": "https://images.metahub.space/logo/medium/tt34890576/img",
-   "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.4",
-   "genres": [
-    "Horror",
-    "Sci-Fi",
-    "Thriller"
    ]
   },
   {
@@ -96,16 +48,66 @@
    ]
   },
   {
+   "id": "tt38773219",
+   "type": "movie",
+   "name": "Ebenezer",
+   "poster": "https://images.metahub.space/poster/small/tt38773219/img",
+   "background": "https://images.metahub.space/background/medium/tt38773219/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38773219/img",
+   "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.2",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt36408401",
+   "type": "movie",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "poster": "https://images.metahub.space/poster/small/tt36408401/img",
+   "background": "https://images.metahub.space/background/medium/tt36408401/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
+   "description": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
    "id": "tt34966140",
    "type": "movie",
-   "name": "Focker-In-Law",
+   "name": "Focker In-Law",
    "poster": "https://images.metahub.space/poster/small/tt34966140/img",
    "background": "https://images.metahub.space/background/medium/tt34966140/img",
    "logo": "https://images.metahub.space/logo/medium/tt34966140/img",
-   "description": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
+   "description": "When Henry Focker plans to marry his strong-willed life coach girlfriend Olivia, his father Greg grows suspicious despite the family's warm welcome. His attempts to unmask her spark a rivalry that throws a family weekend into chaos.",
    "releaseInfo": "2026",
+   "imdbRating": "6.3",
    "genres": [
-    "Comedy"
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt34890576",
+   "type": "movie",
+   "name": "Clayface",
+   "poster": "https://images.metahub.space/poster/small/tt34890576/img",
+   "background": "https://images.metahub.space/background/medium/tt34890576/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34890576/img",
+   "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.4",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
    ]
   },
   {
@@ -123,17 +125,19 @@
    ]
   },
   {
-   "id": "tt38686316",
+   "id": "tt16995302",
    "type": "movie",
-   "name": "Archangel",
-   "poster": "https://images.metahub.space/poster/small/tt38686316/img",
-   "background": "https://images.metahub.space/background/medium/tt38686316/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38686316/img",
-   "description": "A weapon systems engineer and former Green Beret protects his Wyoming neighbors against a ruthless corporation threatening their rural community.",
+   "name": "The Man with the Bag",
+   "poster": "https://images.metahub.space/poster/small/tt16995302/img",
+   "background": "https://images.metahub.space/background/medium/tt16995302/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
+   "description": "When Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back.",
    "releaseInfo": "2026",
+   "imdbRating": "5.8",
    "genres": [
     "Action",
-    "Drama"
+    "Comedy",
+    "Crime"
    ]
   },
   {
@@ -152,22 +156,6 @@
    ]
   },
   {
-   "id": "tt16995302",
-   "type": "movie",
-   "name": "The Man with the Bag",
-   "poster": "https://images.metahub.space/poster/small/tt16995302/img",
-   "background": "https://images.metahub.space/background/medium/tt16995302/img",
-   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
-   "description": "When Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back.",
-   "releaseInfo": "2026",
-   "imdbRating": "5.6",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
-   ]
-  },
-  {
    "id": "tt18270542",
    "type": "movie",
    "name": "Ray Gunn",
@@ -181,6 +169,20 @@
     "Animation",
     "Action",
     "Adventure"
+   ]
+  },
+  {
+   "id": "tt38686316",
+   "type": "movie",
+   "name": "Archangel",
+   "poster": "https://images.metahub.space/poster/small/tt38686316/img",
+   "background": "https://images.metahub.space/background/medium/tt38686316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38686316/img",
+   "description": "A weapon systems engineer and former Green Beret protects his Wyoming neighbors against a ruthless corporation threatening their rural community.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Drama"
    ]
   },
   {
@@ -259,30 +261,18 @@
    ]
   },
   {
-   "id": "tt38973703",
+   "id": "tt14371256",
    "type": "movie",
-   "name": "En nombre de otro",
-   "poster": "https://images.metahub.space/poster/small/tt38973703/img",
-   "background": "https://images.metahub.space/background/medium/tt38973703/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
+   "name": "Klara and the Sun",
+   "poster": "https://images.metahub.space/poster/small/tt14371256/img",
+   "background": "https://images.metahub.space/background/medium/tt14371256/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14371256/img",
+   "description": "A robot girl designed to prevent loneliness tries to save a heartbroken family of humans.",
    "releaseInfo": "2026",
+   "imdbRating": "6.4",
    "genres": [
-    "Thriller"
-   ]
-  },
-  {
-   "id": "tt44766123",
-   "type": "movie",
-   "name": "Naza",
-   "poster": "https://images.metahub.space/poster/small/tt44766123/img",
-   "background": "https://images.metahub.space/background/medium/tt44766123/img",
-   "logo": "https://images.metahub.space/logo/medium/tt44766123/img",
-   "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.9",
-   "genres": [
-    "Documentary",
-    "War"
+    "Drama",
+    "Sci-Fi"
    ]
   },
   {
@@ -301,18 +291,30 @@
    ]
   },
   {
-   "id": "tt14371256",
+   "id": "tt44766123",
    "type": "movie",
-   "name": "Klara and the Sun",
-   "poster": "https://images.metahub.space/poster/small/tt14371256/img",
-   "background": "https://images.metahub.space/background/medium/tt14371256/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14371256/img",
-   "description": "A robot girl designed to prevent loneliness tries to save a heartbroken family of humans.",
+   "name": "Naza",
+   "poster": "https://images.metahub.space/poster/small/tt44766123/img",
+   "background": "https://images.metahub.space/background/medium/tt44766123/img",
+   "logo": "https://images.metahub.space/logo/medium/tt44766123/img",
+   "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
    "releaseInfo": "2026",
-   "imdbRating": "6.4",
+   "imdbRating": "7.9",
    "genres": [
-    "Drama",
-    "Sci-Fi"
+    "Documentary",
+    "War"
+   ]
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "En nombre de otro",
+   "poster": "https://images.metahub.space/poster/small/tt38973703/img",
+   "background": "https://images.metahub.space/background/medium/tt38973703/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
+   "releaseInfo": "2026",
+   "genres": [
+    "Thriller"
    ]
   },
   {
@@ -329,21 +331,6 @@
     "Animation",
     "Adventure",
     "Comedy"
-   ]
-  },
-  {
-   "id": "tt28535715",
-   "type": "movie",
-   "name": "Whalefall",
-   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
-   "background": "https://images.metahub.space/background/medium/tt28535715/img",
-   "logo": "https://images.metahub.space/logo/medium/tt28535715/img",
-   "description": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Horror"
    ]
   },
   {
@@ -375,21 +362,6 @@
     "Action",
     "Adventure",
     "Drama"
-   ]
-  },
-  {
-   "id": "tt34374553",
-   "type": "movie",
-   "name": "Victorian Psycho",
-   "poster": "https://images.metahub.space/poster/small/tt34374553/img",
-   "background": "https://images.metahub.space/background/medium/tt34374553/img",
-   "logo": "https://images.metahub.space/logo/medium/tt34374553/img",
-   "description": "In 1858, an eccentric young governess, Winifred Notty, arrives at the remote gothic manor Ensor House. As Winifred assimilates, staff begin to inexplicably disappear, and the owners wonder if something is amiss about this new gove...",
-   "releaseInfo": "2026",
-   "imdbRating": "6.1",
-   "genres": [
-    "Horror",
-    "Thriller"
    ]
   },
   {
@@ -437,6 +409,35 @@
    ]
   },
   {
+   "id": "tt34374553",
+   "type": "movie",
+   "name": "Victorian Psycho",
+   "poster": "https://images.metahub.space/poster/small/tt34374553/img",
+   "background": "https://images.metahub.space/background/medium/tt34374553/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34374553/img",
+   "description": "In 1858, an eccentric young governess, Winifred Notty, arrives at the remote gothic manor Ensor House. As Winifred assimilates, staff begin to inexplicably disappear, and the owners wonder if something is amiss about this new gove...",
+   "releaseInfo": "2026",
+   "imdbRating": "6.1",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt40657922",
+   "type": "movie",
+   "name": "Omega",
+   "poster": "https://images.metahub.space/poster/small/tt40657922/img",
+   "background": "https://images.metahub.space/background/medium/tt40657922/img",
+   "logo": "https://images.metahub.space/logo/medium/tt40657922/img",
+   "description": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her f...",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
    "id": "tt37304295",
    "type": "movie",
    "name": "Fatherland",
@@ -469,17 +470,31 @@
    ]
   },
   {
-   "id": "tt40657922",
+   "id": "tt10098420",
    "type": "movie",
-   "name": "Omega",
-   "poster": "https://images.metahub.space/poster/small/tt40657922/img",
-   "background": "https://images.metahub.space/background/medium/tt40657922/img",
-   "logo": "https://images.metahub.space/logo/medium/tt40657922/img",
-   "description": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her f...",
+   "name": "Drummer Boy",
+   "poster": "https://images.metahub.space/poster/small/tt10098420/img",
+   "background": "https://images.metahub.space/background/medium/tt10098420/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10098420/img",
+   "description": "Two brothers they find themselves on opposite sides of the American Revolutionary War.",
    "releaseInfo": "2026",
    "genres": [
     "Action",
-    "Adventure"
+    "Family",
+    "Musical"
+   ]
+  },
+  {
+   "id": "tt38884617",
+   "type": "movie",
+   "name": "'Tis So Sweet",
+   "poster": "https://images.metahub.space/poster/small/tt38884617/img",
+   "background": "https://images.metahub.space/background/medium/tt38884617/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38884617/img",
+   "description": "A Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
    ]
   },
   {
@@ -512,21 +527,6 @@
    ]
   },
   {
-   "id": "tt10098420",
-   "type": "movie",
-   "name": "Drummer Boy",
-   "poster": "https://images.metahub.space/poster/small/tt10098420/img",
-   "background": "https://images.metahub.space/background/medium/tt10098420/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10098420/img",
-   "description": "Two brothers they find themselves on opposite sides of the American Revolutionary War.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Family",
-    "Musical"
-   ]
-  },
-  {
    "id": "tt27419420",
    "type": "movie",
    "name": "Street Fighter",
@@ -538,19 +538,6 @@
    "imdbRating": "6.2",
    "genres": [
     "Action"
-   ]
-  },
-  {
-   "id": "tt38884617",
-   "type": "movie",
-   "name": "'Tis So Sweet",
-   "poster": "https://images.metahub.space/poster/small/tt38884617/img",
-   "background": "https://images.metahub.space/background/medium/tt38884617/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38884617/img",
-   "description": "A Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama"
    ]
   },
   {
@@ -569,34 +556,48 @@
    ]
   },
   {
-   "id": "tt13884466",
+   "id": "tt39396318",
    "type": "movie",
-   "name": "Model Citizen",
-   "poster": "https://images.metahub.space/poster/small/tt13884466/img",
-   "background": "https://images.metahub.space/background/medium/tt13884466/img",
-   "logo": "https://images.metahub.space/logo/medium/tt13884466/img",
-   "description": "A man awakes from a coma to find that his well-being is now the responsibility of an avatar provided by the government.",
+   "name": "Permafrost",
+   "poster": "https://live.metahub.space/poster/small/tt39396318/img",
+   "background": "https://live.metahub.space/background/medium/tt39396318/img",
+   "logo": "https://live.metahub.space/logo/medium/tt39396318/img",
+   "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
    "releaseInfo": "2026",
+   "imdbRating": "5.9",
    "genres": [
-    "Crime",
-    "Sci-Fi",
-    "Thriller"
+    "Action",
+    "Comedy"
    ]
   },
   {
-   "id": "tt14538056",
+   "id": "tt13609648",
    "type": "movie",
-   "name": "The Night Driver",
-   "poster": "https://images.metahub.space/poster/small/tt14538056/img",
-   "background": "https://images.metahub.space/background/medium/tt14538056/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14538056/img",
-   "description": "Hurdis Matheson, a traveling pharmaceutical salesman is desperate to return home to his wife Cheryl and family after surviving a run-in with a psychotic killer, only to be stalked relentlessly by him across the country.",
+   "name": "Sense and Sensibility",
+   "poster": "https://images.metahub.space/poster/small/tt13609648/img",
+   "background": "https://images.metahub.space/background/medium/tt13609648/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13609648/img",
+   "description": "From Focus Features and Working Title comes an irresistible new take on Jane Austen's iconic Sense and Sensibility: a charming, witty, and deeply relatable story of love and sisterhood starring Daisy Edgar-Jones and Esm\u00e9 Creed-Miles.",
    "releaseInfo": "2026",
-   "imdbRating": "4.8",
+   "imdbRating": "7.2",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt38958590",
+   "type": "movie",
+   "name": "Mission Cross 2",
+   "poster": "https://images.metahub.space/poster/small/tt38958590/img",
+   "background": "https://images.metahub.space/background/medium/tt38958590/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38958590/img",
+   "description": "Kang-mu and Mi-seon race against time to prevent a mysterious group from illegally trafficking Korea's priceless cultural treasures across international borders in this high-octane thriller.",
+   "releaseInfo": "2026",
    "genres": [
     "Action",
-    "Horror",
-    "Thriller"
+    "Adventure",
+    "Comedy"
    ]
   }
  ]
