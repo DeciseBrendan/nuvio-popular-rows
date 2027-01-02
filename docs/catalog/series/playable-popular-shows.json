@@ -16,6 +16,36 @@
    ]
   },
   {
+   "id": "tt11041332",
+   "type": "series",
+   "name": "Yellowjackets",
+   "poster": "https://images.metahub.space/poster/small/tt11041332/img",
+   "background": "https://images.metahub.space/background/medium/tt11041332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
+   "description": "A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness.",
+   "releaseInfo": "2021\u2013",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.metahub.space/poster/small/tt37196475/img",
+   "background": "https://images.metahub.space/background/medium/tt37196475/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
+   "description": "Ex-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas.",
+   "releaseInfo": "2027\u2013",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
    "id": "tt33043892",
    "type": "series",
    "name": "Dexter: Resurrection",
@@ -64,6 +94,21 @@
    ]
   },
   {
+   "id": "tt23743442",
+   "type": "series",
+   "name": "The Traitors UK",
+   "poster": "https://images.metahub.space/poster/small/tt23743442/img",
+   "background": "https://images.metahub.space/background/medium/tt23743442/img",
+   "logo": "https://images.metahub.space/logo/medium/tt23743442/img",
+   "description": "Twenty-two strangers compete in a series of missions for a chance to win \u00a3120k. However, amongst the players lie the 'Traitors', who meet in secret and decide who to eliminate from their fellow players known as 'Faithfuls'.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.7",
+   "genres": [
+    "Game-Show",
+    "Reality-TV"
+   ]
+  },
+  {
    "id": "tt0206512",
    "type": "series",
    "name": "SpongeBob SquarePants",
@@ -77,37 +122,6 @@
     "Animation",
     "Comedy",
     "Family"
-   ]
-  },
-  {
-   "id": "tt15203646",
-   "type": "series",
-   "name": "Bad Monkey",
-   "poster": "https://images.metahub.space/poster/small/tt15203646/img",
-   "background": "https://images.metahub.space/background/medium/tt15203646/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
-   "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-   "releaseInfo": "2024\u2013",
-   "imdbRating": "7.4",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt31710249",
-   "type": "series",
-   "name": "Stick",
-   "poster": "https://images.metahub.space/poster/small/tt31710249/img",
-   "background": "https://images.metahub.space/background/medium/tt31710249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
-   "description": "An over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success.",
-   "releaseInfo": "2025\u2013",
-   "imdbRating": "7.2",
-   "genres": [
-    "Comedy",
-    "Sport"
    ]
   },
   {
@@ -127,35 +141,19 @@
    ]
   },
   {
-   "id": "tt36849871",
+   "id": "tt15203646",
    "type": "series",
-   "name": "Marshals",
-   "poster": "https://images.metahub.space/poster/small/tt36849871/img",
-   "background": "https://images.metahub.space/background/medium/tt36849871/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36849871/img",
-   "description": "Ex-Navy SEAL Kayce Dutton leaves the Yellowstone ranch to work with an elite U.S. Marshals team.",
-   "releaseInfo": "2026\u2013",
-   "imdbRating": "6.2",
+   "name": "Bad Monkey",
+   "poster": "https://images.metahub.space/poster/small/tt15203646/img",
+   "background": "https://images.metahub.space/background/medium/tt15203646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
+   "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+   "releaseInfo": "2024\u2013",
+   "imdbRating": "7.4",
    "genres": [
-    "Action",
+    "Comedy",
     "Crime",
     "Drama"
-   ]
-  },
-  {
-   "id": "tt11041332",
-   "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://images.metahub.space/poster/small/tt11041332/img",
-   "background": "https://images.metahub.space/background/medium/tt11041332/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
-   "description": "A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness.",
-   "releaseInfo": "2021\u2013",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Mystery"
    ]
   },
   {
@@ -188,6 +186,21 @@
    ]
   },
   {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Stick",
+   "poster": "https://images.metahub.space/poster/small/tt31710249/img",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "description": "An over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success.",
+   "releaseInfo": "2025\u2013",
+   "imdbRating": "7.2",
+   "genres": [
+    "Comedy",
+    "Sport"
+   ]
+  },
+  {
    "id": "tt0096697",
    "type": "series",
    "name": "The Simpsons",
@@ -203,17 +216,18 @@
    ]
   },
   {
-   "id": "tt14218830",
+   "id": "tt43630561",
    "type": "series",
-   "name": "Abbott Elementary",
-   "poster": "https://images.metahub.space/poster/small/tt14218830/img",
-   "background": "https://images.metahub.space/background/medium/tt14218830/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14218830/img",
-   "description": "A workplace comedy centered on a group of dedicated teachers - and an oblivious principal - in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life.",
-   "releaseInfo": "2021\u2013",
-   "imdbRating": "8.2",
+   "name": "The Day",
+   "poster": "https://images.metahub.space/poster/small/tt43630561/img",
+   "background": "https://images.metahub.space/background/medium/tt43630561/img",
+   "logo": "https://images.metahub.space/logo/medium/tt43630561/img",
+   "description": "Police stumble upon a bank robbery mid-heist, and the criminals barricade themselves inside. A hostage negotiator battles time and mounting pressure to save the hostages during a tense siege.",
+   "releaseInfo": "2026",
    "genres": [
-    "Comedy"
+    "Crime",
+    "Drama",
+    "Thriller"
    ]
   },
   {
@@ -233,47 +247,33 @@
    ]
   },
   {
-   "id": "tt37196475",
+   "id": "tt14218830",
    "type": "series",
-   "name": "Frisco King",
-   "poster": "https://images.metahub.space/poster/small/tt37196475/img",
-   "background": "https://images.metahub.space/background/medium/tt37196475/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
-   "description": "Ex-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas.",
-   "releaseInfo": "2027\u2013",
+   "name": "Abbott Elementary",
+   "poster": "https://images.metahub.space/poster/small/tt14218830/img",
+   "background": "https://images.metahub.space/background/medium/tt14218830/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14218830/img",
+   "description": "A workplace comedy centered on a group of dedicated teachers - and an oblivious principal - in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life.",
+   "releaseInfo": "2021\u2013",
+   "imdbRating": "8.2",
    "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt36849871",
+   "type": "series",
+   "name": "Marshals",
+   "poster": "https://images.metahub.space/poster/small/tt36849871/img",
+   "background": "https://images.metahub.space/background/medium/tt36849871/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36849871/img",
+   "description": "Ex-Navy SEAL Kayce Dutton leaves the Yellowstone ranch to work with an elite U.S. Marshals team.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "6.2",
+   "genres": [
+    "Action",
     "Crime",
     "Drama"
-   ]
-  },
-  {
-   "id": "tt43630561",
-   "type": "series",
-   "name": "The Day",
-   "poster": "https://images.metahub.space/poster/small/tt43630561/img",
-   "background": "https://images.metahub.space/background/medium/tt43630561/img",
-   "logo": "https://images.metahub.space/logo/medium/tt43630561/img",
-   "description": "Police stumble upon a bank robbery mid-heist, and the criminals barricade themselves inside. A hostage negotiator battles time and mounting pressure to save the hostages during a tense siege.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "tt11379026",
-   "type": "series",
-   "name": "Ghosts",
-   "poster": "https://images.metahub.space/poster/small/tt11379026/img",
-   "background": "https://images.metahub.space/background/medium/tt11379026/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11379026/img",
-   "description": "A young couple, Sam and Jay, inherit a haunted mansion and, unaware of their invisible housemates, plan to turn it into a B&amp;B. Their lives become much more complicated after a fall causes Sam to see the ghosts. Based on the UK ser...",
-   "releaseInfo": "2021\u2013",
-   "imdbRating": "7.9",
-   "genres": [
-    "Comedy",
-    "Fantasy"
    ]
   },
   {
@@ -308,22 +308,6 @@
    ]
   },
   {
-   "id": "tt10946316",
-   "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.metahub.space/poster/small/tt10946316/img",
-   "background": "https://images.metahub.space/background/medium/tt10946316/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
-   "description": "A teen genius wakes up in a strange place full of children who got there the same way he did, and who all, like him, possess unusual abilities.",
-   "releaseInfo": "2025\u2013",
-   "imdbRating": "6.7",
-   "genres": [
-    "Horror",
-    "Sci-Fi",
-    "Thriller"
-   ]
-  },
-  {
    "id": "tt0121955",
    "type": "series",
    "name": "South Park",
@@ -355,21 +339,6 @@
    ]
   },
   {
-   "id": "tt0072562",
-   "type": "series",
-   "name": "Saturday Night Live",
-   "poster": "https://images.metahub.space/poster/small/tt0072562/img",
-   "background": "https://images.metahub.space/background/medium/tt0072562/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0072562/img",
-   "description": "Actors, comedians and artists get together to perform short, hilarious skits on current, intelligent and at times ridiculous topics.",
-   "releaseInfo": "1975\u2013",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Music"
-   ]
-  },
-  {
    "id": "tt32375763",
    "type": "series",
    "name": "12 12 12",
@@ -382,38 +351,6 @@
     "Crime",
     "Drama",
     "Thriller"
-   ]
-  },
-  {
-   "id": "tt0364845",
-   "type": "series",
-   "name": "NCIS",
-   "poster": "https://images.metahub.space/poster/small/tt0364845/img",
-   "background": "https://images.metahub.space/background/medium/tt0364845/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0364845/img",
-   "description": "Follows the Major Case Response Team of the NCIS as they investigate criminal cases connected to the US Navy and Marines Corps personnel and their families.",
-   "releaseInfo": "2003\u2013",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt13875494",
-   "type": "series",
-   "name": "Tracker",
-   "poster": "https://images.metahub.space/poster/small/tt13875494/img",
-   "background": "https://images.metahub.space/background/medium/tt13875494/img",
-   "logo": "https://images.metahub.space/logo/medium/tt13875494/img",
-   "description": "Colter Shaw travels the country in his old-school RV, helping police and private citizens solve crimes and locate missing persons--until his latest case changes everything.",
-   "releaseInfo": "2024\u2013",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
    ]
   },
   {
@@ -432,6 +369,21 @@
    ]
   },
   {
+   "id": "tt44914967",
+   "type": "series",
+   "name": "The Court",
+   "poster": "https://live.metahub.space/poster/small/tt44914967/img",
+   "background": "https://live.metahub.space/background/medium/tt44914967/img",
+   "logo": "https://live.metahub.space/logo/medium/tt44914967/img",
+   "description": "A young lawyer, brilliant with case details, struggles to find her place within the legal fraternity. Her two opponents: her celebrated father and her stammer.",
+   "releaseInfo": "2026\u2013",
+   "imdbRating": "6.7",
+   "genres": [
+    "Drama",
+    "Family"
+   ]
+  },
+  {
    "id": "tt0413573",
    "type": "series",
    "name": "Grey's Anatomy",
@@ -447,18 +399,19 @@
    ]
   },
   {
-   "id": "tt21047514",
+   "id": "tt10946316",
    "type": "series",
-   "name": "Make Some Noise",
-   "poster": "https://images.metahub.space/poster/small/tt21047514/img",
-   "background": "https://images.metahub.space/background/medium/tt21047514/img",
-   "logo": "https://images.metahub.space/logo/medium/tt21047514/img",
-   "description": "An improvisational game show, spun off from an episode of Game Changer, where contestants create wildly inventive scenes based on prompts delivered by host (and :Dropout CEO) Sam Reich.",
-   "releaseInfo": "2022\u2013",
-   "imdbRating": "8.9",
+   "name": "The Institute",
+   "poster": "https://images.metahub.space/poster/small/tt10946316/img",
+   "background": "https://images.metahub.space/background/medium/tt10946316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
+   "description": "A teen genius wakes up in a strange place full of children who got there the same way he did, and who all, like him, possess unusual abilities.",
+   "releaseInfo": "2025\u2013",
+   "imdbRating": "6.7",
    "genres": [
-    "Comedy",
-    "Game-Show"
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
    ]
   },
   {
@@ -474,6 +427,21 @@
    "genres": [
     "Mystery",
     "Drama"
+   ]
+  },
+  {
+   "id": "tt21047514",
+   "type": "series",
+   "name": "Make Some Noise",
+   "poster": "https://images.metahub.space/poster/small/tt21047514/img",
+   "background": "https://images.metahub.space/background/medium/tt21047514/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21047514/img",
+   "description": "An improvisational game show, spun off from an episode of Game Changer, where contestants create wildly inventive scenes based on prompts delivered by host (and :Dropout CEO) Sam Reich.",
+   "releaseInfo": "2022\u2013",
+   "imdbRating": "8.9",
+   "genres": [
+    "Comedy",
+    "Game-Show"
    ]
   },
   {
@@ -493,6 +461,36 @@
    ]
   },
   {
+   "id": "tt11379026",
+   "type": "series",
+   "name": "Ghosts",
+   "poster": "https://images.metahub.space/poster/small/tt11379026/img",
+   "background": "https://images.metahub.space/background/medium/tt11379026/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11379026/img",
+   "description": "A young couple, Sam and Jay, inherit a haunted mansion and, unaware of their invisible housemates, plan to turn it into a B&amp;B. Their lives become much more complicated after a fall causes Sam to see the ghosts. Based on the UK ser...",
+   "releaseInfo": "2021\u2013",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0072562",
+   "type": "series",
+   "name": "Saturday Night Live",
+   "poster": "https://images.metahub.space/poster/small/tt0072562/img",
+   "background": "https://images.metahub.space/background/medium/tt0072562/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072562/img",
+   "description": "Actors, comedians and artists get together to perform short, hilarious skits on current, intelligent and at times ridiculous topics.",
+   "releaseInfo": "1975\u2013",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Music"
+   ]
+  },
+  {
    "id": "tt0149460",
    "type": "series",
    "name": "Futurama",
@@ -506,6 +504,22 @@
     "Animation",
     "Comedy",
     "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0364845",
+   "type": "series",
+   "name": "NCIS",
+   "poster": "https://images.metahub.space/poster/small/tt0364845/img",
+   "background": "https://images.metahub.space/background/medium/tt0364845/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0364845/img",
+   "description": "Follows the Major Case Response Team of the NCIS as they investigate criminal cases connected to the US Navy and Marines Corps personnel and their families.",
+   "releaseInfo": "2003\u2013",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
    ]
   },
   {
@@ -552,20 +566,6 @@
    ]
   },
   {
-   "id": "tt37433759",
-   "type": "series",
-   "name": "Trinity",
-   "poster": "https://images.metahub.space/poster/small/tt37433759/img",
-   "background": "https://images.metahub.space/background/medium/tt37433759/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37433759/img",
-   "description": "A dedicated Naval Officer's life takes an unexpected turn when her connection to the Secretary of Defense leads her into a web of political intrigue and potential conspiracy.",
-   "releaseInfo": "2026\u2013",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ]
-  },
-  {
    "id": "tt2805096",
    "type": "series",
    "name": "Chicago P.D.",
@@ -597,18 +597,17 @@
    ]
   },
   {
-   "id": "tt31812476",
+   "id": "tt31589662",
    "type": "series",
-   "name": "Beast Games",
-   "poster": "https://images.metahub.space/poster/small/tt31812476/img",
-   "background": "https://images.metahub.space/background/medium/tt31812476/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31812476/img",
-   "description": "A reality-competition show, in which over 1,000 contestants play for a single $5 million cash payout.",
+   "name": "Georgie & Mandy's First Marriage",
+   "poster": "https://images.metahub.space/poster/small/tt31589662/img",
+   "background": "https://images.metahub.space/background/medium/tt31589662/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31589662/img",
+   "description": "Georgie and Mandy navigate the challenges of adulthood, parenting, and marriage while raising their young family in Texas.",
    "releaseInfo": "2024\u2013",
-   "imdbRating": "5.9",
+   "imdbRating": "7.1",
    "genres": [
-    "Game-Show",
-    "Reality-TV"
+    "Comedy"
    ]
   }
  ]

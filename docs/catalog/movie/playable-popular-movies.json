@@ -16,38 +16,6 @@
    ]
   },
   {
-   "id": "tt32558705",
-   "type": "movie",
-   "name": "The Hunger Games: Sunrise on the Reaping",
-   "poster": "https://images.metahub.space/poster/small/tt32558705/img",
-   "background": "https://images.metahub.space/background/medium/tt32558705/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32558705/img",
-   "description": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt2056785",
-   "type": "movie",
-   "name": "Wildwood",
-   "poster": "https://images.metahub.space/poster/small/tt2056785/img",
-   "background": "https://images.metahub.space/background/medium/tt2056785/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
-   "description": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
-   "releaseInfo": "2026",
-   "imdbRating": "8.7",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Fantasy"
-   ]
-  },
-  {
    "id": "tt38773219",
    "type": "movie",
    "name": "Ebenezer",
@@ -80,6 +48,22 @@
    ]
   },
   {
+   "id": "tt32558705",
+   "type": "movie",
+   "name": "The Hunger Games: Sunrise on the Reaping",
+   "poster": "https://images.metahub.space/poster/small/tt32558705/img",
+   "background": "https://images.metahub.space/background/medium/tt32558705/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32558705/img",
+   "description": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
    "id": "tt34966140",
    "type": "movie",
    "name": "Focker In-Law",
@@ -92,6 +76,22 @@
    "genres": [
     "Comedy",
     "Drama"
+   ]
+  },
+  {
+   "id": "tt2056785",
+   "type": "movie",
+   "name": "Wildwood",
+   "poster": "https://images.metahub.space/poster/small/tt2056785/img",
+   "background": "https://images.metahub.space/background/medium/tt2056785/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
+   "description": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
+   "releaseInfo": "2026",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Fantasy"
    ]
   },
   {
@@ -125,19 +125,19 @@
    ]
   },
   {
-   "id": "tt16995302",
+   "id": "tt18270542",
    "type": "movie",
-   "name": "The Man with the Bag",
-   "poster": "https://images.metahub.space/poster/small/tt16995302/img",
-   "background": "https://images.metahub.space/background/medium/tt16995302/img",
-   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
-   "description": "When Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back.",
+   "name": "Ray Gunn",
+   "poster": "https://images.metahub.space/poster/small/tt18270542/img",
+   "background": "https://images.metahub.space/background/medium/tt18270542/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
+   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
    "releaseInfo": "2026",
-   "imdbRating": "5.8",
+   "imdbRating": "7.5",
    "genres": [
+    "Animation",
     "Action",
-    "Comedy",
-    "Crime"
+    "Adventure"
    ]
   },
   {
@@ -153,22 +153,6 @@
     "Action",
     "Crime",
     "Thriller"
-   ]
-  },
-  {
-   "id": "tt18270542",
-   "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://images.metahub.space/poster/small/tt18270542/img",
-   "background": "https://images.metahub.space/background/medium/tt18270542/img",
-   "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
-   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.5",
-   "genres": [
-    "Animation",
-    "Action",
-    "Adventure"
    ]
   },
   {
@@ -247,35 +231,6 @@
    ]
   },
   {
-   "id": "tt37593192",
-   "type": "movie",
-   "name": "Bad Day",
-   "poster": "https://images.metahub.space/poster/small/tt37593192/img",
-   "background": "https://images.metahub.space/background/medium/tt37593192/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
-   "description": "A single mother struggles to fulfill a small promise to her daughter during the most devastating day she's ever faced.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt14371256",
-   "type": "movie",
-   "name": "Klara and the Sun",
-   "poster": "https://images.metahub.space/poster/small/tt14371256/img",
-   "background": "https://images.metahub.space/background/medium/tt14371256/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14371256/img",
-   "description": "A robot girl designed to prevent loneliness tries to save a heartbroken family of humans.",
-   "releaseInfo": "2026",
-   "imdbRating": "6.4",
-   "genres": [
-    "Drama",
-    "Sci-Fi"
-   ]
-  },
-  {
    "id": "tt22084616",
    "type": "movie",
    "name": "Spider-Man: Brand New Day",
@@ -291,18 +246,17 @@
    ]
   },
   {
-   "id": "tt44766123",
+   "id": "tt37593192",
    "type": "movie",
-   "name": "Naza",
-   "poster": "https://images.metahub.space/poster/small/tt44766123/img",
-   "background": "https://images.metahub.space/background/medium/tt44766123/img",
-   "logo": "https://images.metahub.space/logo/medium/tt44766123/img",
-   "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+   "name": "Bad Day",
+   "poster": "https://images.metahub.space/poster/small/tt37593192/img",
+   "background": "https://images.metahub.space/background/medium/tt37593192/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
+   "description": "A single mother struggles to fulfill a small promise to her daughter during the most devastating day she's ever faced.",
    "releaseInfo": "2026",
-   "imdbRating": "7.9",
    "genres": [
-    "Documentary",
-    "War"
+    "Action",
+    "Comedy"
    ]
   },
   {
@@ -334,22 +288,6 @@
    ]
   },
   {
-   "id": "tt35511966",
-   "type": "movie",
-   "name": "La bola negra",
-   "poster": "https://images.metahub.space/poster/small/tt35511966/img",
-   "background": "https://images.metahub.space/background/medium/tt35511966/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35511966/img",
-   "description": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.0",
-   "genres": [
-    "Drama",
-    "History",
-    "Musical"
-   ]
-  },
-  {
    "id": "tt27988879",
    "type": "movie",
    "name": "Ramayana",
@@ -365,6 +303,21 @@
    ]
   },
   {
+   "id": "tt14371256",
+   "type": "movie",
+   "name": "Klara and the Sun",
+   "poster": "https://images.metahub.space/poster/small/tt14371256/img",
+   "background": "https://images.metahub.space/background/medium/tt14371256/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14371256/img",
+   "description": "A robot girl designed to prevent loneliness tries to save a heartbroken family of humans.",
+   "releaseInfo": "2026",
+   "imdbRating": "6.4",
+   "genres": [
+    "Drama",
+    "Sci-Fi"
+   ]
+  },
+  {
    "id": "tt34382912",
    "type": "movie",
    "name": "The Gallerist",
@@ -375,22 +328,6 @@
    "releaseInfo": "2026",
    "genres": [
     "Thriller"
-   ]
-  },
-  {
-   "id": "tt1756855",
-   "type": "movie",
-   "name": "Coyote vs. Acme",
-   "poster": "https://images.metahub.space/poster/small/tt1756855/img",
-   "background": "https://images.metahub.space/background/medium/tt1756855/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1756855/img",
-   "description": "After enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.3",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Comedy"
    ]
   },
   {
@@ -424,33 +361,49 @@
    ]
   },
   {
-   "id": "tt40657922",
+   "id": "tt1756855",
    "type": "movie",
-   "name": "Omega",
-   "poster": "https://images.metahub.space/poster/small/tt40657922/img",
-   "background": "https://images.metahub.space/background/medium/tt40657922/img",
-   "logo": "https://images.metahub.space/logo/medium/tt40657922/img",
-   "description": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her f...",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Adventure"
-   ]
-  },
-  {
-   "id": "tt37304295",
-   "type": "movie",
-   "name": "Fatherland",
-   "poster": "https://images.metahub.space/poster/small/tt37304295/img",
-   "background": "https://images.metahub.space/background/medium/tt37304295/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37304295/img",
-   "description": "At the height of the Cold War, Fatherland centers on the relationship between the writer Thomas Mann and his daughter Erika\u2014actress, writer and rally driver\u2014as they embark on a road trip in a black Buick cruiser across a Germany i...",
+   "name": "Coyote vs. Acme",
+   "poster": "https://images.metahub.space/poster/small/tt1756855/img",
+   "background": "https://images.metahub.space/background/medium/tt1756855/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1756855/img",
+   "description": "After enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters.",
    "releaseInfo": "2026",
    "imdbRating": "7.3",
    "genres": [
-    "Biography",
-    "Drama",
-    "History"
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt10098420",
+   "type": "movie",
+   "name": "Drummer Boy",
+   "poster": "https://images.metahub.space/poster/small/tt10098420/img",
+   "background": "https://images.metahub.space/background/medium/tt10098420/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10098420/img",
+   "description": "Two brothers they find themselves on opposite sides of the American Revolutionary War.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Family",
+    "Musical"
+   ]
+  },
+  {
+   "id": "tt44766123",
+   "type": "movie",
+   "name": "Naza",
+   "poster": "https://images.metahub.space/poster/small/tt44766123/img",
+   "background": "https://images.metahub.space/background/medium/tt44766123/img",
+   "logo": "https://images.metahub.space/logo/medium/tt44766123/img",
+   "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.9",
+   "genres": [
+    "Documentary",
+    "War"
    ]
   },
   {
@@ -470,48 +423,6 @@
    ]
   },
   {
-   "id": "tt10098420",
-   "type": "movie",
-   "name": "Drummer Boy",
-   "poster": "https://images.metahub.space/poster/small/tt10098420/img",
-   "background": "https://images.metahub.space/background/medium/tt10098420/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10098420/img",
-   "description": "Two brothers they find themselves on opposite sides of the American Revolutionary War.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Family",
-    "Musical"
-   ]
-  },
-  {
-   "id": "tt38884617",
-   "type": "movie",
-   "name": "'Tis So Sweet",
-   "poster": "https://images.metahub.space/poster/small/tt38884617/img",
-   "background": "https://images.metahub.space/background/medium/tt38884617/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38884617/img",
-   "description": "A Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt34691287",
-   "type": "movie",
-   "name": "In a Holidaze",
-   "poster": "https://images.metahub.space/poster/small/tt34691287/img",
-   "background": "https://images.metahub.space/background/medium/tt34691287/img",
-   "logo": "https://images.metahub.space/logo/medium/tt34691287/img",
-   "description": "Maelyn Jones' holiday takes an unexpected turn when her wish for happiness at her family's snowy Utah cabin results in a time-loop, forcing her to relive Christmas repeatedly.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ]
-  },
-  {
    "id": "tt17055444",
    "type": "movie",
    "name": "Hershey",
@@ -527,17 +438,16 @@
    ]
   },
   {
-   "id": "tt27419420",
+   "id": "tt38884617",
    "type": "movie",
-   "name": "Street Fighter",
-   "poster": "https://images.metahub.space/poster/small/tt27419420/img",
-   "background": "https://images.metahub.space/background/medium/tt27419420/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27419420/img",
-   "description": "Street Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction.",
+   "name": "'Tis So Sweet",
+   "poster": "https://images.metahub.space/poster/small/tt38884617/img",
+   "background": "https://images.metahub.space/background/medium/tt38884617/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38884617/img",
+   "description": "A Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities.",
    "releaseInfo": "2026",
-   "imdbRating": "6.2",
    "genres": [
-    "Action"
+    "Drama"
    ]
   },
   {
@@ -556,33 +466,19 @@
    ]
   },
   {
-   "id": "tt39396318",
+   "id": "tt35511966",
    "type": "movie",
-   "name": "Permafrost",
-   "poster": "https://live.metahub.space/poster/small/tt39396318/img",
-   "background": "https://live.metahub.space/background/medium/tt39396318/img",
-   "logo": "https://live.metahub.space/logo/medium/tt39396318/img",
-   "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+   "name": "La bola negra",
+   "poster": "https://images.metahub.space/poster/small/tt35511966/img",
+   "background": "https://images.metahub.space/background/medium/tt35511966/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35511966/img",
+   "description": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
    "releaseInfo": "2026",
-   "imdbRating": "5.9",
-   "genres": [
-    "Action",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt13609648",
-   "type": "movie",
-   "name": "Sense and Sensibility",
-   "poster": "https://images.metahub.space/poster/small/tt13609648/img",
-   "background": "https://images.metahub.space/background/medium/tt13609648/img",
-   "logo": "https://images.metahub.space/logo/medium/tt13609648/img",
-   "description": "From Focus Features and Working Title comes an irresistible new take on Jane Austen's iconic Sense and Sensibility: a charming, witty, and deeply relatable story of love and sisterhood starring Daisy Edgar-Jones and Esm\u00e9 Creed-Miles.",
-   "releaseInfo": "2026",
-   "imdbRating": "7.2",
+   "imdbRating": "7.0",
    "genres": [
     "Drama",
-    "Romance"
+    "History",
+    "Musical"
    ]
   },
   {
@@ -598,6 +494,109 @@
     "Action",
     "Adventure",
     "Comedy"
+   ]
+  },
+  {
+   "id": "tt37989803",
+   "type": "movie",
+   "name": "A billion to one",
+   "poster": "https://images.metahub.space/poster/small/tt37989803/img",
+   "background": "https://images.metahub.space/background/medium/tt37989803/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37989803/img",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action"
+   ]
+  },
+  {
+   "id": "tt37304295",
+   "type": "movie",
+   "name": "Fatherland",
+   "poster": "https://images.metahub.space/poster/small/tt37304295/img",
+   "background": "https://images.metahub.space/background/medium/tt37304295/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37304295/img",
+   "description": "At the height of the Cold War, Fatherland centers on the relationship between the writer Thomas Mann and his daughter Erika\u2014actress, writer and rally driver\u2014as they embark on a road trip in a black Buick cruiser across a Germany i...",
+   "releaseInfo": "2026",
+   "imdbRating": "7.3",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "id": "tt40657922",
+   "type": "movie",
+   "name": "Omega",
+   "poster": "https://images.metahub.space/poster/small/tt40657922/img",
+   "background": "https://images.metahub.space/background/medium/tt40657922/img",
+   "logo": "https://images.metahub.space/logo/medium/tt40657922/img",
+   "description": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her f...",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt16995302",
+   "type": "movie",
+   "name": "The Man with the Bag",
+   "poster": "https://images.metahub.space/poster/small/tt16995302/img",
+   "background": "https://images.metahub.space/background/medium/tt16995302/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
+   "description": "When Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back.",
+   "releaseInfo": "2026",
+   "imdbRating": "5.8",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt27369017",
+   "type": "movie",
+   "name": "Hope",
+   "poster": "https://images.metahub.space/poster/small/tt27369017/img",
+   "background": "https://images.metahub.space/background/medium/tt27369017/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27369017/img",
+   "description": "A mysterious discovery is made on the outskirts of the remote harbor town. The residents find themselves in a desperate fight for survival against something they have never encountered before.",
+   "releaseInfo": "2026",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action",
+    "Drama",
+    "Horror"
+   ]
+  },
+  {
+   "id": "tt30057115",
+   "type": "movie",
+   "name": "Killing Castro",
+   "poster": "https://images.metahub.space/poster/small/tt30057115/img",
+   "background": "https://images.metahub.space/background/medium/tt30057115/img",
+   "logo": "https://images.metahub.space/logo/medium/tt30057115/img",
+   "description": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, attempt to eliminate him by any means neces...",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt11445200",
+   "type": "movie",
+   "name": "Onwards and Sideways",
+   "poster": "https://live.metahub.space/poster/small/tt11445200/img",
+   "background": "https://live.metahub.space/background/medium/tt11445200/img",
+   "logo": "https://live.metahub.space/logo/medium/tt11445200/img",
+   "description": "Tony Evans is the deputy head of a local primary school. Emma Dretzin is a pianist, composer and single mother of two daughters. Neither knows the other until a startling encounter changes the course of their lives: on the same morning, they are both confronted with a diagnosis of Parkinson\u2019s.",
+   "releaseInfo": "2026",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Drama"
    ]
   }
  ]
